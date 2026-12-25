@@ -1,0 +1,2061 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Potato · Học tiếng Anh</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20120%20120%22%20width%3D%22120%22%20height%3D%22120%22%20aria-hidden%3D%22true%22%3E%3Cellipse%20cx%3D%2260%22%20cy%3D%22110%22%20rx%3D%2234%22%20ry%3D%226%22%20fill%3D%22%23000%22%20opacity%3D%22.12%22/%3E%3Cpath%20d%3D%22M61%2010C91%209%20108%2038%20104%2066c-4%2029-22%2043-47%2042C31%20107%2013%2090%2016%2062%2019%2033%2036%2011%2061%2010Z%22%20fill%3D%22%23e9b566%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M62%2011c-1-7%204-10%2011-9-1%207-5%2010-11%209Z%22%20fill%3D%22%235cbf6a%22%20stroke%3D%22%232f7d46%22%20stroke-width%3D%222%22/%3E%3Cellipse%20cx%3D%2243%22%20cy%3D%2255%22%20rx%3D%227%22%20ry%3D%229%22%20fill%3D%22%232b2d4a%22/%3E%3Cellipse%20cx%3D%2277%22%20cy%3D%2255%22%20rx%3D%227%22%20ry%3D%229%22%20fill%3D%22%232b2d4a%22/%3E%3Ccircle%20cx%3D%2245.5%22%20cy%3D%2251.5%22%20r%3D%222.6%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2279.5%22%20cy%3D%2251.5%22%20r%3D%222.6%22%20fill%3D%22%23fff%22/%3E%3Cellipse%20cx%3D%2233%22%20cy%3D%2270%22%20rx%3D%227%22%20ry%3D%224.5%22%20fill%3D%22%23f08a86%22%20opacity%3D%22.75%22/%3E%3Cellipse%20cx%3D%2287%22%20cy%3D%2270%22%20rx%3D%227%22%20ry%3D%224.5%22%20fill%3D%22%23f08a86%22%20opacity%3D%22.75%22/%3E%3Cpath%20d%3D%22M48%2070q12%2017%2024%200Z%22%20fill%3D%22%237a2e3a%22%20stroke%3D%22%232b2d4a%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22/%3E%3Cg%20fill%3D%22%23c98f45%22%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2231%22%20r%3D%223%22/%3E%3Ccircle%20cx%3D%2286%22%20cy%3D%2238%22%20r%3D%222.5%22/%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2293%22%20r%3D%223%22/%3E%3Ccircle%20cx%3D%2234%22%20cy%3D%2290%22%20r%3D%222%22/%3E%3C/g%3E%3C/svg%3E">
+<style>
+:root{--bg:#eef3fb;--card:#fff;--ink:#14233f;--mute:#5a6880;--line:#cdd8ea;--pri:#1f55c4;--ok:#17753c;--okbg:#dcf5e4;--no:#b3261e;--nobg:#fde3e1;--s1:#c2362f;--s2:#9a5b00;--s3:#17753c;color-scheme:light}
+[data-theme=dark]{--bg:#0f1728;--card:#1a253b;--ink:#e8eefb;--mute:#a3b1ca;--line:#31405e;--pri:#7ea6ff;--ok:#6fdc97;--okbg:#153b27;--no:#ff9b93;--nobg:#451f1f;--s1:#ff8a80;--s2:#ffbf5e;--s3:#6fdc97;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,Roboto,sans-serif;padding:env(safe-area-inset-top) 0 calc(88px + env(safe-area-inset-bottom))}
+main{max-width:620px;margin:auto;padding:16px}
+h1{font-size:28px;line-height:1.2;margin:4px 0}h2{font-size:21px;margin:22px 0 10px}
+button{font:inherit;color:inherit;background:var(--card);border:1.5px solid var(--line);border-radius:12px;min-height:50px;padding:10px 14px;cursor:pointer;touch-action:manipulation}
+.pri{background:var(--pri);border-color:var(--pri);color:var(--card);font-weight:700;width:100%;margin-top:10px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.mute{color:var(--mute);font-size:15px}
+.bar{height:14px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--pri)}
+.day{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin:8px 0;border-left:8px solid var(--c)}
+.day b{font-size:22px;color:var(--c);min-width:30px}.day span{flex:1}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+nav button{flex:1;border:0;padding:4px 0;font-size:12px;line-height:1.3}nav button span{display:block;font-size:22px}
+nav .on{background:var(--pri);color:var(--card);font-weight:700}
+table{width:100%;border-collapse:collapse}td{border-bottom:1px solid var(--line);padding:9px 4px;vertical-align:top;width:50%}
+.flip{width:100%;min-height:150px;text-align:center;font-size:18px}.flip strong{display:block;font-size:32px}
+.opt{display:block;width:100%;text-align:left;margin:7px 0}
+.sel{border-color:var(--pri);border-width:3px}.ok{background:var(--okbg);border-color:var(--ok)}.no{background:var(--nobg);border-color:var(--no)}
+textarea{width:100%;min-height:190px;font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px}
+label{display:flex;gap:12px;align-items:center;min-height:48px}input{width:24px;height:24px;flex:none}
+details summary{cursor:pointer;min-height:40px;font-weight:700}
+#toast{position:fixed;left:16px;right:16px;bottom:100px;background:var(--ink);color:var(--bg);padding:12px;border-radius:12px;text-align:center}
+body{font-size:var(--fs,17px)}
+.txt,.file{width:100%;height:auto;min-height:48px;font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px}
+a{color:var(--pri)}ins{background:var(--okbg);text-decoration:none}del{background:var(--nobg)}
+.box,.opt{overflow-wrap:anywhere}nav#nav button{font-size:13px}select.txt{min-height:48px}button:disabled{cursor:default;color:var(--ink)}
+.chart{display:flex;gap:3px;align-items:flex-end}.chart div{flex:1;text-align:center;font-size:11px}.chart i{display:block;background:var(--pri);border-radius:3px 3px 0 0}
+#app{animation:in .2s}@keyframes in{from{opacity:.4}}@media(prefers-reduced-motion:reduce){#app{animation:none}}
+</style>
+<style>
+/* GIAO DIỆN XANH DƯƠNG / TÍM NHẠT */
+:root{--bg:#f4f5ff;--card:#fff;--ink:#2b2d4a;--mute:#62658a;--line:#dfe1f8;--pri:#4757e6;--pri2:#7650e0;--edge:#3340b0;--soft:#ecebff;--ok:#14794a;--okbg:#dff7e9;--no:#b42c4a;--nobg:#ffe6ec;--s1:#2563d9;--s2:#7c46d8;--s3:#0d7d74}
+[data-theme=dark]{--bg:#15162b;--card:#20223d;--ink:#e9eaff;--mute:#aeb1d6;--line:#393c66;--pri:#98a6ff;--pri2:#c3a6ff;--edge:#6673d1;--soft:#2e2c57;--ok:#72e0a6;--okbg:#173d2d;--no:#ff9fb2;--nobg:#48202e;--s1:#86b4ff;--s2:#c5a1ff;--s3:#66d6c8}
+body{line-height:1.65;font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,Roboto,sans-serif}
+h1{font-size:1.6em;font-weight:800;color:var(--pri)}h2{font-weight:800}
+button{border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;font-weight:600;transition:transform .08s}
+button:not(:disabled):active{transform:translateY(2px);border-bottom-width:2px}
+button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--pri2);outline-offset:2px}
+.pri{background:linear-gradient(100deg,var(--pri),var(--pri2));border:0;border-bottom:5px solid var(--edge);font-weight:800}
+.pri:not(:disabled):active{border-bottom-width:2px}
+.box{border:2px solid var(--line);border-radius:20px;padding:16px;margin:12px 0}
+.box.ok{background:var(--okbg);border-color:var(--ok)}.box.no{background:var(--nobg);border-color:var(--no)}
+.opt.sel{background:var(--soft);border-color:var(--pri)}
+.bar{height:16px;background:var(--soft)}.bar i{background:linear-gradient(90deg,var(--pri),var(--pri2));border-radius:9px}
+.day{border-left-width:2px;border-color:var(--line);border-radius:20px;padding:12px}
+.day b{display:grid;place-items:center;width:46px;height:46px;flex:none;border-radius:50%;background:var(--soft);font-size:20px}
+.flip{min-height:180px;background:var(--soft);border-color:var(--pri2);border-radius:24px}
+.flip strong{color:var(--pri)}
+.box table td:first-child{font-weight:600}td{padding:11px 6px}
+.txt,.file,textarea{border-radius:16px}
+nav{border-top:2px solid var(--line);gap:3px}
+nav button,nav button:not(:disabled):active{border:0;border-radius:14px}
+nav .on{background:var(--soft);color:var(--pri);font-weight:800}
+#toast{border-radius:16px;z-index:20}
+</style>
+<style>
+.hero{display:flex;align-items:center;gap:14px;background:linear-gradient(120deg,var(--pri),var(--pri2));color:var(--card);border-radius:26px;padding:16px;margin:0 0 12px;border-bottom:5px solid var(--edge)}
+.hero svg{width:96px;height:96px;flex:none;animation:bob 2.6s ease-in-out infinite}
+.hero h1{color:var(--card);margin:0;font-size:2em;letter-spacing:.5px}.hero p{margin:4px 0 0;line-height:1.45;font-weight:600}
+@keyframes bob{50%{transform:translateY(-5px) rotate(3deg)}}@media(prefers-reduced-motion:reduce){.hero svg{animation:none}}
+.spud{display:flex;align-items:center;gap:6px;font-weight:800;color:var(--pri2)}.spud svg{width:34px;height:34px}
+</style>
+<style>
+.chips{display:flex;gap:8px;margin:0 0 10px}.chips span{flex:1;text-align:center;font-weight:800;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:8px 2px}
+.unit{background:var(--c);color:var(--card);border-radius:18px;padding:14px 16px;margin:22px 0 8px;font-weight:800;font-size:18px}
+.stop{display:flex;flex-direction:column;align-items:center;margin:16px 0;transform:translateX(var(--x))}
+.node{width:78px;height:72px;border-radius:50%;font-size:26px;font-weight:900;background:var(--c);color:var(--card);border:0;border-bottom:8px solid var(--edge);padding:0}
+.node:not(:disabled):active{border-bottom-width:2px;transform:translateY(6px)}
+.node.todo{background:var(--line);color:var(--mute);border-bottom-color:var(--mute)}
+.node.now{box-shadow:0 0 0 6px var(--card),0 0 0 11px var(--c)}
+.stop small{margin-top:12px;font-weight:700;color:var(--mute);text-align:center;max-width:190px;line-height:1.3}
+.go{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:3px 14px;font-weight:900;color:var(--c);margin-bottom:16px;animation:hop 1.2s ease-in-out infinite}
+@keyframes hop{50%{transform:translateY(-6px)}}@media(prefers-reduced-motion:reduce){.go{animation:none}}
+.prog{height:16px;border-radius:9px;background:var(--line);overflow:hidden;margin-bottom:12px}.prog i{display:block;height:100%;border-radius:9px;background:var(--ok)}
+.cheer{display:flex;align-items:center;gap:10px;font-weight:800}.cheer svg{width:52px;height:52px;flex:none}
+.opt{text-align:center;min-height:56px}
+</style>
+<style>
+body.focus nav,body.lesson nav{display:none!important}
+.sheet{position:fixed;left:0;right:0;bottom:0;max-height:70vh;overflow:auto;z-index:15;background:var(--card);border-top:3px solid var(--line);border-radius:24px 24px 0 0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));max-width:640px;margin:auto;animation:up .22s ease-out}
+.sheet .box{margin:0 0 8px}.sheet button{width:100%;margin:6px 0 0}body.sheeted #app{padding-bottom:70vh}
+@keyframes up{from{transform:translateY(100%)}}
+.win{text-align:center;position:relative;overflow:hidden;padding:24px 12px}.win svg{width:150px;height:150px;animation:jump .7s ease-in-out 4}
+@keyframes jump{50%{transform:translateY(-22px) rotate(8deg)}}
+.confetti{position:absolute;top:-12px;width:9px;height:14px;animation:fall 2.4s linear forwards}@keyframes fall{to{transform:translateY(420px) rotate(540deg);opacity:0}}
+.tabs{display:flex;gap:6px;position:sticky;top:env(safe-area-inset-top,0px);z-index:12;background:var(--bg);padding:8px 0}
+.tabs button{flex:1;padding:6px 0;font-size:12px;line-height:1.3;min-height:58px}.tabs span{display:block;font-size:22px}.tabs .on{background:var(--pri);border-color:var(--edge);color:var(--card)}
+@media(prefers-reduced-motion:reduce){.sheet,.win svg{animation:none}.confetti{display:none}}
+</style>
+<style>
+/* góc vuông kiểu game */
+button,.box,.txt,textarea,.chips span,.tabs button,nav button,#toast,.flip{border-radius:10px!important}
+.sheet{border-radius:14px 14px 0 0}
+.chips span{padding:4px 2px;font-size:14px}
+.hero{padding:8px 12px;border-radius:12px;margin-bottom:8px}.hero svg{width:56px;height:56px}.hero h1{font-size:1.35em}.hero p{margin:0;font-size:13px}
+.world{border:2px solid var(--line);background:var(--card);border-radius:12px;margin:10px 0;overflow:hidden}
+.wname{display:flex;justify-content:space-between;gap:8px;background:var(--c);color:var(--card);font-weight:800;padding:6px 10px;font-size:14px}
+.levels{display:grid;grid-template-columns:repeat(5,1fr);column-gap:12px;row-gap:14px;padding:12px 10px 14px}
+.lv{position:relative;min-width:0;height:58px;padding:0;background:var(--c);color:var(--card);border:0;border-bottom:5px solid var(--edge);line-height:1.1}
+.lv b{display:block;font-size:21px}.lv i{font-style:normal;font-size:11px;letter-spacing:1px}
+.lv:not(:last-child)::after{content:"";position:absolute;left:100%;top:50%;width:12px;height:5px;margin-top:-2px;background:var(--c)}
+.lv:nth-child(5n)::after{display:none}
+.lv.todo{background:var(--soft);color:var(--mute);border-bottom-color:var(--line)}
+.lv.now{outline:3px solid var(--ink);outline-offset:2px}
+</style>
+<style>
+.set{border:2px solid var(--line);background:var(--card);border-radius:12px;margin:10px 0;overflow:hidden}
+.set>summary,.set>h2{margin:0;background:var(--soft);color:var(--pri);font-size:15px;font-weight:800;padding:10px 12px;min-height:0;cursor:pointer}
+.set>h2{cursor:default}.set .body{padding:8px 10px 10px}
+.set .body button{display:block;width:100%;text-align:left;min-height:46px;margin:6px 0;padding:8px 12px}
+.set .body .pri{text-align:center}.set .body .sel::after{content:"✓";float:right;color:var(--pri);font-weight:900}
+.set .seg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.set .seg button{text-align:center;margin:0;padding:4px;font-size:13px;line-height:1.2}.set .seg .sel::after{content:none}.set .seg .sel{background:var(--pri);color:var(--card);border-color:var(--edge)}
+.set p{margin:8px 0 4px;font-size:14px}.set input{max-width:100%}.set .file,.set .txt{width:100%;height:auto}
+.set .box{margin:8px 0 0;padding:10px}.set .danger{color:var(--no);border-color:var(--no)}
+</style>
+<style>
+.quick{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.quick button{min-height:104px;border:0;border-bottom:5px solid var(--edge);background:linear-gradient(135deg,var(--pri),var(--pri2));color:var(--card);text-align:left;padding:10px 12px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tiles button{min-width:0;min-height:92px;padding:8px 4px;text-align:center;border-top:6px solid var(--c)}
+.quick span,.tiles span{display:block;font-size:30px;line-height:1.2}.quick b{display:block}.quick small{display:block;font-size:12px;font-weight:600}
+.tiles b{display:block;font-size:13px;line-height:1.25}
+.ph{font-size:15px;margin:16px 0 8px}
+</style>
+<style>
+.quest{display:flex;align-items:stretch;gap:10px;position:relative;padding-bottom:12px}
+.quest:not(:last-child)::before{content:"";position:absolute;left:25px;top:52px;bottom:0;width:6px;background:var(--c);opacity:.45}
+.quest .num{flex:none;width:56px;height:56px;border-radius:10px;display:grid;place-items:center;font-size:22px;font-weight:900;background:var(--c);color:var(--card);border-bottom:5px solid var(--edge)}
+.quest button{flex:1;min-width:0;text-align:left;padding:8px 10px;line-height:1.3}
+.quest b{display:block;font-size:15px}.quest small{color:var(--mute)}.quest i{font-style:normal;color:var(--s2);font-size:16px;letter-spacing:2px;margin-right:8px}
+.quest.now button{border-color:var(--c);background:var(--soft)}
+.land{background:var(--c);color:var(--card);border-radius:10px;padding:8px 12px;font-weight:800;margin:14px 0 10px}
+</style>
+<style>
+details.stats{border:0;background:none;padding:0}.stats>summary{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--pri)}
+.nums{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:8px;margin:10px 0}
+.num3{background:var(--card);border:2px solid var(--line);border-top:6px solid var(--c);border-radius:10px;text-align:center;padding:8px 4px}
+.num3 b{display:block;font-size:22px;color:var(--c)}.num3 small{display:block;font-size:12px;line-height:1.3;color:var(--mute)}
+.stats h2{font-size:15px;margin:14px 0 6px}
+.fix{border-left:8px solid var(--s2)}.fix>summary{display:flex;justify-content:space-between;align-items:center;gap:8px}.fix>summary em{font-style:normal;background:var(--no);color:var(--card);border-radius:8px;padding:0 10px}
+.q{font-weight:800}.ans{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0}.ans span{border-radius:8px;padding:6px 8px;font-size:14px;overflow-wrap:anywhere}
+.ans .bad{background:var(--nobg);color:var(--no)}.ans .good{background:var(--okbg);color:var(--ok)}
+.clean{text-align:center}.clean svg{width:110px;height:110px}
+</style>
+</head>
+<body>
+<main id="app"></main><nav id="nav"></nav><div id="toast" hidden role="status"></div>
+<script>
+/* DỮ LIỆU: sửa trong COURSE_DATA. answer = vị trí đáp án đúng, tính từ 0. */
+const D=(day,title,rules,examples,vocab,r,qs,w)=>({day,title,theory:{rules,examples},vocab,
+ reading:{title:r[0],text:r[1],questions:qs.map(([q,options,answer,explain])=>({q,options,answer,explain}))},
+ writing:{prompt:w[0],min:w[1],hints:w[2],checklist:w[3],sample:w[4]}});
+const COURSE_DATA=[
+{day:1,title:'Đại từ và động từ “to be”',
+ theory:{rules:['I am (I’m) · You/We/They are · He/She/It is','Phủ định: S + am/is/are + not','Câu hỏi: Am/Is/Are + S ...?'],
+  examples:[['I am a student.','Tôi là học sinh.'],['She is from Vietnam.','Cô ấy đến từ Việt Nam.'],['They are not busy.','Họ không bận.'],['Are you happy? Yes, I am.','Bạn vui không? Có.'],['It’s cold today.','Hôm nay trời lạnh.']]},
+ vocab:[['name','/neɪm/','tên','My name is Lan.'],['student','/ˈstuːdənt/','học sinh, sinh viên','I am a student.'],['teacher','/ˈtiːtʃər/','giáo viên','He is a teacher.'],['friend','/frend/','bạn bè','You are my friend.'],['happy','/ˈhæpi/','vui vẻ','We are happy.'],['from','/frʌm/','đến từ','I am from Hue.'],['class','/klæs/','lớp học','My class is big.']],
+ reading:{title:'My friend Tom',text:'Hi! My name is Lily. I am 20 years old. I am from Vietnam. I am a student. My friend is Tom. He is from the United States. He is not a student. He is an English teacher. We are very happy in Da Nang.',
+  questions:[{q:'Where is Lily from?',options:['The United States','Vietnam','England'],answer:1,explain:'Trong bài: “I am from Vietnam.”'},
+  {q:'What is Tom’s job?',options:['A student','A doctor','A teacher'],answer:2,explain:'“He is an English teacher.”'},
+  {q:'Is Tom a student?',options:['No, he isn’t.','Yes, he is.','Yes, he does.'],answer:0,explain:'“He is not a student.” Trả lời ngắn với to be: No, he isn’t.'}]},
+ writing:{prompt:'Giới thiệu bản thân (tên, tuổi, quê, công việc, cảm xúc).',min:25,hints:['Hi! My name is ___.','I am ___ years old.','I am from ___.','I am a/an ___.','I am ___ today.'],checklist:['Mỗi câu có am/is/are','Viết hoa chữ đầu câu, tên riêng và “I”','Có a/an trước nghề nghiệp','Có dấu chấm cuối câu'],
+  sample:'Hi! My name is Minh. I am 25 years old. I am from Can Tho. I am an office worker. I am not a student. My family is in Can Tho. I am happy today.'}},
+
+{day:2,title:'a/an, số nhiều, this/that',
+ theory:{rules:['a + âm phụ âm · an + âm nguyên âm','Số nhiều: thêm -s; sau s, x, ch, sh thêm -es','this/these: ở gần · that/those: ở xa'],
+  examples:[['This is a book.','Đây là một quyển sách.'],['That is an apple.','Kia là một quả táo.'],['These are two boxes.','Đây là hai cái hộp.'],['Those are my keys.','Kia là chìa khóa của tôi.'],['one child, two children','một đứa trẻ, hai đứa trẻ']]},
+ vocab:[['book','/bʊk/','quyển sách','This is my book.'],['pen','/pen/','cây bút','I have a pen.'],['desk','/desk/','bàn học','The desk is new.'],['chair','/tʃer/','cái ghế','That is a chair.'],['bag','/bæɡ/','cái túi, cặp','My bag is blue.'],['eraser','/ɪˈreɪsər/','cục tẩy','It is an eraser.'],['window','/ˈwɪndoʊ/','cửa sổ','The window is open.']],
+ reading:{title:'My desk',text:'This is my desk. It is small and white. On the desk, there is a laptop, an eraser, and two books. These books are English books. That is my bag on the chair. It is black. My pens are in the bag.',
+  questions:[{q:'What color is the desk?',options:['Black','White','Blue'],answer:1,explain:'“It is small and white.”'},
+  {q:'How many books are on the desk?',options:['Two','One','Three'],answer:0,explain:'“two books” là hai quyển sách.'},
+  {q:'Where are the pens?',options:['On the desk','On the chair','In the bag'],answer:2,explain:'“My pens are in the bag.”'}]},
+ writing:{prompt:'Tả bàn học hoặc góc làm việc của bạn.',min:30,hints:['This is my ___.','It is ___ and ___.','On the desk, there is a/an ___.','These are my ___.','That is my ___.'],checklist:['Dùng đúng a/an','Danh từ số nhiều có -s/-es','Có this hoặc that','Có ít nhất một màu sắc'],
+  sample:'This is my desk. It is big and brown. On the desk, there is a phone, an apple, and three notebooks. These are my pens. That is my chair. It is old, but it is very good.'}},
+
+{day:3,title:'Thì hiện tại đơn',
+ theory:{rules:['I/You/We/They + V · He/She/It + V-s/es','Phủ định: don’t / doesn’t + V nguyên mẫu','Câu hỏi: Do / Does + S + V?'],
+  examples:[['I get up at six.','Tôi dậy lúc 6 giờ.'],['She works in a bank.','Cô ấy làm ở ngân hàng.'],['He doesn’t drink coffee.','Anh ấy không uống cà phê.'],['Do you like music?','Bạn thích âm nhạc không?'],['go → goes, have → has','Dạng cho he/she/it']]},
+ vocab:[['get up','/ɡet ʌp/','thức dậy','I get up early.'],['breakfast','/ˈbrekfəst/','bữa sáng','I eat breakfast.'],['work','/wɜːrk/','làm việc','She works at home.'],['study','/ˈstʌdi/','học','He studies English.'],['watch','/wɑːtʃ/','xem','We watch TV.'],['go to bed','/ɡoʊ tə bed/','đi ngủ','I go to bed at ten.'],['every day','/ˈevri deɪ/','mỗi ngày','I read every day.']],
+ reading:{title:'Ben’s day',text:'Ben lives in Boston. He gets up at seven every day. He eats eggs for breakfast. Then he takes the bus to work. He works in a store. In the evening, he studies Spanish. He doesn’t watch TV. He goes to bed at eleven.',
+  questions:[{q:'What time does Ben get up?',options:['At six','At seven','At eleven'],answer:1,explain:'“He gets up at seven.” Lúc 11 giờ là giờ đi ngủ.'},
+  {q:'How does he go to work?',options:['By bus','By car','On foot'],answer:0,explain:'“takes the bus” nghĩa là đi xe buýt.'},
+  {q:'What does he study?',options:['English','Music','Spanish'],answer:2,explain:'“he studies Spanish.”'},
+  {q:'Does Ben watch TV?',options:['Yes, he does.','No, he doesn’t.','No, he isn’t.'],answer:1,explain:'“He doesn’t watch TV.” Câu hỏi Does thì trả lời bằng does/doesn’t.'}]},
+ writing:{prompt:'Kể một ngày bình thường của bạn.',min:40,hints:['I get up at ___.','I eat ___ for breakfast.','Then I ___.','In the afternoon, I ___.','In the evening, I ___.','I go to bed at ___.'],checklist:['Dùng động từ ở hiện tại đơn','Có “at + giờ”','Có Then / In the evening','Có một câu phủ định với don’t'],
+  sample:'I get up at six every day. I eat bread for breakfast. Then I go to work by motorbike. I work in an office. I have lunch at twelve. In the evening, I cook dinner and study English. I don’t watch TV. I go to bed at ten thirty.'}},
+
+/* D(ngày, tên, công thức, ví dụ, từ vựng, [tên bài đọc, nội dung], câu hỏi, [đề, số từ, gợi ý, checklist, bài mẫu]) */
+D(4,'have/has và tính từ sở hữu',['I/You/We/They have · He/She/It has','my, your, his, her, its, our, their + danh từ','Câu hỏi: Do/Does + S + have ...?'],
+[['I have a brother.','Tôi có một anh trai.'],['She has long hair.','Cô ấy có tóc dài.'],['His name is Sam.','Tên anh ấy là Sam.'],['Do you have a pet?','Bạn có nuôi thú cưng không?']],
+[['mother','/ˈmʌðər/','mẹ','My mother is kind.'],['father','/ˈfɑːðər/','bố','My father is tall.'],['sister','/ˈsɪstər/','chị, em gái','I have one sister.'],['brother','/ˈbrʌðər/','anh, em trai','Her brother is ten.'],['parents','/ˈperənts/','bố mẹ','My parents work.'],['pet','/pet/','thú cưng','We have a pet.']],
+['Mia’s family','I’m Mia. I have a small family. My father is a driver and my mother is a nurse. I have one brother. His name is Leo and he is eight. We have a dog. Its name is Coco.'],
+[['What is her mother’s job?',['A nurse','A driver','A teacher'],0,'“my mother is a nurse.”'],['How old is Leo?',['Six','Eight','Ten'],1,'“he is eight.”'],['Who is Coco?',['Her brother','Her cat','Her dog'],2,'“We have a dog. Its name is Coco.”']],
+['Tả gia đình bạn.',30,['I have a ___ family.','My ___ is a ___.','I have ___.','His/Her name is ___.'],['Dùng đúng have/has','Dùng đúng his/her'],'I have a big family. My father is a farmer and my mother is a cook. I have two sisters. Their names are Ha and Vy. My sister Ha has long hair. We have a cat. Its name is Bo.']),
+
+D(5,'there is / there are',['There is + a/an + danh từ số ít','There are + danh từ số nhiều','Câu hỏi: Is there a...? Are there any...?'],
+[['There is a bed.','Có một cái giường.'],['There are two lamps.','Có hai cái đèn.'],['There isn’t a TV.','Không có tivi.'],['Are there any chairs?','Có cái ghế nào không?']],
+[['house','/haʊs/','ngôi nhà','My house is small.'],['kitchen','/ˈkɪtʃən/','nhà bếp','The kitchen is clean.'],['bedroom','/ˈbedruːm/','phòng ngủ','This is my bedroom.'],['bathroom','/ˈbæθruːm/','phòng tắm','Where is the bathroom?'],['sofa','/ˈsoʊfə/','ghế sofa','The sofa is soft.'],['yard','/jɑːrd/','sân','We play in the yard.']],
+['Our new apartment','Our new apartment is nice. There are two bedrooms and one bathroom. There is a big sofa in the living room. There isn’t a yard, but there are many plants by the window.'],
+[['How many bedrooms are there?',['One','Two','Three'],1,'“There are two bedrooms.”'],['Is there a yard?',['No, there isn’t.','Yes, there is.','No, there aren’t.'],0,'“There isn’t a yard.”'],['Where are the plants?',['In the bathroom','In the yard','By the window'],2,'“by the window” là cạnh cửa sổ.']],
+['Tả nhà hoặc phòng của bạn.',30,['My home is ___.','There is a ___.','There are ___.','There isn’t a ___.'],['There is đi với số ít','There are đi với số nhiều'],'My home is small but nice. There is one bedroom and there is a kitchen. There are two chairs and a table. There isn’t a sofa. There are some flowers in the yard. I love my home.']),
+
+D(6,'Giới từ chỉ nơi chốn, thời gian',['in (trong) · on (trên) · under (dưới) · next to (cạnh)','at + giờ · on + thứ, ngày · in + tháng, năm, buổi','Ngoại lệ: at night'],
+[['The cat is under the table.','Con mèo ở dưới bàn.'],['See you at five.','Gặp bạn lúc 5 giờ.'],['I swim on Sunday.','Tôi bơi vào Chủ nhật.'],['It is hot in June.','Tháng Sáu trời nóng.']],
+[['bank','/bæŋk/','ngân hàng','The bank is closed.'],['park','/pɑːrk/','công viên','Let’s go to the park.'],['school','/skuːl/','trường học','My school is near.'],['supermarket','/ˈsuːpərmɑːrkɪt/','siêu thị','I shop at the supermarket.'],['next to','/nekst tə/','bên cạnh','Sit next to me.'],['between','/bɪˈtwiːn/','ở giữa','It is between two shops.']],
+['My street','I live on Green Street. There is a park next to my house. The supermarket is between the bank and the school. On Saturday, I go to the park at seven in the morning.'],
+[['What is next to the house?',['A bank','A school','A park'],2,'“a park next to my house.”'],['Where is the supermarket?',['Between the bank and the school','Next to the park','Under the bank'],0,'between A and B là ở giữa A và B.'],['When does the writer go to the park?',['On Sunday','On Saturday','At night'],1,'“On Saturday”.']],
+['Tả khu phố của bạn.',30,['I live on/in ___.','There is a ___ next to ___.','The ___ is between ___ and ___.','On ___, I go to ___.'],['Có 2 giới từ chỉ nơi chốn','Dùng đúng at/on/in'],'I live in a small town. There is a market next to my house. The school is between the park and the bank. On Sunday, I go to the park at six in the morning with my friends.']),
+
+D(7,'can / can’t',['S + can + V nguyên mẫu (mọi ngôi)','Phủ định: can’t + V','Câu hỏi: Can + S + V?'],
+[['I can swim.','Tôi biết bơi.'],['He can’t drive.','Anh ấy không biết lái xe.'],['Can you help me?','Bạn giúp tôi được không?'],['Yes, I can.','Được chứ.']],
+[['swim','/swɪm/','bơi','I can swim.'],['cook','/kʊk/','nấu ăn','Dad can cook.'],['drive','/draɪv/','lái xe','Can you drive?'],['sing','/sɪŋ/','hát','She can sing well.'],['dance','/dæns/','nhảy múa','We can dance.'],['speak','/spiːk/','nói','I speak a little English.']],
+['Can you help?','Nina is good at many things. She can cook and she can sing. She can speak English and French. She can’t drive, so she rides her bike to work. She can swim a little.'],
+[['Can Nina drive?',['Yes, she can.','No, she can’t.','Yes, a little.'],1,'“She can’t drive.”'],['How does she go to work?',['By bike','By bus','By car'],0,'“rides her bike”.'],['Which languages can she speak?',['English and Spanish','Only English','English and French'],2,'“English and French”.']],
+['Bạn làm được và chưa làm được gì?',25,['I can ___.','I can ___ very well.','I can’t ___.','I want to learn to ___.'],['Sau can là V nguyên mẫu','Có câu với can’t'],'I can cook and I can ride a motorbike. I can sing, but not very well. I can’t swim and I can’t drive a car. I want to learn to swim this summer.']),
+
+D(8,'Hiện tại tiếp diễn',['S + am/is/are + V-ing','Dùng cho việc đang xảy ra: now, right now','run → running · make → making'],
+[['I am reading now.','Tôi đang đọc.'],['She is cooking.','Cô ấy đang nấu ăn.'],['They aren’t sleeping.','Họ không đang ngủ.'],['What are you doing?','Bạn đang làm gì?']],
+[['read','/riːd/','đọc','He is reading.'],['run','/rʌn/','chạy','The boy is running.'],['sleep','/sliːp/','ngủ','The baby is sleeping.'],['rain','/reɪn/','mưa','It is raining.'],['wear','/wer/','mặc','I am wearing a hat.'],['right now','/raɪt naʊ/','ngay lúc này','I am busy right now.']],
+['At the park','It is Sunday and I am at the park. The sun is shining. Two boys are running. A woman is reading a book. My dog is sleeping under a tree. I am drinking lemonade.'],
+[['What are the boys doing?',['Sleeping','Reading','Running'],2,'“Two boys are running.”'],['Where is the dog?',['Under a tree','Next to the woman','In the house'],0,'“under a tree”.'],['What is the writer drinking?',['Coffee','Lemonade','Water'],1,'“drinking lemonade”.']],
+['Tả những gì đang diễn ra quanh bạn.',30,['Right now, I am ___.','I am wearing ___.','My ___ is ___ing.','It is ___.'],['Có am/is/are trước V-ing','Viết đúng đuôi -ing'],'Right now, I am sitting in my room. I am wearing a blue shirt. My mother is cooking dinner and my father is watching the news. It is raining outside. I am learning English.']),
+
+D(9,'Trạng từ tần suất',['always > usually > often > sometimes > never','Đứng trước động từ thường, đứng sau to be','Hỏi: How often do you ...?'],
+[['I always wash my hands.','Tôi luôn rửa tay.'],['He is often late.','Anh ấy hay đến muộn.'],['We sometimes eat out.','Thỉnh thoảng chúng tôi ăn ngoài.'],['She never smokes.','Cô ấy không bao giờ hút thuốc.']],
+[['always','/ˈɔːlweɪz/','luôn luôn','I always try.'],['usually','/ˈjuːʒuəli/','thường thường','I usually walk.'],['sometimes','/ˈsʌmtaɪmz/','thỉnh thoảng','I sometimes cook.'],['never','/ˈnevər/','không bao giờ','He never runs.'],['weekend','/ˈwiːkend/','cuối tuần','I rest on the weekend.'],['exercise','/ˈeksərsaɪz/','tập thể dục','I exercise daily.']],
+['Sara’s weekends','Sara usually gets up late on the weekend. She always cleans her room on Saturday. She often visits her grandma. She sometimes goes to the movies. She never works on Sunday.'],
+[['What does Sara always do on Saturday?',['Cleans her room','Works','Goes to the movies'],0,'“She always cleans her room on Saturday.”'],['Does she work on Sunday?',['Always','Never','Sometimes'],1,'“She never works on Sunday.”'],['Who does she often visit?',['Her friend','Her teacher','Her grandma'],2,'“visits her grandma”.']],
+['Cuối tuần bạn thường làm gì?',30,['On the weekend, I usually ___.','I always ___.','I sometimes ___.','I never ___.'],['Có 3 trạng từ tần suất','Đặt đúng vị trí'],'On the weekend, I usually get up at eight. I always clean my house. I often meet my friends for coffee. I sometimes cook for my family. I never work on Sunday.']),
+
+D(10,'was / were',['I/He/She/It was · You/We/They were','Phủ định: wasn’t / weren’t','Câu hỏi: Was/Were + S ...?'],
+[['I was at home.','Tôi đã ở nhà.'],['They were tired.','Họ đã mệt.'],['It wasn’t expensive.','Nó không đắt.'],['Were you there?','Bạn có ở đó không?']],
+[['yesterday','/ˈjestərdeɪ/','hôm qua','Yesterday was Monday.'],['last week','/læst wiːk/','tuần trước','I was busy last week.'],['party','/ˈpɑːrti/','bữa tiệc','The party was fun.'],['tired','/ˈtaɪərd/','mệt','I was tired.'],['beach','/biːtʃ/','bãi biển','We were at the beach.'],['great','/ɡreɪt/','tuyệt vời','It was great.']],
+['A great day','Yesterday was Sunday. My friends and I were at the beach. The weather was sunny. The water wasn’t cold. There were many people. We were tired in the evening, but we were happy.'],
+[['Where were they?',['At a party','At the beach','At school'],1,'“were at the beach”.'],['How was the water?',['Very cold','Dirty','Not cold'],2,'“wasn’t cold”.'],['How did they feel in the evening?',['Tired but happy','Sad','Angry'],0,'“tired ... but we were happy”.']],
+['Kể về ngày hôm qua.',30,['Yesterday was ___.','I was at ___.','The weather was ___.','My friends were ___.'],['Dùng đúng was/were','Có từ chỉ quá khứ'],'Yesterday was Saturday. I was at home in the morning. The weather was rainy and cool. In the evening, my friends and I were at a party. The food was great and we were very happy.']),
+
+D(11,'Quá khứ đơn',['Động từ có quy tắc: V-ed','Bất quy tắc: go→went, eat→ate, see→saw, buy→bought','Phủ định, câu hỏi: didn’t / Did + V nguyên mẫu'],
+[['I watched TV.','Tôi đã xem tivi.'],['She went home.','Cô ấy đã về nhà.'],['We didn’t eat.','Chúng tôi đã không ăn.'],['Did you see it?','Bạn thấy nó chưa?']],
+[['visit','/ˈvɪzɪt/','thăm','I visited Hue.'],['travel','/ˈtrævəl/','du lịch','We traveled by train.'],['bought','/bɔːt/','đã mua','I bought a hat.'],['took','/tʊk/','đã chụp, đã lấy','He took photos.'],['ate','/eɪt/','đã ăn','We ate fish.'],['ago','/əˈɡoʊ/','cách đây','two days ago']],
+['A short trip','Last month, Jack traveled to New York. He went by train. He visited a museum and walked in Central Park. He took many photos. He ate pizza, but he didn’t buy any souvenirs.'],
+[['How did Jack travel?',['By plane','By train','By car'],1,'“He went by train.”'],['What did he eat?',['Pizza','Fish','Noodles'],0,'“He ate pizza.”'],['Did he buy souvenirs?',['Yes, he did.','Yes, a lot.','No, he didn’t.'],2,'“didn’t buy any souvenirs”.']],
+['Kể về một chuyến đi.',40,['Last ___, I went to ___.','I traveled by ___.','I visited ___.','I ate ___.','I didn’t ___.'],['Động từ ở quá khứ','Sau didn’t là V nguyên mẫu'],'Last summer, I went to Da Lat with my family. We traveled by bus. We visited a big flower garden and a lake. I took many photos. We ate hot soup at night. I didn’t want to go home. It was a wonderful trip.']),
+
+D(12,'be going to',['S + am/is/are going to + V','Dùng cho kế hoạch, dự định','Phủ định: am/is/are not going to + V'],
+[['I am going to study.','Tôi sẽ học.'],['He is going to move.','Anh ấy sắp chuyển nhà.'],['We aren’t going to drive.','Chúng tôi sẽ không lái xe.'],['Are you going to come?','Bạn sẽ đến chứ?']],
+[['tomorrow','/təˈmɑːroʊ/','ngày mai','See you tomorrow.'],['next week','/nekst wiːk/','tuần sau','I start next week.'],['plan','/plæn/','kế hoạch','I have a plan.'],['vacation','/veɪˈkeɪʃən/','kỳ nghỉ','My vacation is in July.'],['birthday','/ˈbɜːrθdeɪ/','sinh nhật','Today is my birthday.'],['invite','/ɪnˈvaɪt/','mời','I will invite Ann.']],
+['Birthday plans','Next Friday is Emma’s birthday. She is going to have a small party at home. She is going to invite six friends. Her mom is going to make a cake. They aren’t going to dance. They are going to play games.'],
+[['When is Emma’s birthday?',['Next Friday','Tomorrow','Next month'],0,'“Next Friday”.'],['Who is going to make the cake?',['Emma','Her friend','Her mom'],2,'“Her mom is going to make a cake.”'],['What are they going to do?',['Dance','Play games','Watch a movie'],1,'“play games”.']],
+['Viết về kế hoạch tuần sau.',30,['Next week, I am going to ___.','On ___, I am going to ___.','I am not going to ___.'],['Đủ be + going to + V','Có thời gian tương lai'],'Next week, I am going to study English every evening. On Saturday, I am going to visit my parents. We are going to cook lunch together. On Sunday, I am not going to work. I am going to relax.']),
+
+D(13,'Đọc hiểu và viết email',['Mở đầu: Hi Anna, / Dear Mr. Lee,','Kết thúc: Best, / Thanks,','Đọc câu hỏi trước, rồi tìm từ khóa trong bài'],
+[['How are you?','Bạn khỏe không?'],['Can you come?','Bạn đến được không?'],['Please write back soon.','Hồi âm sớm nhé.'],['See you soon.','Hẹn sớm gặp lại.']],
+[['email','/ˈiːmeɪl/','thư điện tử','Send me an email.'],['subject','/ˈsʌbdʒɪkt/','tiêu đề','Write a subject.'],['meet','/miːt/','gặp','Let’s meet at noon.'],['free','/friː/','rảnh, miễn phí','Are you free?'],['bring','/brɪŋ/','mang theo','Bring some water.'],['reply','/rɪˈplaɪ/','trả lời','Please reply today.']],
+['An invitation','Hi Sam, Are you free on Sunday? We are going to have a picnic at River Park. Let’s meet at the gate at 10 a.m. I am going to bring sandwiches. Can you bring some drinks? Please reply by Friday. Best, Kate'],
+[['Why is Kate writing?',['To invite Sam','To say sorry','To ask for money'],0,'Cô ấy mời Sam đi picnic.'],['What should Sam bring?',['Sandwiches','Drinks','A cake'],1,'“Can you bring some drinks?”'],['When should Sam reply?',['By Sunday','At 10 a.m.','By Friday'],2,'by Friday là chậm nhất thứ Sáu.']],
+['Viết email trả lời Kate: nhận lời, nói bạn mang gì, hỏi thêm một câu.',30,['Hi Kate,','Thanks for your email.','Yes, I am free ___.','I can bring ___.','Can I ___?','Best,'],['Có lời chào và ký tên','Trả lời đủ 3 ý'],'Hi Kate, Thanks for your email. Yes, I am free on Sunday and I would love to come. I can bring some orange juice and water. Can I bring my sister too? See you at the gate. Best, Sam']),
+
+D(14,'Tổng ôn A1',['Thói quen: hiện tại đơn · Đang làm: am/is/are + V-ing','Đã qua: V-ed hoặc V2 · Kế hoạch: be going to','Khả năng: can · Sự tồn tại: there is/are'],
+[['I work every day.','Ngày nào tôi cũng làm.'],['I am working now.','Tôi đang làm.'],['I worked yesterday.','Hôm qua tôi đã làm.'],['I am going to work.','Tôi sẽ đi làm.']],
+[['learn','/lɜːrn/','học được','I learn new words.'],['practice','/ˈpræktɪs/','luyện tập','I practice every day.'],['improve','/ɪmˈpruːv/','tiến bộ','My English can improve.'],['easy','/ˈiːzi/','dễ','This is easy.'],['difficult','/ˈdɪfɪkəlt/','khó','Listening is difficult.'],['goal','/ɡoʊl/','mục tiêu','My goal is A2.']],
+['My English','Two weeks ago, Huy started an English course. Now he studies every night. He can introduce himself and write short emails. Listening is still difficult for him. Next month, he is going to read an A2 book.'],
+[['When did Huy start?',['Two days ago','Two weeks ago','Last year'],1,'“Two weeks ago”.'],['What is difficult for him?',['Listening','Writing emails','Reading'],0,'“Listening is still difficult.”'],['What is he going to do next month?',['Take a trip','Teach English','Read an A2 book'],2,'“read an A2 book”.']],
+['Viết về hành trình học tiếng Anh của bạn: đã học gì, làm được gì, kế hoạch.',50,['Two weeks ago, I ___.','Now I can ___.','___ is difficult for me.','Every day, I ___.','Next month, I am going to ___.'],['Có quá khứ, hiện tại, tương lai','Có can','Đã đọc lại để sửa lỗi'],'Two weeks ago, I started to learn English again. I studied grammar and new words every day. Now I can talk about my family, my home and my plans. Speaking is still difficult for me, but I practice every evening. Next month, I am going to read an A2 book and watch easy videos.'])
+];
+
+/* Đối chiếu English File Elementary 3rd ed: [File, công thức bổ sung, ví dụ bổ sung] */
+const BOOK={
+1:['1A–1B',[],[]],
+2:['2A–2C',['Tính từ đứng trước danh từ, không thêm -s','Mệnh lệnh: V / Don’t + V / Let’s + V'],[['two red cars','hai chiếc ô tô đỏ'],['Don’t run. Let’s walk.','Đừng chạy. Mình đi bộ nhé.']]],
+3:['3A–3C',['Câu hỏi: từ hỏi + do/does + S + V?'],[['Where do you live?','Bạn sống ở đâu?']]],
+4:['1C, 4A',['Sở hữu: tên + ’s'],[['This is Anna’s bag.','Đây là túi của Anna.']]],
+5:['8B–8C',['Quá khứ: there was / there were','some (khẳng định) · any (phủ định, câu hỏi)'],[['There were some old chairs.','Đã có vài cái ghế cũ.']]],
+6:['4B',[],[]],
+7:['5A',[],[]],
+8:['5B–6C',['Hằng ngày: hiện tại đơn · Đang diễn ra: tiếp diễn','Tân ngữ: me, you, him, her, it, us, them','like / love / hate + V-ing'],[['I like him.','Tôi quý anh ấy.'],['She loves dancing.','Cô ấy thích nhảy.']]],
+9:['4C',[],[]],
+10:['7A',[],[]],
+11:['7B–8A',[],[]],
+12:['10B–10C',['be going to còn dùng để dự đoán'],[['Look! It’s going to rain.','Nhìn kìa! Trời sắp mưa.']]],
+13:['9A–11C',['Đếm được: How many · Không đếm được: How much','So sánh hơn: -er / more + than','So sánh nhất: the -est / the most','Trạng từ: slow → slowly · want/need + to V','Mạo từ: a (nhắc lần đầu) · the (đã xác định)'],[['How much water do you drink?','Bạn uống bao nhiêu nước?'],['Bo is taller than me.','Bo cao hơn tôi.'],['It’s the most expensive one.','Đó là cái đắt nhất.'],['I want to speak slowly.','Tôi muốn nói chậm.']]],
+14:['12A–12C',['Hiện tại hoàn thành: have/has + V3 (không nói rõ lúc nào)','Có thời điểm cụ thể: dùng quá khứ đơn'],[['Have you ever been to Japan?','Bạn đã từng đến Nhật chưa?'],['I went there in 2024.','Tôi đến đó năm 2024.']]]
+};
+COURSE_DATA.forEach(d=>{const b=BOOK[d.day];if(!b)return;d.title+=' (File '+b[0]+')';d.theory.rules.push(...b[1]);d.theory.examples.push(...b[2])});
+
+/* ===== THÊM TỪ, ĐOẠN ĐỌC VÀ CÂU HỎI ===== */
+const THEM=[[[["age","eɪdʒ","tuổi","What is your age?"],["city","ˈsɪti","thành phố","Hue is a city."],["country","ˈkʌntri","đất nước","Vietnam is my country."],["busy","ˈbɪzi","bận rộn","I am busy."],["hungry","ˈhʌŋɡri","đói","He is hungry."],["married","ˈmærid","đã kết hôn","She is married."],["single","ˈsɪŋɡəl","độc thân","I am single."]],"Tom is thirty. He is married. His city in the United States is Chicago. Today we are busy and hungry.","Tom 30 tuổi, đã kết hôn. Thành phố của anh ấy ở Mỹ là Chicago. Hôm nay chúng mình bận và đói.",[["True or False: Tom is single.",["True","False"],1,"He is married."],["Today we are busy and ___.",["hungry","sad","single"],0,"Đọc lại đoạn cuối bài: đáp án là “hungry”."]]],[[["phone","foʊn","điện thoại","This is my phone."],["key","kiː","chìa khóa","Where is my key?"],["wallet","ˈwɑːlɪt","cái ví","My wallet is old."],["clock","klɑːk","đồng hồ treo, để bàn","That is a nice clock."],["umbrella","ʌmˈbrelə","cái ô","Take an umbrella."],["glasses","ˈɡlæsɪz","kính mắt","These are my glasses."],["notebook","ˈnoʊtbʊk","quyển vở","I write in my notebook."]],"My phone and my wallet are next to the laptop. My glasses are on a notebook. I do not have my key. It is at home.","Điện thoại và ví của tôi ở cạnh máy tính. Kính của tôi ở trên một quyển vở. Tôi không mang chìa khóa. Nó ở nhà.",[["True or False: The glasses are on a notebook.",["True","False"],0,"“My glasses are on a notebook.”"],["The ___ is at home.",["wallet","key","phone"],1,"Đọc lại đoạn cuối bài: đáp án là “key”."]]],[[["shower","ˈʃaʊər","tắm vòi sen","I take a shower."],["lunch","lʌntʃ","bữa trưa","I have lunch at noon."],["dinner","ˈdɪnər","bữa tối","We cook dinner."],["early","ˈɜːrli","sớm","She gets up early."],["walk","wɔːk","đi bộ","They walk to school."],["listen","ˈlɪsən","nghe","I listen to music."],["weekday","ˈwiːkdeɪ","ngày trong tuần","I work on weekdays."]],"On weekdays, Ben takes a shower before breakfast. He has lunch at work. After dinner, he listens to music.","Ngày trong tuần, Ben tắm trước bữa sáng. Anh ấy ăn trưa ở chỗ làm. Sau bữa tối, anh ấy nghe nhạc.",[["True or False: Ben has lunch at home.",["True","False"],1,"“He has lunch at work.”"],["After dinner, he listens to ___.",["the radio","his mom","music"],2,"Đọc lại đoạn cuối bài: đáp án là “music”."]]],[[["son","sʌn","con trai","They have a son."],["daughter","ˈdɔːtər","con gái","Her daughter is five."],["husband","ˈhʌzbənd","chồng","Her husband is a chef."],["wife","waɪf","vợ","His wife is a doctor."],["uncle","ˈʌŋkəl","chú, cậu, bác trai","My uncle is funny."],["aunt","ænt","cô, dì, bác gái","I visit my aunt."],["cousin","ˈkʌzən","anh chị em họ","My cousin is tall."]],"My aunt and uncle live near us. They have a daughter, Zoe. She is my cousin. She has short hair and green eyes.","Cô và chú mình sống gần nhà. Họ có một con gái tên Zoe, là em họ mình. Em ấy có tóc ngắn và mắt xanh lá.",[["True or False: Zoe has long hair.",["True","False"],1,"“She has short hair.”"],["Zoe is Mia’s ___.",["sister","cousin","aunt"],1,"Đọc lại đoạn cuối bài: đáp án là “cousin”."]]],[[["table","ˈteɪbəl","cái bàn","Dinner is on the table."],["lamp","læmp","cái đèn","Turn on the lamp."],["mirror","ˈmɪrər","gương","Look in the mirror."],["fridge","frɪdʒ","tủ lạnh","Milk is in the fridge."],["closet","ˈklɑːzɪt","tủ quần áo","My closet is full."],["wall","wɔːl","bức tường","The wall is white."],["floor","flɔːr","sàn nhà","The bag is on the floor."]],"In the kitchen, there is a fridge and a round table. There are some pictures on the wall. There isn’t a mirror.","Trong bếp có tủ lạnh và một bàn tròn. Trên tường có vài bức tranh. Không có gương.",[["True or False: There is a mirror in the kitchen.",["True","False"],1,"“There isn’t a mirror.”"],["There are some pictures on the ___.",["floor","table","wall"],2,"Đọc lại đoạn cuối bài: đáp án là “wall”."]]],[[["hospital","ˈhɑːspɪtəl","bệnh viện","The hospital is big."],["library","ˈlaɪbreri","thư viện","I read at the library."],["restaurant","ˈrestərɑːnt","nhà hàng","We eat at a restaurant."],["station","ˈsteɪʃən","nhà ga","The station is far."],["behind","bɪˈhaɪnd","phía sau","The park is behind us."],["near","nɪr","gần","I live near here."],["across from","əˈkrɔːs frʌm","đối diện","It is across from the bank."]],"There is a library across from my house. A small restaurant is behind the bank. The station is not near, so I take the bus.","Đối diện nhà tôi có thư viện. Sau ngân hàng có một nhà hàng nhỏ. Nhà ga không gần nên tôi đi xe buýt.",[["True or False: The station is near the house.",["True","False"],1,"“The station is not near.”"],["The restaurant is ___ the bank.",["behind","under","between"],0,"Đọc lại đoạn cuối bài: đáp án là “behind”."]]],[[["draw","drɔː","vẽ","I can draw."],["ride","raɪd","đạp, cưỡi","I ride a bike."],["climb","klaɪm","leo trèo","Cats can climb."],["paint","peɪnt","sơn, vẽ màu","She can paint."],["fix","fɪks","sửa chữa","Can you fix it?"],["guitar","ɡɪˈtɑːr","đàn ghi ta","He has a guitar."],["well","wel","giỏi, tốt","You sing well."]],"Nina can draw very well. She can’t play the guitar, but she wants to learn. Her brother can fix bikes.","Nina vẽ rất giỏi. Cô ấy không biết chơi ghi ta nhưng muốn học. Anh của cô ấy biết sửa xe đạp.",[["True or False: Nina can play the guitar.",["True","False"],1,"“She can’t play the guitar.”"],["Her brother can ___ bikes.",["draw","fix","climb"],1,"Đọc lại đoạn cuối bài: đáp án là “fix”."]]],[[["sit","sɪt","ngồi","Please sit here."],["stand","stænd","đứng","They are standing."],["talk","tɔːk","nói chuyện","We are talking."],["laugh","læf","cười","The baby is laughing."],["fly","flaɪ","bay","Birds fly."],["bird","bɜːrd","con chim","A bird is singing."],["grass","ɡræs","cỏ","Sit on the grass."]],"Some birds are flying. Two girls are sitting on the grass. They are talking and laughing. Nobody is working.","Vài con chim đang bay. Hai cô gái ngồi trên cỏ, vừa nói chuyện vừa cười. Không ai đang làm việc.",[["True or False: The girls are standing.",["True","False"],1,"“Two girls are sitting.”"],["Some birds are ___.",["swimming","sleeping","flying"],2,"Đọc lại đoạn cuối bài: đáp án là “flying”."]]],[[["hardly ever","ˈhɑːrdli ˈevər","hiếm khi","I hardly ever cry."],["once","wʌns","một lần","I swim once a week."],["twice","twaɪs","hai lần","I run twice a week."],["gym","dʒɪm","phòng tập","He goes to the gym."],["clean","kliːn","dọn dẹp, sạch","I clean my room."],["shop","ʃɑːp","mua sắm, cửa hàng","We shop on Sunday."],["rest","rest","nghỉ ngơi","You should rest."]],"Sara goes to the gym twice a week. She hardly ever watches TV. Once a month, she shops with her mom.","Sara đi tập hai lần một tuần. Cô ấy hiếm khi xem tivi. Mỗi tháng một lần, cô ấy đi mua sắm với mẹ.",[["True or False: Sara often watches TV.",["True","False"],1,"“She hardly ever watches TV.”"],["She goes to the gym ___ a week.",["once","twice","never"],1,"Đọc lại đoạn cuối bài: đáp án là “twice”."]]],[[["born","bɔːrn","được sinh ra","I was born in Hue."],["child","tʃaɪld","đứa trẻ","I was a happy child."],["quiet","ˈkwaɪət","yên tĩnh, ít nói","The room was quiet."],["noisy","ˈnɔɪzi","ồn ào","The street is noisy."],["crowded","ˈkraʊdɪd","đông đúc","The bus was crowded."],["hot","hɑːt","nóng","It was hot."],["boring","ˈbɔːrɪŋ","chán","The film was boring."]],"The beach was crowded and noisy at noon. It was very hot. The day wasn’t boring at all.","Buổi trưa bãi biển đông và ồn. Trời rất nóng. Cả ngày không hề chán.",[["True or False: The beach was quiet at noon.",["True","False"],1,"“crowded and noisy”."],["It was very ___.",["cold","boring","hot"],2,"Đọc lại đoạn cuối bài: đáp án là “hot”."]]],[[["saw","sɔː","đã thấy","I saw a bird."],["made","meɪd","đã làm","She made a cake."],["met","met","đã gặp","I met Ann."],["came","keɪm","đã đến","He came late."],["slept","slept","đã ngủ","I slept well."],["map","mæp","bản đồ","I have a map."],["ticket","ˈtɪkɪt","vé","I bought a ticket."]],"Jack bought a ticket and a map. He met a friend there. They saw a famous bridge. He slept well that night.","Jack mua vé và bản đồ. Anh ấy gặp một người bạn ở đó. Họ ngắm một cây cầu nổi tiếng. Đêm đó anh ấy ngủ ngon.",[["True or False: Jack met a friend in New York.",["True","False"],0,"“He met a friend there.”"],["He bought a ticket and a ___.",["map","hat","book"],0,"Đọc lại đoạn cuối bài: đáp án là “map”."]]],[[["gift","ɡɪft","quà","This is a gift for you."],["candle","ˈkændəl","cây nến","Light the candle."],["guest","ɡest","khách mời","The guests are here."],["celebrate","ˈselɪbreɪt","ăn mừng","We celebrate together."],["wish","wɪʃ","chúc, ước","I wish you luck."],["tonight","təˈnaɪt","tối nay","I am free tonight."],["soon","suːn","sớm, chẳng bao lâu","See you soon."]],"Her guests are going to bring gifts. There are going to be ten candles on the cake. They are going to celebrate until nine.","Khách sẽ mang quà. Trên bánh sẽ có mười cây nến. Họ sẽ ăn mừng đến 9 giờ.",[["True or False: The guests are going to bring gifts.",["True","False"],0,"“going to bring gifts”."],["There are going to be ten ___.",["friends","candles","games"],1,"Đọc lại đoạn cuối bài: đáp án là “candles”."]]],[[["message","ˈmesɪdʒ","tin nhắn","Send me a message."],["invitation","ˌɪnvɪˈteɪʃən","lời mời","Thanks for the invitation."],["join","dʒɔɪn","tham gia","Can you join us?"],["maybe","ˈmeɪbi","có lẽ","Maybe I can come."],["fruit","fruːt","trái cây","I like fruit."],["juice","dʒuːs","nước ép","Orange juice, please."],["noon","nuːn","buổi trưa","Come at noon."]],"P.S. My sister wants to join us. She is going to bring fruit. If it rains, we can meet at my house at noon.","Tái bút: Em gái mình muốn đi cùng và sẽ mang trái cây. Nếu mưa, mình gặp ở nhà mình lúc trưa.",[["True or False: Kate’s sister is going to bring juice.",["True","False"],1,"“She is going to bring fruit.”"],["If it rains, they can meet at Kate’s ___.",["school","office","house"],2,"Đọc lại đoạn cuối bài: đáp án là “house”."]]],[[["word","wɜːrd","từ","I learn a new word."],["sentence","ˈsentəns","câu","Read the sentence."],["question","ˈkwestʃən","câu hỏi","I have a question."],["answer","ˈænsər","câu trả lời","This answer is right."],["mistake","mɪˈsteɪk","lỗi sai","Mistakes are OK."],["remember","rɪˈmembər","nhớ","I remember you."],["forget","fərˈɡet","quên","Don’t forget."]],"He writes ten new words every day. Sometimes he forgets them, so he reads his notebook again. He isn’t afraid of mistakes.","Ngày nào Huy cũng viết mười từ mới. Đôi khi anh ấy quên nên đọc lại vở. Anh ấy không sợ sai.",[["True or False: Huy never forgets words.",["True","False"],1,"“Sometimes he forgets them.”"],["He isn’t afraid of ___.",["mistakes","emails","books"],0,"Đọc lại đoạn cuối bài: đáp án là “mistakes”."]]]];
+COURSE_DATA.forEach((d,i)=>{const [w,t,,qs]=THEM[i];d.vocab.push(...w.map(([a,ipa,vi,ex])=>[a,'/'+ipa+'/',vi,ex]));d.reading.text+=' '+t;d.reading.questions.push(...qs.map(([q,options,answer,explain])=>({q,options,answer,explain})))});
+
+/* ===== TỪ ĐỢT 3: từ|phiên âm|nghĩa|câu ví dụ|nghĩa câu. Mỗi ngày cách nhau bằng dấu # ===== */
+const EXTRA=`first name|fɜːrst neɪm|tên gọi|My first name is Linh.|Tên của tôi là Linh.
+last name|læst neɪm|họ|His last name is Brown.|Họ của anh ấy là Brown.
+young|jʌŋ|trẻ|We are young.|Chúng tôi còn trẻ.
+tall|tɔːl|cao|My teacher is tall.|Giáo viên của tôi cao.
+thirsty|ˈθɜːrsti|khát|I am very thirsty.|Tôi rất khát.
+friendly|ˈfrendli|thân thiện|They are friendly.|Họ thân thiện.
+#
+computer|kəmˈpjuːtər|máy vi tính|This computer is new.|Máy tính này mới.
+pencil|ˈpensəl|bút chì|That is a red pencil.|Kia là bút chì đỏ.
+dictionary|ˈdɪkʃəneri|từ điển|I need a dictionary.|Tôi cần một quyển từ điển.
+camera|ˈkæmrə|máy ảnh|My camera is small.|Máy ảnh của tôi nhỏ.
+magazine|ˌmæɡəˈziːn|tạp chí|This is a fashion magazine.|Đây là tạp chí thời trang.
+coin|kɔɪn|đồng xu|I have a coin.|Tôi có một đồng xu.
+#
+brush|brʌʃ|đánh, chải|I brush my teeth.|Tôi đánh răng.
+drink|drɪŋk|uống|We drink tea.|Chúng tôi uống trà.
+finish|ˈfɪnɪʃ|kết thúc, làm xong|I finish work at five.|Tôi tan làm lúc 5 giờ.
+relax|rɪˈlæks|thư giãn|They relax at home.|Họ thư giãn ở nhà.
+arrive|əˈraɪv|đến nơi|The students arrive at eight.|Học sinh đến lúc 8 giờ.
+leave|liːv|rời đi|We leave home early.|Chúng tôi ra khỏi nhà sớm.
+#
+baby|ˈbeɪbi|em bé|The baby is cute.|Em bé dễ thương.
+grandfather|ˈɡrænfɑːðər|ông|My grandfather is old.|Ông tôi đã già.
+twins|twɪnz|cặp sinh đôi|The twins look happy.|Cặp sinh đôi trông vui.
+beautiful|ˈbjuːtɪfəl|xinh đẹp|She has beautiful eyes.|Cô ấy có đôi mắt đẹp.
+curly|ˈkɜːrli|xoăn|He has curly hair.|Anh ấy có tóc xoăn.
+kind|kaɪnd|tốt bụng|Our neighbor is kind.|Hàng xóm của chúng tôi tốt bụng.
+#
+garden|ˈɡɑːrdən|vườn|There are flowers in the garden.|Có hoa trong vườn.
+garage|ɡəˈrɑːʒ|nhà để xe|The car is in the garage.|Ô tô ở trong nhà để xe.
+stairs|sterz|cầu thang|The stairs are narrow.|Cầu thang hẹp.
+shelf|ʃelf|cái kệ|There is a book on the shelf.|Có một quyển sách trên kệ.
+pillow|ˈpɪloʊ|cái gối|This pillow is soft.|Cái gối này mềm.
+curtain|ˈkɜːrtən|rèm cửa|Please open the curtain.|Làm ơn mở rèm ra.
+#
+market|ˈmɑːrkɪt|chợ|The market opens early.|Chợ mở sớm.
+pharmacy|ˈfɑːrməsi|hiệu thuốc|Is there a pharmacy here?|Ở đây có hiệu thuốc không?
+bakery|ˈbeɪkəri|tiệm bánh|The bakery smells good.|Tiệm bánh thơm quá.
+corner|ˈkɔːrnər|góc đường|The shop is on the corner.|Cửa hàng ở góc đường.
+left|left|bên trái|Turn left here.|Rẽ trái ở đây.
+right|raɪt|bên phải|The bank is on the right.|Ngân hàng ở bên phải.
+#
+jump|dʒʌmp|nhảy|The dog can jump.|Con chó biết nhảy.
+type|taɪp|gõ phím|I can type fast.|Tôi gõ phím nhanh.
+sew|soʊ|may vá|My mother can sew.|Mẹ tôi biết may.
+skate|skeɪt|trượt băng, trượt patin|Can you skate?|Bạn biết trượt không?
+help|help|giúp đỡ|I can help you.|Tôi có thể giúp bạn.
+carry|ˈkæri|mang, xách|He can carry the box.|Anh ấy xách được cái hộp.
+#
+cry|kraɪ|khóc|Why do you cry?|Sao bạn khóc?
+smile|smaɪl|mỉm cười|Please smile for the photo.|Cười lên để chụp ảnh nhé.
+wait|weɪt|chờ đợi|I wait for the bus.|Tôi chờ xe buýt.
+snow|snoʊ|tuyết|The snow is white.|Tuyết màu trắng.
+jacket|ˈdʒækɪt|áo khoác|She has a warm jacket.|Cô ấy có áo khoác ấm.
+shoes|ʃuːz|đôi giày|These shoes are comfortable.|Đôi giày này thoải mái.
+#
+often|ˈɔːfən|thường xuyên|I often read at night.|Tôi hay đọc sách buổi tối.
+daily|ˈdeɪli|hằng ngày|This is my daily routine.|Đây là thói quen hằng ngày của tôi.
+monthly|ˈmʌnθli|hằng tháng|We have a monthly meeting.|Chúng tôi họp hằng tháng.
+hobby|ˈhɑːbi|sở thích|My hobby is fishing.|Sở thích của tôi là câu cá.
+museum|mjuˈziːəm|bảo tàng|We go to the museum.|Chúng tôi đi bảo tàng.
+concert|ˈkɑːnsərt|buổi hòa nhạc|The concert starts at seven.|Buổi hòa nhạc bắt đầu lúc 7 giờ.
+#
+village|ˈvɪlɪdʒ|làng|My village was small.|Làng tôi từng nhỏ.
+famous|ˈfeɪməs|nổi tiếng|He was a famous singer.|Ông ấy từng là ca sĩ nổi tiếng.
+poor|pʊr|nghèo|They were poor.|Họ từng nghèo.
+afraid|əˈfreɪd|sợ|I was afraid of dogs.|Tôi từng sợ chó.
+excited|ɪkˈsaɪtɪd|hào hứng|The kids were excited.|Bọn trẻ rất hào hứng.
+absent|ˈæbsənt|vắng mặt|She was absent yesterday.|Hôm qua cô ấy vắng mặt.
+#
+found|faʊnd|đã tìm thấy|I found my key.|Tôi đã tìm thấy chìa khóa.
+lost|lɔːst|đã làm mất|He lost his wallet.|Anh ấy đã mất ví.
+gave|ɡeɪv|đã cho, đã tặng|She gave me a book.|Cô ấy đã tặng tôi một quyển sách.
+wrote|roʊt|đã viết|I wrote a letter.|Tôi đã viết một lá thư.
+swam|swæm|đã bơi|We swam in the lake.|Chúng tôi đã bơi trong hồ.
+drove|droʊv|đã lái xe|Dad drove to Hue.|Bố đã lái xe đến Huế.
+#
+future|ˈfjuːtʃər|tương lai|I think about the future.|Tôi nghĩ về tương lai.
+holiday|ˈhɑːlədeɪ|ngày lễ|Tet is a big holiday.|Tết là ngày lễ lớn.
+hotel|hoʊˈtel|khách sạn|We are going to book a hotel.|Chúng tôi sẽ đặt khách sạn.
+passport|ˈpæspɔːrt|hộ chiếu|Don’t forget your passport.|Đừng quên hộ chiếu.
+suitcase|ˈsuːtkeɪs|va li|I am going to pack my suitcase.|Tôi sẽ xếp va li.
+camp|kæmp|cắm trại|They are going to camp.|Họ sẽ đi cắm trại.
+#
+address|ˈædres|địa chỉ|What is your email address?|Địa chỉ email của bạn là gì?
+send|send|gửi|Please send the photo.|Làm ơn gửi ảnh.
+receive|rɪˈsiːv|nhận|Did you receive my note?|Bạn nhận được ghi chú của tôi chưa?
+meeting|ˈmiːtɪŋ|cuộc họp|The meeting is at two.|Cuộc họp lúc 2 giờ.
+schedule|ˈskedʒuːl|lịch trình|Check your schedule.|Xem lại lịch của bạn đi.
+available|əˈveɪləbəl|rảnh, có sẵn|Are you available on Monday?|Thứ Hai bạn rảnh không?
+#
+speak up|spiːk ʌp|nói to lên|Can you speak up?|Bạn nói to hơn được không?
+repeat|rɪˈpiːt|lặp lại|Please repeat the question.|Làm ơn nhắc lại câu hỏi.
+spell|spel|đánh vần|How do you spell it?|Từ đó đánh vần thế nào?
+understand|ˌʌndərˈstænd|hiểu|I understand the lesson.|Tôi hiểu bài.
+explain|ɪkˈspleɪn|giải thích|Can you explain this word?|Bạn giải thích từ này được không?
+pronounce|prəˈnaʊns|phát âm|How do you pronounce it?|Từ đó phát âm thế nào?`.split('#');
+const EXVI={};
+{const have=new Set(COURSE_DATA.flatMap(d=>d.vocab.map(v=>v[0].toLowerCase())));
+COURSE_DATA.forEach((d,i)=>EXTRA[i].trim().split('\n').forEach(l=>{const [w,ipa,vi,ex,exvi]=l.split('|');if(have.has(w))return;have.add(w);EXVI[w]=exvi;d.vocab.push([w,'/'+ipa+'/',vi,ex])}))}
+
+const $=id=>document.getElementById(id),KEY='anh14v1',TABS=['theory','vocab','reading','writing'];
+let S={done:{},drafts:{},scores:{},ans:{},checks:{},seen:{},streak:0,last:'',theme:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'};
+let canSave=true,cur=null,tab='theory',timer;
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){canSave=false;try{localStorage.setItem(KEY+'_bak',localStorage.getItem(KEY))}catch(_){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){canSave=false;toast('Trình duyệt này không lưu được tiến độ.')}}
+function toast(m){const t=$('toast');t.textContent=m;t.hidden=false;clearTimeout(timer);timer=setTimeout(()=>t.hidden=true,3000)}
+const dstr=(off=0)=>{const d=new Date();d.setDate(d.getDate()-off);return d.toDateString()};
+function mark(part){
+ if(cur.draft)return;
+ (S.done[cur.day]=S.done[cur.day]||{})[part]=1;
+ if(S.last!==dstr()){S.streak=S.last===dstr(1)?S.streak+1:1;S.last=dstr()}
+ save();
+}
+const count=d=>Object.keys(S.done[d]||{}).length;
+
+function speak(text){
+ const fail=()=>toast('Máy chưa đọc được. Hãy cài giọng tiếng Anh (Mỹ) offline.');
+ if(!('speechSynthesis' in window)||!window.SpeechSynthesisUtterance)return fail();
+ try{
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.85;
+  const v=speechSynthesis.getVoices().filter(v=>/en[-_]US/i.test(v.lang));
+  if(v.length)u.voice=v.find(x=>x.localService)||v[0];
+  u.onerror=e=>{if(!/cancel|interrupt/.test(e.error))fail()};
+  speechSynthesis.speak(u);
+ }catch(e){fail()}
+}
+function el(tag,cls,html,click){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;if(click)e.onclick=click;return e}
+function add(...a){const e=el(...a);$('app').append(e);return e}
+function navBtn(icon,label,on,click){$('nav').append(el('button',on?'on':'',`<span>${icon}</span>${label}`,click))}
+function theme(){S.theme=S.theme==='dark'?'light':'dark';save();render(true)}
+
+function home(){
+ const total=COURSE_DATA.reduce((n,d)=>n+count(d.day),0),pct=Math.round(total/(COURSE_DATA.length*4)*100);
+ const streak=(S.last===dstr()||S.last===dstr(1))?S.streak:0;
+ add('h1','','14 ngày tiếng Anh A1');
+ add('div','box',`<b>Tiến độ ${pct}%</b> · 🔥 Streak ${streak} ngày<div class="bar"><i style="width:${pct}%"></i></div>`);
+ if(!canSave)add('div','box no','Trình duyệt đang chặn lưu dữ liệu. Hãy mở file bằng trình duyệt khác.');
+ COURSE_DATA.forEach(d=>{
+  const st=d.day<5?1:d.day<10?2:3;
+  if([1,5,10].includes(d.day))add('h2','',['Chặng 1: Cấp cứu gốc rễ','Chặng 2: Xây nền tăng tốc','Chặng 3: Thực chiến CEFR'][st-1]).style.color=`var(--s${st})`;
+  const b=add('button','day',`<b>${d.day}</b><span>${d.title}${d.draft?'<br><small class="mute">Khung mẫu, chưa có bài</small>':''}</span>${count(d.day)===4?'✅':count(d.day)+'/4'}`,()=>location.hash=d.day+'-theory');
+  b.style.setProperty('--c',`var(--s${st})`);
+ });
+ navBtn('🏠','Lộ trình',true,()=>scrollTo(0,0));
+ navBtn('▶️','Học tiếp',false,()=>location.hash=(COURSE_DATA.find(d=>count(d.day)<4)||COURSE_DATA[0]).day+'-theory');
+ navBtn(S.theme==='dark'?'☀️':'🌙','Sáng/Tối',false,theme);
+}
+
+const views={
+theory(d){
+ d.theory.rules.forEach(r=>add('div','box',`<b>${r}</b>`));
+ add('div','box','<table>'+d.theory.examples.map(x=>`<tr><td>${x[0]}</td><td class="mute">${x[1]}</td></tr>`).join('')+'</table>');
+ add('button','pri',S.done[d.day]?.theory?'✅ Đã học lý thuyết':'Tôi đã hiểu',()=>{mark('theory');render(true)});
+},
+vocab(d){
+ add('p','mute','Chạm thẻ để lật. Lật hết các thẻ để hoàn thành.');
+ const seen=new Set(S.seen[d.day]||[]);
+ d.vocab.forEach(([w,ipa,vi,ex],i)=>{
+  let back=false;const front=`<strong>${w}</strong>${ipa}`;
+  const c=add('button','flip',front,()=>{
+   back=!back;c.innerHTML=back?`<strong>${vi}</strong>${ex}`:front;
+   seen.add(i);S.seen[d.day]=[...seen];save();
+   if(seen.size===d.vocab.length)mark('vocab');
+  });
+  const row=add('div','box','');
+  row.append(el('button','','🔊 Nghe từ',()=>speak(w)),' ',el('button','','🔊 Nghe câu',()=>speak(ex)));
+ });
+},
+reading(d){
+ const r=d.reading,a=S.ans[d.day]=S.ans[d.day]||{};if(r.questions.some((q,i)=>a[i]==null))delete S.scores[d.day];
+ const sc=S.scores[d.day],sent=sc!=null;
+ add('h2','',r.title);add('div','box',r.text);
+ add('button','','🔊 Nghe bài đọc',()=>speak(r.text));
+ add('button','','⏹ Dừng',()=>window.speechSynthesis?.cancel());
+ r.questions.forEach((q,i)=>{
+  const box=add('div','box',`<b>${i+1}. ${q.q}</b>`);
+  q.options.forEach((o,j)=>{
+   const cls=sent?(j===q.answer?' ok':a[i]===j?' no':''):a[i]===j?' sel':'';
+   const mk=sent?(j===q.answer?'✓ ':a[i]===j?'✗ ':''):'';
+   const b=el('button','opt'+cls,mk+o,()=>{a[i]=j;save();render(true)});
+   b.disabled=sent;box.append(b);
+  });
+  if(sent)box.append(el('p','','💡 '+q.explain));
+ });
+ if(sent){
+  add('h2','',`Điểm: ${sc}/${r.questions.length}`);
+  add('button','pri','Làm lại',()=>{delete S.scores[d.day];S.ans[d.day]={};save();render(true)});
+ }else add('button','pri','Nộp bài',()=>{
+  if(r.questions.some((q,i)=>a[i]==null))return toast('Bạn chưa trả lời hết câu hỏi.');
+  S.scores[d.day]=r.questions.filter((q,i)=>a[i]===q.answer).length;r.questions.forEach((q,i)=>record(`r:${d.day}:${i}`,a[i]===q.answer,q.options[a[i]]));log(`Reading ngày ${d.day}: ${S.scores[d.day]}/${r.questions.length}`);mark('reading');save();render(true);
+ });
+},
+writing(d){
+ const w=d.writing;
+ add('div','box',`<b>Đề bài:</b> ${w.prompt}<br><span class="mute">Ít nhất ${w.min} từ</span>`);
+ add('details','box','<summary>Gợi ý khung câu</summary>'+w.hints.join('<br>'));
+ const t=add('textarea'),n=add('p','mute');
+ t.value=S.drafts[d.day]||'';t.placeholder='Viết bài ở đây, app tự lưu nháp';t.setAttribute('aria-label','Bài viết');
+ const words=()=>t.value.split(/\s+/).filter(x=>/[a-z0-9]/i.test(x)).length;
+ const upd=()=>n.textContent=`${words()}/${w.min} từ`;upd();
+ t.oninput=()=>{S.drafts[d.day]=t.value;save();upd()};
+ const list=add('div','box','<b>Tự chấm</b>'),ck=S.checks[d.day]=S.checks[d.day]||{};
+ w.checklist.forEach((c,i)=>{
+  const l=el('label'),x=el('input');x.type='checkbox';x.checked=!!ck[i];
+  x.onchange=()=>{ck[i]=x.checked;save()};l.append(x,c);list.append(l);
+ });
+ add('details','box','<summary>Xem bài mẫu đối chiếu</summary>'+w.sample);
+ add('button','pri',S.done[d.day]?.writing?'✅ Đã hoàn thành':'Hoàn thành bài viết',()=>{
+  if(words()<w.min)return toast(`Viết đủ ${w.min} từ đã nhé.`);
+  if(w.checklist.some((c,i)=>!ck[i]))return toast('Hãy kiểm tra hết checklist.');
+  mark('writing');render(true);
+ });
+}};
+
+function render(keep){
+ const y=scrollY,[n,t]=location.hash.slice(1).split('-');
+ cur=COURSE_DATA.find(d=>d.day===+n);tab=TABS.includes(t)?t:'theory';
+ document.documentElement.dataset.theme=S.theme;
+ $('app').innerHTML='';$('nav').innerHTML='';
+ if(!cur)home();else{
+  add('h1','',`Ngày ${cur.day}`);add('p','mute',cur.title);
+  if(cur.draft)add('div','box','🛠 Đây là khung mẫu. Sửa trong COURSE_DATA để thêm bài thật.');
+  views[tab](cur);
+  navBtn('🏠','Trang chủ',false,()=>location.hash='');
+  [['📘','Lý thuyết'],['🃏','Từ vựng'],['📖','Reading'],['✍️','Writing']].forEach(([i,l],k)=>navBtn(i,l,tab===TABS[k],()=>location.hash=cur.day+'-'+TABS[k]));
+ }
+ scrollTo(0,keep===true?y:0);
+}
+</script>
+<script>
+/* ===== BÀI TẬP NGỮ PHÁP (tự biên soạn, KHÔNG trích từ sách) =====
+ Dạng: mc = trắc nghiệm, fill = điền từ, order = sắp xếp câu, fix = sửa lỗi,
+       tf = biến đổi câu, comp = hoàn thành câu.
+ [dạng, mã lỗi, câu hỏi, đáp án (nhiều đáp án cách nhau bằng |), lựa chọn (chỉ mc)] */
+const SKILL={
+ be:['Động từ to be','I đi với am; he/she/it đi với is; you/we/they đi với are.','We are ready.'],
+ art:['Mạo từ a/an','Dùng an trước âm nguyên âm, a trước âm phụ âm.','an orange, a banana'],
+ plural:['Danh từ số nhiều','Thêm -s; sau s, x, ch, sh thêm -es. Vài từ bất quy tắc: child → children.','two boxes, three children'],
+ demo:['this/that/these/those','this/these cho vật ở gần; that/those cho vật ở xa. these/those đi với số nhiều.','These are my shoes.'],
+ s3:['Ngôi thứ ba số ít','Với he/she/it, động từ khẳng định thêm -s/-es.','My dad cooks well.'],
+ aux:['Trợ động từ do/does','He/She/It dùng does/doesn’t; sau đó động từ giữ nguyên mẫu.','He doesn’t play golf.'],
+ have:['have/has','I/you/we/they + have; he/she/it + has. Sau does dùng have.','She has a car.'],
+ poss:['Tính từ sở hữu','I→my, you→your, he→his, she→her, it→its, we→our, they→their.','We love our dog.'],
+ there:['there is/are','There is + số ít; There are + số nhiều; phủ định và câu hỏi số nhiều dùng any.','Are there any eggs?'],
+ prep:['Giới từ','at + giờ; on + thứ/ngày; in + tháng/năm/buổi (ngoại lệ: at night).','on Friday, in May, at six'],
+ can:['can/can’t','Sau can/can’t là động từ nguyên mẫu, không thêm -s, không có “to”.','She can drive.'],
+ cont:['Hiện tại tiếp diễn','am/is/are + V-ing cho việc đang xảy ra.','He is writing now.'],
+ freq:['Trạng từ tần suất','Đứng trước động từ thường, đứng sau to be.','I am never late. I often walk.'],
+ was:['was/were','I/he/she/it + was; you/we/they + were.','They were at home.'],
+ past:['Quá khứ đơn','Khẳng định dùng V-ed hoặc V2; sau did/didn’t dùng nguyên mẫu.','I saw him. I didn’t see her.'],
+ goto:['be going to','am/is/are + going to + V nguyên mẫu, cho kế hoạch.','We are going to travel.'],
+ mail:['Viết email','Mở đầu bằng Hi/Dear + tên + dấu phẩy, kết bằng Best/Thanks.','Hi Lan, … Best, Nam'],
+ comp:['So sánh','Tính từ ngắn: -er than / the -est; tính từ dài: more/most.','Ann is older than me.']
+};
+const G={
+1:[['mc','be','She ___ a nurse.','is','am|is|are'],['fill','be','I ___ from Vietnam. (to be)','am'],['order','be','happy / they / are / very','They are very happy.'],['fix','be','He are my friend.','He is my friend.'],['tf','be','Đổi sang câu hỏi: You are a student.','Are you a student?'],['comp','be','We ___ not busy today.','are']],
+2:[['mc','art','It is ___ egg.','an','a|an|two'],['fill','plural','one box → two ___','boxes'],['order','demo','are / these / my / keys','These are my keys.'],['fix','art','This is a orange.','This is an orange.'],['tf','demo','Đổi sang số nhiều: That is a chair.','Those are chairs.'],['comp','plural','one child → three ___','children']],
+3:[['mc','s3','My sister ___ in a bank.','works','work|works|working'],['fill','aux','He ___ like coffee. (phủ định)','doesn’t|does not'],['order','aux','you / do / where / live','Where do you live?'],['fix','aux','She don’t like coffee.','She doesn’t like coffee.'],['tf','aux','Đổi sang phủ định: They play tennis.','They don’t play tennis.|They do not play tennis.'],['comp','s3','Tom ___ (go) to bed at ten.','goes']],
+4:[['mc','have','He ___ a new bike.','has','have|has|is'],['fill','poss','This is Anna. ___ hair is long.','Her'],['order','have','a / do / have / you / pet','Do you have a pet?'],['fix','have','She have two brothers.','She has two brothers.'],['tf','poss','Dùng tính từ sở hữu: This is the dog of Tom and me. → This is ___ dog.','our'],['comp','have','Does your brother ___ a car?','have']],
+5:[['mc','there','___ two windows in my room.','There are','There is|There are|They are'],['fill','there','There ___ a table in the kitchen.','is'],['order','there','any / are / there / chairs','Are there any chairs?'],['fix','there','There is three beds.','There are three beds.'],['tf','there','Đổi sang phủ định: There is a TV.','There isn’t a TV.|There is not a TV.|There is no TV.'],['comp','there','There aren’t ___ eggs.','any']],
+6:[['mc','prep','The class starts ___ eight o’clock.','at','in|on|at'],['fill','prep','I play football ___ Sunday.','on'],['order','prep','is / the / under / cat / table / the','The cat is under the table.'],['fix','prep','My birthday is on July.','My birthday is in July.'],['tf','prep','Viết lại: The bank is on the left of the café and the café is on the right of the bank. → The café is next ___ the bank.','to'],['comp','prep','I can’t sleep ___ night.','at']],
+7:[['mc','can','She can ___ three languages.','speak','speaks|speak|to speak'],['fill','can','I ___ swim. (không biết bơi)','can’t|cannot|can not'],['order','can','help / can / me / you','Can you help me?'],['fix','can','He can cooks well.','He can cook well.'],['tf','can','Đổi sang câu hỏi: She can drive.','Can she drive?'],['comp','can','Can you sing? Yes, I ___.','can']],
+8:[['mc','cont','Look! The baby ___.','is sleeping','sleeps|is sleeping|sleeping'],['fill','cont','I am ___ (read) a book now.','reading'],['order','cont','you / what / doing / are','What are you doing?'],['fix','cont','They is running in the park.','They are running in the park.'],['tf','cont','Đổi sang tiếp diễn: She cooks. (right now)','She is cooking right now.|She is cooking.|Right now, she is cooking.'],['comp','cont','It is ___ (rain) outside.','raining']],
+9:[['mc','freq','Chọn câu đúng.','He is often late.','He often is late.|He is often late.|He is late often be.'],['fill','freq','0% thời gian: I ___ smoke.','never'],['order','freq','usually / I / at / get up / six','I usually get up at six.'],['fix','freq','I go always to school by bus.','I always go to school by bus.'],['tf','freq','Thêm “sometimes”: We eat out.','We sometimes eat out.|Sometimes we eat out.|Sometimes, we eat out.'],['comp','freq','How ___ do you exercise?','often']],
+10:[['mc','was','We ___ at the beach yesterday.','were','was|were|are'],['fill','was','It ___ cold last night.','was'],['order','was','you / were / where','Where were you?'],['fix','was','They was very tired.','They were very tired.'],['tf','was','Đổi sang quá khứ: I am at home. (yesterday)','I was at home yesterday.|Yesterday I was at home.|Yesterday, I was at home.'],['comp','was','The food ___ not expensive.','was']],
+11:[['mc','past','She ___ to Hue last week.','went','go|goes|went'],['fill','past','I ___ (watch) TV last night.','watched'],['order','past','you / did / what / eat','What did you eat?'],['fix','past','He didn’t went home.','He didn’t go home.|He did not go home.'],['tf','past','Đổi sang phủ định: I bought a hat.','I didn’t buy a hat.|I did not buy a hat.'],['comp','past','We ___ (see) a good film yesterday.','saw']],
+12:[['mc','goto','I am going to ___ English tonight.','study','study|studying|studied'],['fill','goto','He ___ going to move next month.','is'],['order','goto','are / going / we / to / visit / Hanoi','We are going to visit Hanoi.'],['fix','goto','She going to cook dinner.','She is going to cook dinner.'],['tf','goto','Đổi sang câu hỏi: You are going to come.','Are you going to come?'],['comp','goto','They aren’t going ___ dance.','to']],
+13:[['mc','mail','Lời mở đầu phù hợp cho email cho bạn:','Hi Sam,','Hi Sam,|Best, Sam|Sam give me,'],['fill','comp','Bo is ___ (tall) than me.','taller'],['order','mail','soon / write / please / back','Please write back soon.'],['fix','comp','This bag is more cheap than that one.','This bag is cheaper than that one.'],['tf','comp','Viết lại: Ann is shorter than Lee. → Lee is ___ than Ann.','taller'],['comp','mail','Thanks ___ your email.','for']],
+14:[['mc','past','Two days ago, I ___ a new book.','bought','buy|buys|bought'],['fill','s3','She ___ (study) every night.','studies'],['order','cont','am / learning / I / English / now','I am learning English now.'],['fix','can','I can to speak a little English.','I can speak a little English.'],['tf','goto','Đổi sang kế hoạch: I read a book. (next week)','I am going to read a book next week.|Next week I am going to read a book.|Next week, I am going to read a book.'],['comp','there','There ___ many people here yesterday.','were']]
+};
+/* Đồng nghĩa (≈) và trái nghĩa (≠) cho một số từ */
+const SYN={happy:'≈ glad · ≠ sad',friend:'≈ pal',work:'≈ job (danh từ)',study:'≈ learn',tired:'≈ sleepy · ≠ energetic',great:'≈ wonderful · ≠ terrible',easy:'≈ simple · ≠ difficult',difficult:'≈ hard · ≠ easy',always:'≠ never',never:'≠ always',usually:'≈ normally',free:'≠ busy',reply:'≈ answer',improve:'≈ get better',house:'≈ home',buy:'≠ sell',bought:'≠ sold',practice:'≈ train',goal:'≈ aim',plan:'≈ intention'};
+
+/* ===== READING LAB: bài tự biên soạn, độ khó ước lượng =====
+ [dạng, câu hỏi, lựa chọn, vị trí đáp án, giải thích] */
+const LAB=[
+{id:'a1',level:'A1',title:'Anna’s morning',text:'Anna is a nurse. She works at a small hospital near her home. Every morning she gets up at six. She drinks tea and eats toast. Then she walks to work. It takes ten minutes. She likes her job because she can help people.',qs:[
+['Main Idea','What is the text mainly about?',['Anna’s morning and job','A new hospital','How to make tea'],0,'Cả bài nói về buổi sáng và công việc của Anna.'],
+['Specific Information','What time does Anna get up?',['At five','At six','At ten'],1,'“she gets up at six”.'],
+['True / False','Anna takes a bus to work.',['True','False'],1,'Sai: “she walks to work”.'],
+['Reference','“It takes ten minutes.” “It” means…',['the walk to work','the breakfast','the job'],0,'It thay cho việc đi bộ đến chỗ làm ở câu trước.']]},
+{id:'a2',level:'A2',title:'A new hobby',text:'Last spring, David felt bored in the evenings, so he joined a cooking class. At first he was nervous because he could only make eggs. The teacher was patient and showed every step slowly. After two months, David cooked a full dinner for his parents. They were surprised and asked for more. Now he is going to teach his little sister.',qs:[
+['Main Idea','Choose the best title.',['Learning to cook','A family holiday','A bad teacher'],0,'Bài kể quá trình học nấu ăn.'],
+['Specific Information','Why did he join the class?',['He was hungry','He was bored in the evenings','His sister asked him'],1,'“felt bored in the evenings, so he joined”.'],
+['Vocabulary in Context','“patient” nghĩa là…',['bệnh nhân','kiên nhẫn','vội vàng'],1,'Ở đây là tính từ: kiên nhẫn (dạy chậm từng bước).'],
+['Inference','How did his parents probably feel about the dinner?',['They liked it','They hated it','They did not eat it'],0,'Họ ngạc nhiên và xin thêm → thích.'],
+['Matching','Ghép: “After two months” đi với sự việc nào?',['He joined the class','He cooked a full dinner','He felt nervous'],1,'“After two months, David cooked a full dinner”.']]},
+{id:'b1',level:'B1',title:'Working from home',text:'Many people now work from home for part of the week. Supporters say it saves time, since there is no daily trip to the office. It can also make family life easier. However, some workers find it hard to stop working in the evening, and others miss talking with colleagues. For this reason, a number of companies ask their staff to come in two or three days a week. This mix is often called hybrid work.',qs:[
+['Main Idea','What is the writer’s main point?',['Home working has both benefits and problems','Offices will disappear','Commuting is enjoyable'],0,'Bài nêu cả lợi ích và khó khăn.'],
+['True / False','Every company asks staff to come in daily.',['True','False'],1,'Sai: một số công ty yêu cầu 2–3 ngày/tuần.'],
+['Reference','“This mix” refers to…',['working partly at home and partly in the office','family and friends','time and money'],0,'Chỉ cách làm kết hợp ở câu trước.'],
+['Vocabulary in Context','“colleagues” nghĩa gần nhất là…',['neighbors','coworkers','customers'],1,'colleague = đồng nghiệp.'],
+['Inference','Why do companies want some office days?',['To help people stay connected and balanced','To sell more desks','Because homes are too big'],0,'Vì có người khó ngừng làm việc và thiếu giao tiếp.']]},
+{id:'b2',level:'B2',title:'The value of forgetting',text:'We usually treat forgetting as a failure of memory, yet researchers have argued that it can be useful. A mind that kept every detail with equal strength might struggle to pick out what matters. By letting minor details fade, the brain may make general patterns easier to notice. This does not mean that all forgetting is helpful. Losing information we need is still a problem, and reviewing material at intervals remains one of the most reliable ways to keep it.',qs:[
+['Main Idea','Which statement best sums up the text?',['Forgetting can have benefits, though not always','Memory should record everything','Review is useless'],0,'Quên có thể có ích, nhưng không phải lúc nào cũng vậy.'],
+['Specific Information','What helps us keep information?',['Reviewing at intervals','Reading once','Forgetting details'],0,'Câu cuối.'],
+['Vocabulary in Context','“fade” nghĩa là…',['become weaker','become louder','break suddenly'],0,'fade = mờ dần.'],
+['Inference','The writer would most likely advise a learner to…',['review vocabulary several times over weeks','memorize everything in one night','never take notes'],0,'Ôn cách quãng là cách đáng tin cậy.'],
+['True / False','The text says all forgetting is good.',['True','False'],1,'Sai: “This does not mean that all forgetting is helpful”.']]}
+];
+/* ===== WRITING LAB: [mã, cấp độ, đề, số từ tối thiểu, từ gợi ý] */
+const WL=[
+['w1','Câu đơn','Viết 5 câu đơn về bản thân.',20,'am, have, like, live, work'],
+['w2','Câu phức','Viết 5 câu dùng and, but, because, so.',35,'and, but, because, so, when'],
+['w3','Đoạn văn','Viết một đoạn về nơi bạn yêu thích.',60,'there is, next to, beautiful, quiet, usually'],
+['w4','Email','Viết email mời bạn đi ăn cuối tuần.',50,'Are you free…?, Let’s meet…, Can you…?, Best,'],
+['w5','Bài luận ngắn','Học tiếng Anh online hay ở lớp tốt hơn? Vì sao?',120,'First, Second, However, For example, In my opinion']
+];
+/* Chỗ chờ để bổ sung nội dung từ sách của bạn (chép từ mục lục/bài học bạn có):
+   {file:'1A', title:'', grammar:'', vocabulary:'', note:''} */
+const MY_BOOK=[];
+</script>
+<script>
+/* ===== MODULE MỞ RỘNG ===== */
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const isObj=v=>v&&typeof v==='object'&&!Array.isArray(v);
+const EXT={errors:{},gdone:{},vocab:{},log:[],time:{},types:{},lab:{},versions:{},exams:[],font:17,sound:true,book:[],tests:{},reads:[],fb:{},live:{}};
+/* Chuẩn hóa dữ liệu: thiếu hoặc sai kiểu thì dùng mặc định, không xóa phần còn đúng */
+function normalize(x){
+ const base={done:{},drafts:{},scores:{},ans:{},checks:{},seen:{},streak:0,last:'',theme:'light',...structuredClone(EXT)};
+ for(const k in base){
+  const d=base[k],v=x?.[k];
+  if(Array.isArray(d)){if(Array.isArray(v))base[k]=v}
+  else if(isObj(d)){if(isObj(v))base[k]=v}
+  else if(typeof v===typeof d)base[k]=v;
+ }
+ if(x?.theme==null)base.theme=S.theme;
+ for(const k in base.errors)if(!isObj(base.errors[k]))delete base.errors[k];
+ base.log=base.log.filter(isObj);base.exams=base.exams.filter(isObj);
+ for(const k in base.versions)if(!Array.isArray(base.versions[k]))delete base.versions[k];
+ for(const k in base.seen)if(!Array.isArray(base.seen[k]))delete base.seen[k];
+ base.font=Math.min(22,Math.max(15,base.font));
+ return base;
+}
+S=normalize(S);
+const today=(off=0)=>{const d=new Date();d.setDate(d.getDate()+off);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
+function log(text){S.log.unshift({d:today(),text});S.log.length=Math.min(S.log.length,100)}
+const baseSpeak=speak;speak=t=>S.sound?baseSpeak(t):toast('Âm thanh đang tắt (xem Cài đặt).');
+
+/* --- Error Bank + ôn cách quãng --- */
+const GAP=[0,1,2,4,7,14];
+const norm=s=>String(s).toLowerCase().replace(/[’‘`]/g,"'").replace(/[.?!,;]/g,' ').replace(/\s+/g,' ').trim();
+const ITEMS={};
+for(const day in G)G[day].forEach(([type,tag,q,ans,opts],i)=>ITEMS[`g:${day}:${i}`]={type,tag,q,ans:ans.split('|'),opts:opts&&opts.split('|'),day:+day});
+COURSE_DATA.forEach(d=>d.reading.questions.forEach((q,i)=>ITEMS[`r:${d.day}:${i}`]={type:'mc',tag:'read',q:q.q,ans:[q.options[q.answer]],opts:q.options,why:q.explain,ctx:d.reading.text,day:d.day}));
+LAB.forEach(p=>p.qs.forEach(([t,q,opts,a,why],i)=>ITEMS[`l:${p.id}:${i}`]={type:'mc',tag:'read',kind:t,q,ans:[opts[a]],opts,why,ctx:p.text}));
+const VOC={};COURSE_DATA.forEach(d=>d.vocab.forEach(([w,ipa,vi,ex])=>VOC[w]={w,ipa,vi,ex,day:d.day,topic:d.title}));
+for(const w in VOC)ITEMS['v:'+w]={type:'mc',tag:'vocab',q:`“${w}” nghĩa là gì?`,ans:[VOC[w].vi],why:`${w} ${VOC[w].ipa}: ${VOC[w].vi}. Ví dụ: ${VOC[w].ex}`,dyn:true};
+const TAGNAME=t=>SKILL[t]?.[0]||{read:'Đọc hiểu',vocab:'Từ vựng',write:'Lỗi khi viết'}[t]||t;
+function item(id){
+ const e=S.errors[id];
+ if(id.startsWith('w:'))return null;
+ return ITEMS[id]||null;
+}
+function record(id,ok,given,extra){
+ const tag=(extra||item(id))?.tag;
+ const st=S.types[tag]=S.types[tag]||{r:0,n:0};st.n++;if(ok)st.r++;
+ let e=S.errors[id];
+ if(!ok){e=S.errors[id]={...e,...extra,box:0,due:today(),wrong:(e?.wrong||0)+1,right:e?.right||0,given:String(given).slice(0,300)}}
+ else if(e){e.right=(e.right||0)+1;
+  if(e.due<=today()){e.box=Math.min(5,(e.box||0)+1);e.due=today(GAP[e.box])}}
+ save();
+}
+const errIds=()=>Object.keys(S.errors).filter(id=>item(id));
+const dueIds=()=>errIds().filter(id=>(S.errors[id].box||0)<5&&S.errors[id].due<=today()).sort((a,b)=>(S.errors[b].wrong-S.errors[a].wrong));
+function weak(){
+ const m={};errIds().forEach(id=>{const e=S.errors[id];if((e.box||0)<3){const t=item(id).tag;m[t]=(m[t]||0)+e.wrong}});
+ return Object.entries(m).sort((a,b)=>b[1]-a[1]);
+}
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+
+/* --- Thẻ bài tập dùng chung: chấm, giải thích, bài củng cố --- */
+const TYPE={mc:'Trắc nghiệm',fill:'Điền từ',order:'Sắp xếp câu',fix:'Sửa lỗi',tf:'Biến đổi câu',comp:'Hoàn thành câu'};
+function exercise(parent,id,onAnswer){
+ const it=item(id);if(!it)return;
+ const box=el('div','box');parent.append(box);
+ box.append(el('small','mute',`${TYPE[it.type]} · ${esc(TAGNAME(it.tag))}`));
+ if(it.ctx)box.append(el('details','',`<summary>Xem đoạn văn</summary>${esc(it.ctx)}`));
+ let shown=esc(it.q);
+ if(it.type==='order')shown='Sắp xếp: '+esc(it.q);
+ if(it.type==='fix')shown='Sửa câu sai: '+esc(it.q);
+ box.append(el('p','',`<b>${shown}</b>`));
+ const fb=el('div');let used=false;
+ const check=given=>{
+  if(used||!norm(given))return;used=true;
+  const ok=it.ans.some(a=>norm(a)===norm(given)||expand(a)===expand(given));
+  record(id,ok,given);
+  box.querySelectorAll('button,input').forEach(x=>x.disabled=true);
+  const sk=SKILL[it.tag];
+  fb.className='box '+(ok?'ok':'no');
+  fb.innerHTML=`<b>${ok?'✓ Đúng':'✗ Chưa đúng'}</b><br>Đáp án: <b>${esc(it.ans[0])}</b>`+
+   (it.why?`<br>💡 ${esc(it.why)}`:'')+(sk?`<br>💡 ${sk[1]}<br><span class="mute">Ví dụ thêm: ${sk[2]}</span>`:'')+
+   (ok?'':'<br><span class="mute">Đã lưu vào Sổ lỗi để ôn lại. Nếu bạn viết đúng theo cách khác, hãy so với đáp án: máy chỉ so khớp câu chữ.</span>');
+  if(!ok&&sk){
+   const more=shuffle(Object.keys(ITEMS).filter(k=>k!==id&&ITEMS[k].tag===it.tag)).slice(0,3);
+   if(more.length)fb.append(el('button','','➕ Luyện thêm dạng này',function(){this.remove();const w=el('div');box.after(w);more.forEach(k=>exercise(w,k))}));
+  }
+  onAnswer?.(ok);
+ };
+ if(it.type==='mc'){
+  let opts=it.opts;
+  if(it.dyn)opts=shuffle([it.ans[0],...shuffle(Object.values(VOC).map(v=>v.vi).filter(v=>v!==it.ans[0])).slice(0,3)]);
+  opts.forEach(o=>box.append(el('button','opt',esc(o),()=>check(o))));
+ }else{
+  if(it.type==='order')box.append(el('p','mute','Gõ lại cả câu hoàn chỉnh.'));
+  const inp=el('input','txt');inp.type='text';inp.autocomplete='off';inp.autocapitalize='off';inp.spellcheck=false;inp.setAttribute('aria-label','Câu trả lời');
+  inp.onkeydown=e=>{if(e.key==='Enter')check(inp.value)};
+  box.append(inp,el('button','pri','Kiểm tra',()=>check(inp.value)));
+ }
+ box.append(fb);
+}
+const expand=s=>norm(s).replace(/\bcan't\b|\bcannot\b/g,'can not').replace(/\bwon't\b/g,'will not').replace(/n't\b/g,' not').replace(/\bi'm\b/g,'i am').replace(/'re\b/g,' are').replace(/\b(he|she|it|that|there|what|where)'s\b/g,'$1 is');
+
+/* --- Kiểm tra bài viết theo quy tắc (KHÔNG phải AI) --- */
+const BASE='like love live work go study play eat drink get want need watch read cook walk run come make take speak know visit help';
+const third=v=>v==='go'?'goes':v==='study'?'studies':v==='watch'?'watches':v+'s';
+const PAST={went:'go',ate:'eat',saw:'see',bought:'buy',took:'take',was:'be',had:'have',made:'make',came:'come'};
+const SPELL={becuase:'because',beacuse:'because',frend:'friend',freind:'friend',studing:'studying',writting:'writing',swiming:'swimming',runing:'running',wich:'which',realy:'really',tommorow:'tomorrow',tomorow:'tomorrow',untill:'until',recieve:'receive',beautifull:'beautiful',familly:'family',brekfast:'breakfast',intresting:'interesting',diferent:'different'};
+const BRIT={colour:'color',favourite:'favorite',neighbour:'neighbor',travelled:'traveled',centre:'center',theatre:'theater'};
+function lint(text){
+ const out=[],add=(s,fix,why,tag)=>out.push({s,fix,why,tag});
+ (text.match(/[^.!?\n]+[.!?]*/g)||[]).map(x=>x.trim()).filter(x=>/[a-z]/i.test(x)).forEach(s=>{
+  let f=s;const rule=(re,to,why,tag)=>{const n=f.replace(re,to);if(n!==f){add(s,n,why,tag);f=n}};
+  rule(/\b(he|she|it) don['’]t\b/gi,'$1 doesn’t','He/She/It dùng doesn’t.','aux');
+  rule(/\b(I|you|we|they) doesn['’]t\b/gi,'$1 don’t','I/You/We/They dùng don’t.','aux');
+  rule(new RegExp(`(?<!\\b(?:does|doesn['’]t|did|didn['’]t|can|can['’]t|could|will|won['’]t|would|should|must|may|might|and|make|makes|let|lets|help|helps|see|hear|watch) )\\b(he|she) (${BASE.split(' ').join('|')})\\b`,'gi'),(m,p,v)=>p+' '+third(v.toLowerCase()),'He/She: động từ thêm -s/-es.','s3');
+  rule(/(?<!\band )\bI (is|are)\b/g,'I am','I đi với am.','be');
+  rule(/(?<!\band )\b(he|she|it) are\b/gi,'$1 is','He/She/It đi với is.','be');
+  rule(/\b(we|they) (is|was)\b/gi,(m,p,v)=>p+(v==='is'?' are':' were'),'We/They đi với are/were.','be');
+  rule(/\bcan to\b/gi,'can','Sau can không có “to”.','can');
+  rule(/\b(can|can['’]t) (cooks|swims|sings|speaks|drives|goes|plays|reads)\b/gi,(m,c,v)=>c+' '+(v==='goes'?'go':v.slice(0,-1)),'Sau can là động từ nguyên mẫu.','can');
+  rule(/\b(didn['’]t|did not) (went|ate|saw|bought|took|had|made|came)\b/gi,(m,d,v)=>d+' '+PAST[v.toLowerCase()],'Sau didn’t dùng động từ nguyên mẫu.','past');
+  rule(/\bthere is (two|three|four|five|many|some \w+s)\b/gi,'there are $1','Số nhiều dùng there are.','there');
+  rule(/\ba (apple|egg|orange|eraser|office|email|hour|umbrella|old|English)\b/gi,'an $1','Dùng an trước âm nguyên âm.','art');
+  rule(/\ban (book|car|dog|cat|house|pen|teacher|student|nurse|university)\b/gi,'a $1','Dùng a trước âm phụ âm.','art');
+  rule(/\bi\b(?!\.e)/g,'I','Đại từ “I” luôn viết hoa.','write');
+  rule(/\b(\w+) \1\b/gi,'$1','Từ bị lặp.','write');
+  for(const [bad,good] of Object.entries(SPELL))rule(new RegExp(`\\b${bad}\\b`,'gi'),good,`Chính tả: ${good}.`,'write');
+  for(const [bad,good] of Object.entries(BRIT))rule(new RegExp(`\\b${bad}\\b`,'gi'),good,`Tiếng Anh Mỹ viết “${good}”.`,'write');
+  if(/^[a-z]/.test(f)){const n=f[0].toUpperCase()+f.slice(1);add(s,n,'Viết hoa chữ đầu câu.','write');f=n}
+ });
+ /* gộp các lỗi cùng một câu thành một mục */
+ const by=new Map();out.forEach(x=>{const k=x.s.replace(/\s+/g,' ');let key=k;for(const [o,v] of by)if(v.fix===x.s){key=o;break}const v=by.get(key);if(v){v.fix=x.fix;if(!v.why.includes(x.why))v.why+=' '+x.why}else by.set(key,{...x})});
+ return [...by.values()];
+}
+const words=t=>t.split(/\s+/).filter(x=>/[a-z0-9]/i.test(x));
+function diff(a,b){
+ const x=words(a).slice(0,600),y=words(b).slice(0,600),L=Array.from({length:x.length+1},()=>new Array(y.length+1).fill(0));
+ for(let i=x.length-1;i>=0;i--)for(let j=y.length-1;j>=0;j--)L[i][j]=x[i]===y[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
+ let i=0,j=0,h='';
+ while(i<x.length||j<y.length){
+  if(i<x.length&&x[i]===y[j]){h+=esc(x[i])+' ';i++;j++}
+  else if(j<y.length&&(i===x.length||L[i][j+1]>=L[i+1][j]))h+=`<ins>${esc(y[j++])}</ins> `;
+  else h+=`<del>${esc(x[i++])}</del> `;
+ }
+ return h;
+}
+/* Công cụ viết: gắn dưới một ô soạn thảo */
+function writingTools(key,ta,prompt,level){
+ const out=el('div');
+ const show=()=>{
+  const t=ta.value.trim();out.innerHTML='';
+  if(!t)return toast('Bạn chưa viết gì.');
+  const issues=lint(t),sent=(t.match(/[^.!?\n]+[.!?]*/g)||[]).filter(x=>/[a-z]/i.test(x));
+  const w=words(t),link=(t.match(/\b(and|but|because|so|when|however|also|then|first|second)\b/gi)||[]).length;
+  out.append(el('div','box',`<b>Số liệu:</b> ${sent.length} câu · ${w.length} từ · trung bình ${(w.length/Math.max(1,sent.length)).toFixed(1)} từ/câu · ${link} từ nối · ${new Set(w.map(x=>x.toLowerCase())).size} từ khác nhau`+
+   (/[.!?]$/.test(t)||/(Best|Thanks),?\s*\w+$/.test(t)?'':'<br>• Kiểm tra dấu chấm ở câu cuối.')+(link?'':'<br>• Thử nối ý bằng and, but, because.')));
+  if(!issues.length)out.append(el('div','box ok','Máy chỉ kiểm tra được vài quy tắc và chưa thấy lỗi trong số đó. KHÔNG có nghĩa là bài đã đúng, hãy so với bài mẫu.'));
+  issues.forEach(x=>out.append(el('div','box no',`${esc(x.s)}<br>→ <b>${esc(x.fix)}</b><br>💡 ${esc(x.why)}`+(SKILL[x.tag]?`<br><span class="mute">Ví dụ: ${SKILL[x.tag][2]}</span>`:''))));
+  if(issues.length){
+   out.append(el('p','mute','Đây chỉ là gợi ý cho vài chỗ, chưa phải câu đúng hoàn chỉnh. Hãy so với bài mẫu.'));
+  }
+ };
+ const ver=()=>S.versions[key]||(S.versions[key]=[]);
+ const hist=el('div');
+ const drawHist=()=>{
+  hist.innerHTML='';const v=S.versions[key]||[];if(!v.length)return;
+  const d=el('details','box',`<summary>Phiên bản đã lưu (${v.length})</summary>`);hist.append(d);
+  v.forEach((x,i)=>{
+   const b=el('div','box',`<small class="mute">${esc(x.d)} · ${words(String(x.text)).length} từ</small><p>${esc(x.text)}</p>`);
+   b.append(el('button','','So với bài đang viết',()=>{b.querySelector('.cmp')?.remove();b.append(el('p','cmp',diff(String(x.text),ta.value)))}));
+   d.append(b);
+  });
+ };
+ const copy=()=>{
+  if(!ta.value.trim())return toast('Bạn chưa viết gì.');
+  const p=`Bạn là giáo viên tiếng Anh Mỹ. Chấm bài viết của người học trình độ A1–A2 theo CEFR (hoàn thành đề, mạch lạc, từ vựng, ngữ pháp). Giải thích lỗi bằng tiếng Việt, đưa câu sửa tự nhiên hơn.\n\nĐề: ${prompt}\nCấp độ: ${level}\n\nBài viết:\n${ta.value}`;
+  const fallback=()=>{const a=el('textarea');a.value=p;out.innerHTML='';out.append(el('p','mute','Không tự sao chép được. Hãy chọn hết và sao chép:'),a)};
+  navigator.clipboard?.writeText(p).then(()=>toast('Đã sao chép. Dán vào một chatbot AI để được chấm.'),fallback)??fallback();
+ };
+ const frag=el('div');
+ frag.append(el('button','pri','🔍 Kiểm tra lỗi (theo quy tắc)',show),
+  el('button','pri','💾 Lưu phiên bản',()=>{
+   const t=ta.value.trim();if(!t)return toast('Bạn chưa viết gì.');
+   if(ver()[0]?.text===t)return toast('Bản này đã lưu rồi.');
+   ver().unshift({d:today(),text:t});ver().length=Math.min(ver().length,10);log('Lưu bài viết: '+level);save();drawHist();toast('Đã lưu phiên bản.');
+  }),
+  el('button','pri','📋 Sao chép để nhờ AI chấm',copy),out,hist);
+ drawHist();return frag;
+}
+
+/* --- Gắn vào các bài 14 ngày --- */
+const baseTheory=views.theory,baseWriting=views.writing;
+views.theory=d=>{
+ baseTheory(d);
+ add('h2','',`Bài tập ngữ pháp (${Object.keys(S.gdone[d.day]||{}).length}/${G[d.day].length})`);
+ add('p','mute','Bài tự biên soạn, không trích từ sách.');
+ G[d.day].forEach((x,i)=>exercise($('app'),`g:${d.day}:${i}`,()=>{(S.gdone[d.day]=S.gdone[d.day]||{})[i]=1;if(Object.keys(S.gdone[d.day]).length===G[d.day].length)log(`Làm xong bài tập ngữ pháp ngày ${d.day}`);save()}));
+};
+views.writing=d=>{
+ baseWriting(d);
+ const ta=$('app').querySelector('textarea');
+ $('app').append(writingTools('day'+d.day,ta,d.writing.prompt,'Ngày '+d.day));
+};
+
+/* --- Các trang mới --- */
+let timerId=null,exam=null,page={};
+const go=h=>{location.hash=h};
+const mmss=s=>`${String(s/60|0).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;
+const pct=(a,b)=>b?Math.round(a/b*100):0;
+const bar=p=>`<div class="bar"><i style="width:${p}%"></i></div>`;
+const mins=()=>Math.round(Object.values(S.time).reduce((a,b)=>a+(+b||0),0)/60);
+const known=()=>Object.values(S.vocab).filter(v=>v?.box>=3).length;
+const nextDay=()=>COURSE_DATA.find(d=>count(d.day)<4)||COURSE_DATA[0];
+const link=(t,h,cls)=>add('button',cls||'opt',t,()=>go(h));
+const pages={
+dash(){
+ add('h1','','Tổng quan');
+ const total=COURSE_DATA.reduce((n,d)=>n+count(d.day),0),p=pct(total,56);
+ const streak=(S.last===dstr()||S.last===dstr(1))?S.streak:0;
+ if(!canSave)add('div','box no','Trình duyệt đang chặn lưu hoặc dữ liệu cũ bị lỗi. Xem Cài đặt.');
+ add('div','box',`<b>Tiến độ bản đồ: ${p}%</b> · 🔥 ${streak} ngày${bar(p)}`);
+ const n=nextDay();link(`▶️ Học tiếp: Ngày ${n.day} – ${n.title}`,n.day+'-theory','pri');
+ if(dueIds().length)link(`🔁 ${dueIds().length} mục cần ôn hôm nay`,'review','pri');
+ const rs=Object.entries(S.scores).map(([d,s])=>pct(s,COURSE_DATA[d-1]?.reading.questions.length)).filter(Number.isFinite);
+ const written=Object.values(S.done).filter(x=>x.writing).length;
+ add('div','box',`Reading trung bình: <b>${rs.length?Math.round(rs.reduce((a,b)=>a+b,0)/rs.length)+'%':'chưa có'}</b><br>Bài Writing hoàn thành: <b>${written}/14</b><br>Từ đã thuộc: <b>${known()}/${Object.keys(VOC).length}</b>`);
+ add('h2','','Kiến thức còn yếu');
+ const w=weak().slice(0,4);
+ add('div','box',w.length?w.map(([t,c])=>`• ${esc(TAGNAME(t))} (sai ${c} lần)`).join('<br>'):'Chưa có dữ liệu. Làm vài bài tập trước nhé.');
+ add('h2','','Hoạt động gần đây');
+ add('div','box',S.log.slice(0,8).map(x=>`<span class="mute">${esc(x.d)}</span> ${esc(x.text)}`).join('<br>')||'Chưa có.');
+},
+practice(){
+ add('h1','','Luyện tập');
+ link('📕 Giáo trình (tìm bài)','book');link('🧩 Grammar Lab','grammar');link('🃏 Vocabulary Lab','vocablab');
+ link('📖 Reading Lab','readlab');link('✍️ Writing Lab','writelab');link('⏱ Thi thử','exam');
+ add('h2','','Khác');link('📊 Thống kê','stats');link('⚙️ Cài đặt & sao lưu','settings');
+},
+book(){
+ add('h1','','Giáo trình');
+ add('div','box','Số File ghi cạnh mỗi ngày lấy từ phần đối chiếu có sẵn trong file cũ, <b>chưa được kiểm chứng với sách</b>. Nội dung là tự biên soạn.');
+ const q=add('input','txt'),list=add('div');q.type='search';q.placeholder='Tìm: there is, quá khứ, 5A…';
+ const draw=()=>{
+  const k=q.value.trim().toLowerCase();list.innerHTML='';
+  const hit=COURSE_DATA.filter(d=>!k||JSON.stringify([d.title,d.theory,d.vocab]).toLowerCase().includes(k));
+  hit.forEach(d=>list.append(el('button','opt',`${count(d.day)===4?'✅':'◻️'} Ngày ${d.day}: ${d.title}`,()=>go(d.day+'-theory'))));
+  MY_BOOK.filter(b=>!k||JSON.stringify(b).toLowerCase().includes(k)).forEach(b=>list.append(el('div','box',`<b>${esc(b.file)} ${esc(b.title||'')}</b><br>${esc(b.grammar||'')}<br>${esc(b.vocabulary||'')}<br>${esc(b.note||'')}`)));
+  if(!list.children.length)list.append(el('p','mute','Không tìm thấy.'));
+ };q.oninput=draw;draw();
+},
+grammar(){
+ add('h1','','Grammar Lab');
+ if(page.ids){link('← Chọn chủ đề khác','grammar').onclick=()=>{page={};render()};page.ids.forEach(id=>exercise($('app'),id));return}
+ const start=ids=>{page={ids};render()};
+ const w=weak().map(x=>x[0]).filter(t=>SKILL[t]);
+ const pool=t=>Object.keys(ITEMS).filter(k=>k[0]==='g'&&ITEMS[k].tag===t);
+ add('button','pri','🎯 Luyện theo điểm yếu (10 câu)',()=>{
+  /* đúng nhiều thì ra dạng tự viết, đúng ít thì ưu tiên trắc nghiệm */
+  const t=w.length?w:Object.keys(SKILL);
+  const all=shuffle(t.flatMap(pool));
+  const rank=k=>{const s=S.types[ITEMS[k].tag],hard=s&&s.n>=3&&s.r/s.n>=.7,easy=['mc','comp'].includes(ITEMS[k].type);return hard===easy?1:0};
+  start(all.sort((a,b)=>rank(a)-rank(b)).slice(0,10));
+ });
+ Object.keys(SKILL).forEach(t=>{const s=S.types[t];add('button','opt',`${SKILL[t][0]} <span class="mute">${s?pct(s.r,s.n)+'% đúng':'chưa làm'}</span>`,()=>start(pool(t)))});
+},
+vocablab(){
+ add('h1','','Vocabulary Lab');
+ const all=Object.values(VOC),due=all.filter(v=>{const s=S.vocab[v.w];return s&&s.due<=today()&&s.box<5});
+ if(page.card){
+  const {list,i}=page.card;
+  if(i>=list.length){add('div','box ok','Xong lượt ôn!');add('button','pri','Quay lại',()=>{page={};render()});return}
+  const v=VOC[list[i]];add('p','mute',`${i+1}/${list.length}`);
+  const c=add('button','flip',`<strong>${v.w}</strong>${v.ipa}<br><span class="mute">Chạm để xem nghĩa</span>`,()=>{c.innerHTML=`<strong>${v.vi}</strong>${v.ex}${SYN[v.w]?'<br>'+SYN[v.w]:''}`});
+  add('button','opt','🔊 Nghe',()=>speak(v.w+'. '+v.ex));
+  const rate=ok=>{const s=S.vocab[v.w]||{box:0};s.box=ok?Math.min(5,s.box+1):0;s.due=today(ok?GAP[s.box]:0);S.vocab[v.w]=s;if(i+1===list.length)log(`Ôn ${list.length} từ vựng`);save();page.card.i++;render()};
+  add('button','opt no','✗ Chưa thuộc',()=>rate(false));add('button','opt ok','✓ Đã thuộc',()=>rate(true));return;
+ }
+ if(page.quiz){link('← Quay lại','vocablab').onclick=()=>{page={};render()};page.quiz.forEach(w=>exercise($('app'),'v:'+w));return}
+ add('div','box',`Đã thuộc <b>${known()}/${all.length}</b> (đúng 3 lần ôn cách ngày) · Đến hạn: <b>${due.length}</b>`);
+ const start=list=>{if(!list.length)return toast('Không có từ nào trong nhóm này.');page={card:{list:shuffle(list.map(v=>v.w)).slice(0,20),i:0}};render()};
+ add('button','pri','🔁 Ôn từ đến hạn',()=>start(due));
+ add('button','pri','🆕 Học từ mới',()=>start(all.filter(v=>!S.vocab[v.w])));
+ add('button','pri','🎲 Kiểm tra ngẫu nhiên 10 từ',()=>{page={quiz:shuffle(Object.keys(VOC)).slice(0,10)};render()});
+ add('h2','','Theo chủ đề');
+ COURSE_DATA.forEach(d=>add('button','opt',`Ngày ${d.day}: ${d.title}`,()=>start(all.filter(v=>v.day===d.day))));
+},
+readlab(){
+ add('h1','','Reading Lab');
+ const p=page.p;
+ if(!p){
+  add('p','mute','Bài tự biên soạn; mức độ chỉ là ước lượng.');
+  LAB.forEach(x=>add('button','opt',`<b>${x.level}</b> · ${x.title} <span class="mute">${S.lab[x.id]!=null?S.lab[x.id]+'/'+x.qs.length:''}</span>`,()=>{page={p:x,a:{},t:0};render()}));
+  return;
+ }
+ add('button','opt','← Chọn bài khác',()=>{page={};render()});
+ add('h2','',`${p.level} · ${p.title}`);const clock=add('p','mute','⏱ '+mmss(page.t));
+ if(!page.sent)timerId=setInterval(()=>{if(!document.hidden)clock.textContent='⏱ '+mmss(++page.t)},1000);
+ add('div','box',p.text);add('button','opt','🔊 Nghe bài đọc',()=>speak(p.text));
+ p.qs.forEach(([type,q,opts,ans,why],i)=>{
+  const box=add('div','box',`<small class="mute">${type}</small><br><b>${i+1}. ${q}</b>`);
+  opts.forEach((o,j)=>{const b=el('button','opt'+(page.sent?(j===ans?' ok':page.a[i]===j?' no':''):page.a[i]===j?' sel':''),(page.sent&&j===ans?'✓ ':page.sent&&page.a[i]===j?'✗ ':'')+o,()=>{page.a[i]=j;render(true)});b.disabled=!!page.sent;box.append(b)});
+  if(page.sent)box.append(el('p','','💡 '+why));
+ });
+ if(page.sent)add('h2','',`Điểm: ${S.lab[p.id]}/${p.qs.length} · ${mmss(page.t)}`);
+ else add('button','pri','Nộp bài',()=>{
+  if(p.qs.some((q,i)=>page.a[i]==null))return toast('Bạn chưa trả lời hết.');
+  let n=0;p.qs.forEach((q,i)=>{const ok=page.a[i]===q[3];if(ok)n++;const k='k:'+q[0],s=S.types[k]=S.types[k]||{r:0,n:0};s.n++;if(ok)s.r++;record(`l:${p.id}:${i}`,ok,q[2][page.a[i]])});
+  S.lab[p.id]=n;page.sent=true;log(`Reading Lab ${p.level}: ${n}/${p.qs.length}`);save();render(true);
+ });
+},
+writelab(){
+ add('h1','','Writing Lab');
+ const x=page.w;
+ if(!x){WL.forEach(w=>add('button','opt',`<b>${w[1]}</b><br>${w[2]}`,()=>{page={w};render()}));return}
+ const [id,level,prompt,min,hint]=x;
+ add('button','opt','← Chọn đề khác',()=>{page={};render()});
+ add('div','box',`<b>${level}:</b> ${prompt}<br><span class="mute">Ít nhất ${min} từ · Gợi ý: ${hint}</span>`);
+ const t=add('textarea'),n=add('p','mute');t.value=String(S.drafts[id]||'');t.setAttribute('aria-label','Bài viết');
+ const upd=()=>n.textContent=`${words(t.value).length}/${min} từ`;upd();t.oninput=()=>{S.drafts[id]=t.value;save();upd()};
+ add('div','box','<b>Tự chấm theo CEFR</b><br>'+['Trả lời đúng đề','Ý có thứ tự, có từ nối','Dùng từ đa dạng, đúng nghĩa','Đúng thì, chủ ngữ – động từ, dấu câu'].map((c,i)=>`<label><input type="checkbox" data-i="${i}" ${S.checks[id]?.[i]?'checked':''}>${c}</label>`).join(''));
+ $('app').querySelectorAll('[data-i]').forEach(c=>c.onchange=()=>{(S.checks[id]=S.checks[id]||{})[c.dataset.i]=c.checked;save()});
+ $('app').append(writingTools(id,t,prompt,level));
+},
+review(){
+ add('h1','','Ôn lỗi');
+ if(page.ids){add('button','opt','← Quay lại Sổ lỗi',()=>{page={};render()});page.ids.forEach(id=>exercise($('app'),id));return}
+ const due=dueIds();
+ add('div','box',`Cần ôn hôm nay: <b>${due.length}</b> · Tổng trong sổ: <b>${errIds().length}</b><br><span class="mute">Trả lời đúng khi đến hạn: ôn lại sau 1, 2, 4, 7, 14 ngày. Sai: quay lại hôm nay.</span>`);
+ if(due.length)add('button','pri',`Bắt đầu ôn (${Math.min(10,due.length)} câu)`,()=>{page={ids:due.slice(0,10)};render()});
+ const by={};errIds().forEach(id=>(by[item(id).tag]=by[item(id).tag]||[]).push(id));
+ Object.entries(by).forEach(([t,ids])=>{
+  const d=add('details','box',`<summary>${esc(TAGNAME(t))} (${ids.length})</summary>`);
+  ids.forEach(id=>{const e=S.errors[id],it=item(id);d.append(el('div','box',`${esc(it.q)}<br><span class="mute">Bạn trả lời: ${esc(e.given||'')}<br>Đúng: ${esc(it.ans[0])}<br>Sai ${+e.wrong||0} · đúng lại ${+e.right||0} · ôn: ${(e.box||0)>=5?'đã vững':esc(e.due)}</span>`))});
+  d.append(el('button','pri','Luyện nhóm này',()=>{page={ids:shuffle(ids).slice(0,10)};render()}));
+ });
+},
+exam(){
+ add('h1','','Thi thử');
+ if(!exam){
+  add('div','box','<b>Reading:</b> 15 câu, 15 phút.<br><b>Writing:</b> 1 email, 20 phút.<br>Không hiện đáp án khi đang thi. Câu hỏi lấy từ các bài đọc trong app nên có thể bạn đã gặp.');
+  add('button','pri','Thi Reading',()=>{const ids=shuffle(Object.keys(ITEMS).filter(k=>k[0]==='r'&&S.done[ITEMS[k].day]?.theory)).slice(0,15);if(!ids.length)return toast('Hãy học lý thuyết ít nhất một ngày trước khi thi.');exam={kind:'Reading',ids,a:{},end:Date.now()+9e5};render()});
+  add('button','pri','Thi Writing',()=>{exam={kind:'Writing',text:'',end:Date.now()+12e5};render()});
+  add('h2','','Lịch sử thi');
+  add('div','box',S.exams.map(x=>`${esc(x.d)} · ${esc(x.kind)}: <b>${esc(x.result)}</b>`).join('<br>')||'Chưa có.');return;
+ }
+ if(exam.result){
+  add('div','box',exam.result);
+  if(exam.kind==='Reading')exam.ids.forEach((id,i)=>{const it=ITEMS[id],ok=exam.a[i]===it.ans[0];add('div','box '+(ok?'ok':'no'),`${i+1}. ${it.q}<br>Bạn chọn: ${exam.a[i]??'(bỏ trống)'}<br>Đáp án: <b>${it.ans[0]}</b><br>💡 ${it.why}`)});
+  else{const t=add('textarea');t.value=exam.text;t.setAttribute('aria-label','Bài thi');$('app').append(writingTools('exam',t,'Email trả lời lời mời đi chơi','Thi Writing'))}
+  add('button','pri','Đóng',()=>{exam=null;render()});return;
+ }
+ const clock=add('h2','');
+ const submit=()=>{
+  if(!exam||exam.result)return;clearInterval(timerId);
+  let short;
+  if(exam.kind==='Reading'){
+   let n=0;exam.ids.forEach((id,i)=>{const ok=exam.a[i]===ITEMS[id].ans[0];if(ok)n++;record(id,ok,exam.a[i]??'(bỏ trống)')});
+   const p=pct(n,exam.ids.length),lv=p>=80?'làm tốt bài đọc mức A1–A2':p>=50?'đang ở quanh mức A1':'chưa vững mức A1';
+   short=`${n}/${exam.ids.length} (${p}%)`;exam.result=`<b>Điểm: ${short}</b><br>Ước lượng: ${lv}.<br><span class="mute">Chỉ là tham khảo: ít câu, bài tự biên soạn, không phải bài thi CEFR chính thức.</span>`;
+  }else{
+   const n=words(exam.text).length,iss=lint(exam.text).length;short=`${n} từ, ${iss} lỗi phát hiện`;
+   exam.result=`<b>${short}</b><br>${n>=50?'Đủ':'Chưa đủ'} 50 từ.<br><span class="mute">App không chấm được điểm CEFR cho bài viết. Dùng nút sao chép để nhờ AI hoặc giáo viên chấm.</span>`;
+  }
+  S.exams.unshift({d:today(),kind:exam.kind,result:short});S.exams.length=Math.min(S.exams.length,50);log(`Thi thử ${exam.kind}: ${short}`);save();render();
+ };
+ const tick=()=>{const s=Math.max(0,Math.ceil((exam.end-Date.now())/1000));clock.textContent='⏱ Còn '+mmss(s);if(!s)submit()};
+ if(exam.kind==='Reading')exam.ids.forEach((id,i)=>{
+  const it=ITEMS[id],box=add('div','box',`<details><summary>Đoạn văn</summary>${it.ctx}</details><b>${i+1}. ${it.q}</b>`);
+  it.opts.forEach(o=>box.append(el('button','opt'+(exam.a[i]===o?' sel':''),o,()=>{exam.a[i]=o;render(true)})));
+ });else{
+  add('div','box','<b>Đề:</b> Your friend invites you to the movies on Saturday. Write an email: accept or decline, give a reason, suggest a time. (50+ words)');
+  const t=add('textarea'),n=add('p','mute',words(exam.text).length+' từ');t.value=exam.text;t.spellcheck=false;t.setAttribute('aria-label','Bài thi');t.oninput=()=>{exam.text=t.value;n.textContent=words(t.value).length+' từ'};
+ }
+ add('button','pri','Nộp bài',()=>{if(confirm('Nộp bài ngay?'))submit()});
+ add('button','opt','Hủy bài thi',()=>{if(confirm('Hủy bài thi này?')){exam=null;render()}});
+ timerId=setInterval(tick,500);tick();
+},
+stats(){
+ add('h1','','Thống kê');
+ const t=Object.entries(S.types).filter(([k])=>!k.startsWith('k:')),r=t.reduce((a,[,s])=>a+s.r,0),n=t.reduce((a,[,s])=>a+s.n,0);
+ add('div','box',`Thời gian học: <b>${mins()} phút</b><br>Tỷ lệ đúng: <b>${n?pct(r,n)+'% ('+r+'/'+n+')':'chưa có'}</b><br>Từ đã thuộc: <b>${known()}</b><br>Phần bài đã xong: <b>${COURSE_DATA.reduce((a,d)=>a+count(d.day),0)}/56</b>`);
+ add('h2','','Phút học 14 ngày qua');
+ const days=[...Array(14)].map((_,i)=>today(i-13)),max=Math.max(1,...days.map(d=>+S.time[d]||0));
+ add('div','box chart',days.map(d=>`<div title="${d}"><small>${Math.round((+S.time[d]||0)/60)||''}</small><i style="height:${Math.round((+S.time[d]||0)/max*90)}px"></i><small>${d.slice(8)}</small></div>`).join(''));
+ add('h2','','Reading theo ngày');
+ add('div','box',COURSE_DATA.filter(d=>S.scores[d.day]!=null).map(d=>{const p=pct(S.scores[d.day],d.reading.questions.length);return`Ngày ${d.day}: ${p}%${bar(p)}`}).join('')||'Chưa có.');
+ add('h2','','Dạng câu đọc (Reading Lab)');
+ add('div','box',Object.entries(S.types).filter(([k])=>k.startsWith('k:')).sort((a,b)=>a[1].r/a[1].n-b[1].r/b[1].n).map(([k,s])=>`${esc(k.slice(2))}: sai ${s.n-s.r}/${s.n}`).join('<br>')||'Chưa có.');
+},
+settings(){
+ add('h1','','Cài đặt');
+ add('button','opt',S.theme==='dark'?'☀️ Chuyển sang nền sáng':'🌙 Chuyển sang nền tối',theme);
+ add('button','opt',`Cỡ chữ: ${S.font}px — chạm để đổi`,()=>{S.font=S.font>=21?15:S.font+2;save();render(true)});
+ add('button','opt',S.sound?'🔊 Âm thanh: BẬT':'🔇 Âm thanh: TẮT',()=>{S.sound=!S.sound;save();render(true)});
+ add('h2','','Sao lưu dữ liệu');
+ add('button','pri','⬇️ Xuất file JSON',()=>{
+  const a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:KEY,data:S,extra:getExtra()},null,1)],{type:'application/json'}));a.download=`hoc-tieng-anh-${today()}.json`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+ });
+ const f=add('input','file');f.type='file';f.accept='.json,application/json';f.setAttribute('aria-label','Chọn file JSON để nhập');
+ add('p','mute','Chọn file JSON ở trên để nhập (thay thế dữ liệu hiện tại).');
+ f.onchange=async()=>{
+  try{
+   const j=JSON.parse(await f.files[0].text()),d=j?.app===KEY?j.data:j;
+   if(!isObj(d)||!isObj(d.done))throw 0;
+   if(!confirm('Thay dữ liệu hiện tại bằng dữ liệu trong file?'))return;
+   snapshot();S=normalize(d);save();setExtra(j.extra);toast('Đã nhập dữ liệu.');render();
+  }catch(e){toast('File không hợp lệ. Dữ liệu cũ giữ nguyên.')}
+ };
+ add('button','opt','↩️ Khôi phục bản trước khi nhập/xóa',()=>{
+  let b;try{b=JSON.parse(localStorage.getItem(KEY+'_undo'))}catch(e){}
+  if(!b)return toast('Chưa có bản để khôi phục.');
+  if(confirm('Khôi phục tiến độ cũ?')){snapshot();S=normalize(b);save();render()}
+ });
+ add('button','opt no','🗑 Xóa toàn bộ dữ liệu',()=>{
+  if(confirm('Xóa toàn bộ tiến độ, bài viết và sổ lỗi?')){snapshot();S=normalize({theme:S.theme,done:{}});save();render()}
+ });
+}
+};
+function snapshot(){try{localStorage.setItem(KEY+'_undo',JSON.stringify(S))}catch(e){toast('Không tạo được bản dự phòng.')}}
+
+const dayRender=render;
+const NAV=[['dash','🏠','Tổng quan'],['path','🗺️','Bản đồ'],['practice','🎯','Luyện tập'],['review','🔁','Ôn lỗi'],['settings','⚙️','Cài đặt']];
+render=keep=>{
+ const y=scrollY,h=location.hash.slice(1)||'dash';
+ clearInterval(timerId);document.documentElement.style.setProperty('--fs',S.font+'px');
+ if(pages[h]){
+  cur=null;document.documentElement.dataset.theme=S.theme;$('app').innerHTML='';$('nav').innerHTML='';
+  pages[h]();
+  NAV.forEach(([k,i,l])=>navBtn(i,l,h===k,()=>go(k)));
+  scrollTo(0,keep===true?y:0);
+ }else if(h==='path'){
+  dayRender(keep);$('nav').innerHTML='';NAV.forEach(([k,i,l])=>navBtn(i,l,k==='path',()=>go(k)));
+ }else{
+  dayRender(keep);const first=$('nav').firstChild;
+  if(cur&&first){first.onclick=()=>go('path')}
+ }
+};
+onhashchange=()=>{window.speechSynthesis?.cancel();page={};render()};
+/* Đếm thời gian học: chỉ khi màn hình đang mở và có thao tác trong 2 phút gần nhất */
+let active=Date.now(),sec=0;
+['pointerdown','keydown','scroll'].forEach(e=>addEventListener(e,()=>active=Date.now(),{passive:true}));
+setInterval(()=>{if(document.hidden||Date.now()-active>12e4)return;S.time[today()]=(+S.time[today()]||0)+5;if(++sec%3===0)save()},5000);
+</script>
+<script>
+/* ===== NÂNG CẤP 2: sách, mục tiêu ngày, kiểm tra ngắn, gia sư, mở khóa cấp độ ===== */
+/* Số File gắn sẵn trong bản cũ chưa được kiểm chứng: tách khỏi tên bài, chỉ hiện dạng gợi ý */
+const HINT={};
+COURSE_DATA.forEach(d=>{const m=d.title.match(/ \(File (.+)\)$/);if(m){HINT[d.day]=m[1];d.title=d.title.slice(0,m.index)}});
+Object.values(VOC).forEach(v=>v.topic=COURSE_DATA[v.day-1].title);
+/* trường dữ liệu mới (dữ liệu cũ giữ nguyên) */
+S.book=S.book.filter(isObj);S.reads=S.reads.filter(isObj);
+
+/* --- Bài tập sinh thêm theo lỗi: mã n:<chủ đề>:<số> luôn tạo lại đúng câu đó --- */
+const SUBJ=[['He','does','is','was'],['She','does','is','was'],['My brother','does','is','was'],['They','do','are','were'],['We','do','are','were'],['My parents','do','are','were']];
+const VERB=[['like','coffee'],['play','tennis'],['drink','milk'],['read','books'],['cook','dinner'],['watch','TV'],['want','a dog'],['need','help']];
+const PLACE=['at home','at school','in the park','busy','happy','tired'];
+const NOUN=[['apple','an'],['book','a'],['egg','an'],['pen','a'],['orange','an'],['chair','a'],['umbrella','an'],['dog','a']];
+const PV=[['go','went','home'],['eat','ate','fish'],['see','saw','a film'],['buy','bought','a hat'],['take','took','a photo'],['visit','visited','Hue']];
+const GEN={
+ aux:n=>{const [s,d]=SUBJ[n%6],[v,o]=VERB[n%8];return{type:'fill',q:`${s} ___ ${v} ${o}. (phủ định)`,ans:[d+'n’t',d+' not']}},
+ s3:n=>{const [s,d]=SUBJ[n%6],[v,o]=VERB[n%8];return{type:'fill',q:`${s} ___ (${v}) ${o} every day.`,ans:[d==='does'?third(v):v]}},
+ be:n=>{const [s,,b]=SUBJ[n%6];return{type:'fill',q:`${s} ___ ${PLACE[n%6===0?n%5:(n>>2)%6]}. (to be, hiện tại)`,ans:[b]}},
+ was:n=>{const [s,,,w]=SUBJ[n%6];return{type:'fill',q:`${s} ___ ${PLACE[(n>>1)%6]} yesterday.`,ans:[w]}},
+ art:n=>{const [w,a]=NOUN[n%8];return{type:'mc',q:`I have ___ ${w}.`,ans:[a],opts:['a','an']}},
+ past:n=>{const [s]=SUBJ[n%6],[v,p,o]=PV[(n>>1)%6];return{type:'fill',q:`${s} ___ (${v}) ${o} yesterday.`,ans:[p]}}
+};
+function gen(tag,n){return GEN[tag]?{...GEN[tag](n),tag}:null}
+const baseItem=item;
+item=id=>{if(id.startsWith('n:')){const [,t,n]=id.split(':');return gen(t,+n||0)}return baseItem(id)};
+const fresh=(tag,k=3)=>GEN[tag]?shuffle([...Array(48).keys()]).slice(0,k).map(n=>`n:${tag}:${n}`):[];
+const baseExercise=exercise;
+exercise=(parent,id,cb)=>{
+ const wrap=el('div');parent.append(wrap);
+ baseExercise(wrap,id,ok=>{
+  const tag=item(id)?.tag;
+  if(!ok&&GEN[tag])wrap.append(el('button','opt','🆕 Tạo 3 câu mới cùng dạng',function(){this.remove();fresh(tag).forEach(k=>exercise(wrap,k))}));
+  cb?.(ok);
+ });
+};
+
+/* --- Tầng kiến thức và mục tiêu ngày --- */
+const TIER={mc:0,comp:0,fill:0,order:1,fix:1,tf:2},TIERNAME=['Bắt buộc','Bổ sung','Nâng cao'];
+const GOAL=[0,'Giới thiệu bản thân bằng am/is/are.','Gọi tên đồ vật: a/an, số nhiều, this/that.','Kể thói quen hằng ngày.','Tả gia đình bằng have/has, his/her.','Tả nhà bằng there is/are.','Nói vị trí và thời gian.','Nói việc làm được và chưa làm được.','Tả việc đang diễn ra.','Nói mức độ thường xuyên.','Kể bằng was/were.','Kể chuyến đi bằng quá khứ đơn.','Viết kế hoạch với be going to.','Đọc và trả lời một email.','Ôn tổng hợp và viết về việc học.'];
+const passed=d=>S.tests[d]?.best>=70;
+const BASE_RULES={};COURSE_DATA.forEach(d=>BASE_RULES[d.day]=d.theory.rules.length-(BOOK[d.day]?.[1].length||0));
+function criteria(d){
+ const x=S.done[d]||{};
+ return [['Hiểu lý thuyết',x.theory],['Lật hết thẻ từ',x.vocab],['Nộp Reading',x.reading],['Hoàn thành Writing',x.writing],['Kiểm tra ngắn đạt từ 70%',passed(d)]];
+}
+views.theory=d=>{
+ add('div','box',`<b>🎯 Mục tiêu:</b> ${GOAL[d.day]}<br>`+criteria(d.day).map(([t,ok])=>`${ok?'✅':'◻️'} ${t}`).join('<br>'));
+ if(d.day>1&&!passed(d.day-1))add('div','box no',`Bạn chưa đạt kiểm tra ngày ${d.day-1}. Nên ôn lại trước, nhưng vẫn có thể học tiếp.`).append(el('button','opt',`Làm kiểm tra ngày ${d.day-1}`,()=>go('test'+(d.day-1))));
+ const extraTier=d.day===14?2:1;
+ d.theory.rules.forEach((r,i)=>{const t=i<BASE_RULES[d.day]?0:extraTier;add('div','box',`<small class="mute">${TIERNAME[t]}</small><br><b>${r}</b>`)});
+ add('div','box','<table>'+d.theory.examples.map(x=>`<tr><td>${x[0]}</td><td class="mute">${x[1]}</td></tr>`).join('')+'</table>');
+ add('button','pri',S.done[d.day]?.theory?'✅ Đã học lý thuyết':'Tôi đã hiểu',()=>{mark('theory');render(true)});
+ add('h2','','Bài tập ngữ pháp');add('p','mute','Website tự biên soạn, không trích từ sách. Làm phần Bắt buộc trước.');
+ const s=S.types[G[d.day][0][1]],struggling=s&&s.n>=3&&s.r/s.n<.6;
+ if(struggling)add('div','box no','Bạn đang sai khá nhiều ở chủ đề này. Phần Nâng cao đã được thu gọn; hãy làm chắc phần Bắt buộc.');
+ TIERNAME.forEach((name,t)=>{
+  const sec=add('details','box',`<summary>${name}</summary>`);sec.open=t===0||(!struggling&&t===1);
+  G[d.day].forEach((x,i)=>{if(TIER[x[0]]!==t)return;
+   if(S.gdone[d.day]?.[i])sec.append(el('small','mute','✅ Đã làm'));
+   exercise(sec,`g:${d.day}:${i}`,()=>{(S.gdone[d.day]=S.gdone[d.day]||{})[i]=1;save()})});
+ });
+ add('button','pri',passed(d.day)?`✅ Kiểm tra ngắn: ${S.tests[d.day].best}%`:'📝 Làm bài kiểm tra ngắn',()=>go('test'+d.day));
+};
+
+/* --- Kiểm tra ngắn: 4 câu ngữ pháp + 3 câu từ vựng, không báo đúng sai trước khi nộp --- */
+COURSE_DATA.forEach(d=>pages['test'+d.day]=()=>{
+ add('h1','',`Kiểm tra ngày ${d.day}`);
+ if(page.day!==d.day){
+  const ids=[...shuffle(G[d.day].map((x,i)=>i).filter(i=>TIER[G[d.day][i][0]]<2)).slice(0,4).map(i=>`g:${d.day}:${i}`),...shuffle(d.vocab.map(v=>'v:'+v[0])).slice(0,3)];
+  const opts={};ids.forEach(id=>{const it=item(id);if(it.dyn)opts[id]=shuffle([it.ans[0],...shuffle(Object.values(VOC).map(v=>v.vi).filter(v=>v!==it.ans[0])).slice(0,3)]);else opts[id]=it.opts});
+  page={day:d.day,ids,opts,a:{}};
+ }
+ add('p','mute','Đạt từ 70% (5/7). Câu hỏi lấy từ bài tập và từ vựng của ngày.');
+ page.ids.forEach((id,i)=>{
+  const it=item(id),box=add('div','box',`<b>${i+1}. ${it.type==='fix'?'Sửa câu: ':it.type==='order'?'Sắp xếp: ':''}${esc(it.q)}</b>`);
+  const given=page.a[id]??'',ok=it.ans.some(a=>expand(a)===expand(given));
+  if(page.opts[id])page.opts[id].forEach(o=>{const b=el('button','opt'+(given===o?' sel':''),esc(o),()=>{page.a[id]=o;render(true)});b.disabled=page.sent;box.append(b)});
+  else{const t=el('input','txt');t.type='text';t.value=given;t.autocapitalize='off';t.spellcheck=false;t.disabled=page.sent;t.setAttribute('aria-label','Câu trả lời');t.oninput=()=>page.a[id]=t.value;box.append(t)}
+  if(page.sent)box.append(el('div','box '+(ok?'ok':'no'),`${ok?'✓':'✗'} Đáp án: <b>${esc(it.ans[0])}</b>${SKILL[it.tag]?'<br>💡 '+SKILL[it.tag][1]:''}`));
+ });
+ if(!page.sent){add('button','pri','Nộp bài',()=>{
+  if(page.ids.some(id=>!norm(page.a[id]||'')))return toast('Bạn chưa trả lời hết.');
+  let n=0;page.ids.forEach(id=>{const ok=item(id).ans.some(a=>expand(a)===expand(page.a[id]));if(ok)n++;record(id,ok,page.a[id])});
+  const p=pct(n,page.ids.length);S.tests[d.day]={last:p,best:Math.max(p,S.tests[d.day]?.best||0)};page.sent=true;log(`Kiểm tra ngày ${d.day}: ${p}%`);save();render();
+ });return}
+ const p=S.tests[d.day].last;
+ add('h2','',`Kết quả: ${p}%`);
+ if(p>=70){add('div','box ok','Đạt. Bạn có thể sang ngày tiếp theo.');add('button','pri',d.day<14?`Sang ngày ${d.day+1}`:'Về tổng quan',()=>go(d.day<14?(d.day+1)+'-theory':'dash'))}
+ else{
+  add('div','box no','Chưa đạt. Ôn lại các câu cơ bản trước rồi làm lại.');
+  add('button','pri','Ôn nền (câu dễ)',()=>{const ids=G[d.day].map((x,i)=>i).filter(i=>TIER[G[d.day][i][0]]===0).map(i=>`g:${d.day}:${i}`);go('grammar');setTimeout(()=>{page={ids:[...ids,...fresh(G[d.day][0][1])]};render()},0)});
+ }
+ add('button','opt','Làm lại',()=>{page={};render()});
+});
+
+/* --- Gia sư: nói rõ cần cải thiện gì --- */
+function level(t){
+ const s=S.types[t],open=errIds().filter(id=>item(id).tag===t&&(S.errors[id].box||0)<3).length;
+ if(!s)return['Chưa học',open];
+ const r=s.r/s.n;return[s.n>=5&&r>=.8&&!open?'Đã vững':r>=.6?'Đang tiến bộ':'Chưa vững',open];
+}
+pages.tutor=()=>{
+ add('h1','','Gia sư của bạn');
+ const tags=[...Object.keys(SKILL),'read','vocab','write'].map(t=>[t,...level(t)]).filter(x=>x[1]!=='Chưa học');
+ if(!tags.length){add('div','box','Chưa có dữ liệu. Hãy làm bài kiểm tra ngắn ngày 1.').append(el('button','pri','Bắt đầu',()=>go('test1')));return}
+ const order={'Chưa vững':0,'Đang tiến bộ':1,'Đã vững':2};
+ tags.sort((a,b)=>order[a[1]]-order[b[1]]).forEach(([t,lv,open])=>{
+  const s=S.types[t],sk=SKILL[t];
+  const tip=lv==='Đã vững'?'Giữ nhịp ôn khi đến hạn.':sk?sk[1]:t==='read'?'Đọc câu hỏi trước, gạch từ khóa, tìm câu chứa bằng chứng.':t==='vocab'?'Ôn thẻ từ đến hạn mỗi ngày.':'Soát chữ hoa, dấu câu, chính tả trước khi nộp.';
+  const box=add('div','box',`<b>${esc(TAGNAME(t))}</b> · ${lv}<br><span class="mute">Đúng ${s.r}/${s.n} · ${open} lỗi chưa vững</span><br>${tip}${sk&&lv!=='Đã vững'?'<br><span class="mute">Ví dụ: '+sk[2]+'</span>':''}`);
+  if(sk&&lv!=='Đã vững')box.append(el('button','pri','Luyện ngay',()=>{const ids=[...errIds().filter(id=>item(id).tag===t),...fresh(t,4),...shuffle(Object.keys(ITEMS).filter(k=>ITEMS[k].tag===t))];go('grammar');setTimeout(()=>{page={ids:[...new Set(ids)].slice(0,8)};render()},0)}));
+ });
+};
+
+/* --- Giáo trình: người học tự nhập từ sách --- */
+const BF=[['file','File (vd. 1)'],['lesson','Lesson (vd. A)'],['title','Tên bài trong sách'],['page','Trang'],['grammar','Grammar'],['vocab','Vocabulary'],['pron','Pronunciation'],['note','Ghi chú']];
+pages.book=()=>{
+ add('h1','','Giáo trình English File');
+ add('div','box','<b>📘 Từ sách:</b> chỉ gồm những gì bạn nhập vào đây.<br><b>💻 Website tự biên soạn:</b> toàn bộ bài 14 ngày.<br><span class="mute">App không có nội dung sách nên không tự điền File, trang hay tên bài.</span>');
+ if(page.edit){
+  const e=page.edit,f=add('div','box');
+  BF.forEach(([k,l])=>{const lb=el('div','',`<small class="mute">${l}</small>`),i=el('input','txt');i.type='text';i.value=e[k]||'';i.setAttribute('aria-label',l);i.oninput=()=>e[k]=i.value;lb.append(i);f.append(lb)});
+  const sel=el('select','txt','<option value="">Chưa liên kết ngày học</option>'+COURSE_DATA.map(d=>`<option value="${d.day}">Ngày ${d.day}: ${d.title}</option>`).join(''));sel.value=e.day||'';sel.setAttribute('aria-label','Liên kết ngày học');sel.onchange=()=>e.day=+sel.value||'';f.append(el('small','mute','Liên kết với bài tập'),sel);
+  add('button','pri','Lưu bài',()=>{if(!String(e.file||'').trim()||!String(e.lesson||'').trim())return toast('Cần nhập File và Lesson.');const i=S.book.findIndex(x=>x.id===e.id);i<0?S.book.push(e):S.book[i]=e;save();page={};render()});
+  add('button','opt','Hủy',()=>{page={};render()});return;
+ }
+ add('button','pri','➕ Thêm Lesson từ sách',()=>{page={edit:{id:Date.now().toString(36)}};render()});
+ if(!S.book.length)add('div','box','<b>Trạng thái: chưa cập nhật.</b><br>Nhập theo mục lục sách, hoặc gửi ảnh mục lục cho người hỗ trợ bạn.');
+ [...S.book].sort((a,b)=>String(a.file+a.lesson).localeCompare(String(b.file+b.lesson),undefined,{numeric:true})).forEach(e=>{
+  const box=add('div','box',`<small class="mute">📘 Từ sách (bạn nhập)</small><br><b>File ${esc(e.file)} · Lesson ${esc(e.lesson)}${e.title?' – '+esc(e.title):''}</b>`+BF.slice(3).map(([k,l])=>`<br>${l}: ${e[k]?esc(e[k]):'<span class="mute">chưa cập nhật</span>'}`).join(''));
+  if(COURSE_DATA[e.day-1])box.append(el('button','opt',`💻 Bài tập liên kết: Ngày ${+e.day}`,()=>go(+e.day+'-theory')));
+  box.append(el('button','','Sửa',()=>{page={edit:{...e}};render()}),' ',el('button','','Xóa',()=>{if(confirm('Xóa lesson này?')){S.book=S.book.filter(x=>x.id!==e.id);save();render(true)}}));
+ });
+ add('h2','','💻 Bài trên website');
+ const q=add('input','txt'),list=add('div');q.type='search';q.placeholder='Tìm: there is, quá khứ…';
+ const draw=()=>{const k=q.value.trim().toLowerCase();list.innerHTML='';
+  COURSE_DATA.filter(d=>!k||JSON.stringify([d.title,d.theory,d.vocab]).toLowerCase().includes(k)).forEach(d=>list.append(el('button','opt',`Ngày ${d.day}: ${d.title}${HINT[d.day]?`<br><small class="mute">Gợi ý cũ, chưa xác minh: File ${HINT[d.day]}</small>`:''}`,()=>go(d.day+'-theory'))));
+  if(!list.children.length)list.append(el('p','mute','Không tìm thấy.'))};q.oninput=draw;draw();
+};
+</script>
+<script>
+/* ===== Reading (mở khóa, tính giờ), Writing (đánh giá riêng), thi, sao lưu ===== */
+/* [mã, cấp, tên, bài, [[dạng, câu hỏi, lựa chọn, đáp án, giải thích đúng, lý do các lựa chọn sai]]] */
+const MORE=[
+['a1b','A1','My room','My room is small. There is a bed next to the window. My desk is under the window too. I have many books. They are on a shelf. I like my room because it is quiet.',[
+['Main Idea','What is the text about?',['A room','A school','A bookshop'],0,'Cả bài tả căn phòng.',['','Không nhắc đến trường.','Có sách nhưng không phải hiệu sách.']],
+['Specific Information','Where are the books?',['On the bed','On a shelf','Under the desk'],1,'“They are on a shelf”.',['Giường chỉ ở cạnh cửa sổ.','','Dưới cửa sổ là bàn, không phải sách dưới bàn.']],
+['Reference','“They are on a shelf.” “They” là…',['books','windows','desks'],0,'They thay cho many books ở câu trước.',['','Bài chỉ có một cửa sổ.','Chỉ có một cái bàn.']],
+['Vocabulary in Context','“quiet” nghĩa là…',['ồn ào','yên tĩnh','rộng'],1,'quiet = yên tĩnh.',['Đây là nghĩa trái ngược.','','Câu đầu nói phòng nhỏ.']]]],
+['a2b','A2','A rainy trip','Last weekend, Mai and her friends planned a picnic in the park. In the morning the sky was dark, and soon it started to rain. They did not cancel the day. Instead, they took the food to Mai’s apartment and ate on the floor. Mai said it was the best picnic of the year.',[
+['Main Idea','What happened?',['A picnic moved indoors','A trip to the beach','A cooking lesson'],0,'Mưa nên họ ăn trong căn hộ.',['','Họ định ra công viên, không phải biển.','Không ai dạy nấu ăn.']],
+['Specific Information','Where did they eat?',['In the park','At a café','In Mai’s apartment'],2,'“took the food to Mai’s apartment”.',['Công viên là kế hoạch ban đầu.','Bài không nhắc quán cà phê.','']],
+['Vocabulary in Context','“cancel” nghĩa là…',['hủy','bắt đầu','chụp ảnh'],0,'cancel = hủy.',['','Trái ý: hủy là không làm nữa.','Không liên quan.']],
+['Inference','How did Mai feel?',['Happy','Angry','Bored'],0,'Cô ấy nói đó là buổi picnic hay nhất.',['','Không có dấu hiệu tức giận.','“the best” cho thấy không chán.']]]],
+['b1b','B1','Learning a little every day','When Sam decided to learn Italian, he studied for five hours every Sunday. After a month, he had forgotten much of what he learned and felt like giving up. A friend suggested studying for twenty minutes a day instead. Sam was not sure it would work, but he tried it. Three months later, he could order food and ask for directions. He still studies on Sundays, although only briefly.',[
+['Main Idea','What is the main point?',['Short daily study worked better for Sam','Italian is impossible','Sundays are bad for study'],0,'Đổi sang học ngắn mỗi ngày thì tiến bộ.',['','Anh ấy đã gọi được món và hỏi đường.','Anh ấy vẫn học Chủ nhật.']],
+['Reference','“he tried it” – “it” là…',['studying 20 minutes a day','ordering food','giving up'],0,'Lời gợi ý của bạn ở câu trước.',['','Đó là kết quả sau ba tháng.','Anh ấy không bỏ cuộc.']],
+['Inference','Why did Sam want to give up at first?',['He forgot much of what he studied','Italian food was expensive','His friend told him to'],0,'“had forgotten much … felt like giving up”.',['','Bài không nói về giá.','Bạn anh ấy gợi ý cách học khác.']],
+['True / False','Sam stopped studying on Sundays.',['True','False'],1,'“He still studies on Sundays”.',['Sai vì anh ấy vẫn học, chỉ ngắn hơn.','']]]]
+];
+const WHY={a1:[['','Bài không nói về bệnh viện mới.','Trà chỉ là chi tiết.'],['Không có giờ này.','','10 là số phút đi bộ.'],['Bài nói cô ấy đi bộ.',''],['','Bữa sáng không mất 10 phút đi.','“job” không phải thứ tốn 10 phút.']],
+a2:[['','Không có kỳ nghỉ.','Giáo viên được khen kiên nhẫn.'],['Bài không nói anh ấy đói.','','Em gái là người anh sẽ dạy.'],['Nghĩa danh từ, không hợp câu.','','Trái với “slowly”.'],['','Họ còn xin thêm.','Họ xin thêm nên đã ăn.'],['Tham gia lớp xảy ra trước đó.','','Lo lắng là lúc đầu.']],
+b1:[['','Bài không dự đoán văn phòng biến mất.','Bài coi việc đi lại là tốn thời gian.'],['Chỉ một số công ty, 2–3 ngày.',''],['','Không nói về gia đình và bạn bè ở đây.','Không nói về tiền.'],['Hàng xóm không làm cùng.','','Khách hàng không phải đồng nghiệp.'],['','Bài không nói bán bàn.','Không nhắc kích thước nhà.']],
+b2:[['','Bài nói quên bớt có thể có ích.','Câu cuối khẳng định ôn tập hữu ích.'],['','Bài khuyên ôn nhiều lần.','Quên không phải cách giữ thông tin.'],['','Không liên quan âm lượng.','Phai dần, không gãy đột ngột.'],['','Ngược với ôn cách quãng.','Bài không nói về ghi chép.'],['Bài nói rõ không phải lúc nào cũng tốt.','']]};
+const LV=['A1','A2','B1','B2'];
+const lab=[...LAB,...MORE.map(([id,level,title,text,qs])=>({id,level,title,text,qs:qs.map(q=>q.slice(0,5))}))];
+MORE.forEach(([id,, ,,qs])=>WHY[id]=qs.map(q=>q[5]));
+lab.slice(LAB.length).forEach(p=>p.qs.forEach(([t,q,opts,a,why],i)=>ITEMS[`l:${p.id}:${i}`]={type:'mc',tag:'read',kind:t,q,ans:[opts[a]],opts,why,ctx:p.text}));
+lab.sort((a,b)=>LV.indexOf(a.level)-LV.indexOf(b.level));
+/* mở cấp khi điểm cao nhất của MỌI bài ở cấp trước đạt trung bình 70% */
+const avg=lv=>{const a=lab.filter(p=>p.level===lv);return a.reduce((n,p)=>n+(+S.lab[p.id]||0)/p.qs.length,0)/a.length*100};
+const unlocked=lv=>{const i=LV.indexOf(lv);return i===0||(unlocked(LV[i-1])&&avg(LV[i-1])>=70)};
+pages.readlab=()=>{
+ add('h1','','Reading Lab');
+ const live=S.live.read,p=live&&lab.find(x=>x.id===live.id),res=page.res;
+ if(res){
+  const q=lab.find(x=>x.id===res.id);
+  add('h2','',`${q.title}: ${res.n}/${q.qs.length} · ${mmss(res.t)}`);add('div','box',q.text);
+  q.qs.forEach(([type,text,opts,ans,why],i)=>add('div','box '+(res.a[i]===ans?'ok':'no'),`<small>${type}</small><br><b>${i+1}. ${text}</b>`+opts.map((o,j)=>`<br>${j===ans?'✓':res.a[i]===j?'✗':'•'} ${o}<br><small>${j===ans?'Đúng vì: '+why:'Sai vì: '+(WHY[q.id]?.[i]?.[j]||why)}</small>`).join('')));
+  add('button','pri','Về danh sách',()=>{page={};render()});return;
+ }
+ if(!p){
+  add('p','mute','Bài website tự biên soạn, cấp độ là ước lượng. Cấp sau mở khi trung bình cấp trước đạt 70%.');
+  LV.forEach(lv=>{const open=unlocked(lv);add('h2','',`${lv} ${open?'':'🔒'} <small class="mute">${Math.round(avg(lv))}%</small>`);
+   lab.filter(x=>x.level===lv).forEach(x=>add('button','opt',`${x.title} <span class="mute">${S.lab[x.id]!=null?'tốt nhất '+(+S.lab[x.id])+'/'+x.qs.length:''}</span>`,()=>{if(!open&&S.lab[x.id]==null)return toast('Hãy đạt 70% ở cấp trước đã.');S.live.read={id:x.id,a:{},t:0};save();render()}))});
+  return;
+ }
+ add('button','opt','Bỏ bài này',()=>{delete S.live.read;save();render()});
+ add('h2','',`${p.level} · ${p.title}`);const clock=add('p','mute','⏱ '+mmss(live.t));
+ timerId=setInterval(()=>{if(!document.hidden){clock.textContent='⏱ '+mmss(++live.t);if(live.t%5===0)save()}},1000);
+ add('div','box',p.text);add('button','opt','🔊 Nghe bài đọc',()=>speak(p.text));
+ p.qs.forEach(([type,q,opts],i)=>{const box=add('div','box',`<small class="mute">${type}</small><br><b>${i+1}. ${q}</b>`);opts.forEach((o,j)=>box.append(el('button','opt'+(live.a[i]===j?' sel':''),o,()=>{live.a[i]=j;save();render(true)})))});
+ add('button','pri','Nộp bài',()=>{
+  if(p.qs.some((q,i)=>live.a[i]==null))return toast('Bạn chưa trả lời hết.');
+  let n=0;p.qs.forEach((q,i)=>{const ok=live.a[i]===q[3];if(ok)n++;const k='k:'+q[0],s=S.types[k]=S.types[k]||{r:0,n:0};s.n++;if(ok)s.r++;record(`l:${p.id}:${i}`,ok,q[2][live.a[i]])});
+  S.lab[p.id]=Math.max(n,+S.lab[p.id]||0);S.reads.unshift({d:today(),name:p.level+' '+p.title,n,total:p.qs.length,sec:live.t});S.reads.length=Math.min(S.reads.length,60);
+  page={res:{id:p.id,a:live.a,n,t:live.t}};delete S.live.read;log(`Reading ${p.level}: ${n}/${p.qs.length}`);save();render();
+ });
+};
+const baseStats=pages.stats;
+pages.stats=()=>{baseStats();add('h2','','Thời gian làm bài đọc');add('div','box',S.reads.slice(0,15).map(r=>`${esc(r.d)} · ${esc(r.name)}: ${+r.n}/${+r.total} trong ${mmss(+r.sec||0)}`).join('<br>')||'Chưa có.')};
+
+/* --- Writing: thêm đề theo chủ đề và đánh giá 5 tiêu chí, tách 3 nguồn --- */
+WL.push(
+ ['w6','Câu đơn','Chủ đề Đồ ăn: viết 5 câu về món bạn thích và không thích.',25,'like, don’t like, eat, drink, delicious'],
+ ['w7','Đoạn văn','Chủ đề Gia đình: tả một người trong nhà.',50,'He/She is…, has…, likes…, because'],
+ ['w8','Theo chủ đề','Chủ đề Du lịch: kể về một chuyến đi.',60,'last, went, visited, saw, then'],
+ ['w9','Email · CEFR A2','Bạn không đến lớp được. Viết email cho giáo viên: xin lỗi, nêu lý do, hỏi bài tập.',40,'Dear…, I’m sorry, because, Could you…?, Thank you']
+);
+const CRIT=['Hoàn thành yêu cầu đề','Ngữ pháp','Từ vựng','Chính tả và dấu câu','Liên kết và mạch lạc'];
+function assess(t,min,email){
+ const w=words(t),iss=lint(t),sent=(t.match(/[^.!?\n]+[.!?]*/g)||[]).filter(x=>/[a-z]/i.test(x)),sp=iss.filter(x=>x.tag==='write').length;
+ const link=(t.match(/\b(and|but|because|so|when|however|also|then|first|second)\b/gi)||[]).length;
+ return [
+  [`${w.length}/${min} từ${email?` · lời chào: ${/^\s*(hi|dear|hello)\b/i.test(t)?'có':'chưa thấy'} · lời kết: ${/(best|thanks|thank you|love|regards)\b[^\n]{0,30}$/i.test(t)?'có':'chưa thấy'}`:''}`,'Đã trả lời đủ ý và đúng chủ đề chưa.'],
+  [`${iss.length-sp} câu có lỗi theo quy tắc`,'Thì, trật tự từ, giới từ, mạo từ phần lớn.'],
+  [`${new Set(w.map(x=>x.toLowerCase())).size} từ khác nhau`,'Dùng từ đúng nghĩa, tự nhiên.'],
+  [`${sp} câu có lỗi theo quy tắc${/[.!?]$/.test(t.trim())||email?'':' · thiếu dấu câu cuối bài'}`,'Phần lớn lỗi chính tả, dấu phẩy.'],
+  [`${link} từ nối trong ${sent.length} câu`,'Ý có hợp lý và đúng thứ tự không.']
+ ];
+}
+const baseTools=writingTools;
+writingTools=(key,ta,prompt,lv)=>{
+ const frag=baseTools(key,ta,prompt,lv),out=el('div');
+ const wl=WL.find(x=>x[0]===key),day=key.startsWith('day')&&COURSE_DATA[key.slice(3)-1];
+ const min=wl?wl[3]:day?day.writing.min:50,email=/email/i.test(prompt+' '+lv);
+ frag.append(el('button','pri','📊 Đánh giá theo 5 tiêu chí',()=>{
+  const t=ta.value.trim();out.innerHTML='';if(!t)return toast('Bạn chưa viết gì.');
+  assess(t,min,email).forEach(([auto,no],i)=>out.append(el('div','box',`<b>${CRIT[i]}</b><br>⚙️ Máy kiểm theo quy tắc: ${auto}<br><span class="mute">❔ Máy không kiểm được: ${no}</span>`)));
+  out.append(el('p','mute','Đây không phải điểm CEFR.'));
+ }));
+ const fb=el('details','box','<summary>🧑‍🏫 Nhận xét của AI / giáo viên</summary>'),a=el('textarea');
+ a.value=String(S.fb[key]||'');a.placeholder='Dán nhận xét bạn nhận được vào đây để lưu lại';a.setAttribute('aria-label','Nhận xét của AI hoặc giáo viên');a.oninput=()=>{S.fb[key]=a.value;save()};
+ fb.append(a);frag.append(out,fb);return frag;
+};
+
+/* --- Thi thử không mất khi tải lại --- */
+const baseExam=pages.exam;
+pages.exam=()=>{
+ const l=S.live.exam;
+ if(!exam&&isObj(l)&&(l.kind==='Writing'||l.kind==='Reading'&&Array.isArray(l.ids)&&l.ids.every(i=>ITEMS[i])))exam={...l,a:l.a||{},text:String(l.text||'')};
+ const keep=()=>{if(exam&&!exam.result)S.live.exam=exam;else delete S.live.exam;save()};
+ baseExam();keep();
+ $('app').querySelector('textarea')?.addEventListener('input',()=>{if(exam&&!exam.result)keep()});
+};
+/* --- Dashboard, lộ trình, luyện tập --- */
+const baseDash=pages.dash,basePractice=pages.practice;
+pages.dash=()=>{
+ baseDash();
+ const h=$('app').querySelector('h1'),n=nextDay().day,box=el('div','box',`<b>🎯 Hôm nay (Ngày ${n}):</b> ${GOAL[n]}<br>Đạt ${criteria(n).filter(x=>x[1]).length}/5 tiêu chí · Kiểm tra ngắn đã đạt: ${COURSE_DATA.filter(d=>passed(d.day)).length}/14`);
+ box.append(el('button','opt','🧑‍🏫 Tôi cần cải thiện gì?',()=>go('tutor')));h.after(box);
+ if(S.live.exam)h.after(el('button','pri','⏱ Bạn có bài thi đang làm dở',()=>go('exam')));
+};
+pages.practice=()=>{basePractice();$('app').querySelector('h1').after(el('button','opt','🧑‍🏫 Gia sư: điểm mạnh, điểm yếu',()=>go('tutor')))};
+/* --- Sao lưu bằng sao chép/dán: cho máy không tải được file --- */
+const baseSettings=pages.settings;
+pages.settings=()=>{
+ baseSettings();
+ const d=add('details','box','<summary>Sao lưu bằng cách sao chép / dán</summary><p class="mute">Dùng khi điện thoại không tải hoặc chọn được file.</p>'),a=el('textarea');a.setAttribute('aria-label','Dữ liệu JSON');
+ d.append(a,el('button','pri','Lấy dữ liệu và sao chép',()=>{a.value=JSON.stringify({app:KEY,data:S});a.select();navigator.clipboard?.writeText(a.value).then(()=>toast('Đã sao chép. Dán vào ghi chú để giữ.'),()=>toast('Hãy tự sao chép đoạn trong ô.'))}),
+ el('button','pri','Nhập dữ liệu trong ô',()=>{try{const j=JSON.parse(a.value),x=j?.app===KEY?j.data:j;if(!isObj(x)||!isObj(x.done))throw 0;if(!confirm('Thay dữ liệu hiện tại?'))return;snapshot();S=normalize(x);save();render();toast('Đã nhập.')}catch(e){toast('Dữ liệu không hợp lệ.')}}));
+};
+/* nhiều tab: nạp bản mới nhất để không ghi đè lẫn nhau */
+addEventListener('storage',e=>{if(e.key===KEY&&e.newValue)try{S=normalize(JSON.parse(e.newValue));if(!document.querySelector('textarea'))render(true)}catch(_){}});
+const prevRender=render;
+render=keep=>{
+ prevRender(keep);
+ if(location.hash==='#path')$('app').querySelectorAll('button.day').forEach((b,i)=>passed(i+1)&&b.querySelector('span').append(el('small','mute',' · đạt kiểm tra')));
+};
+
+/* ===== HỌC TRƯỚC: nghĩa từng từ và bản dịch bài đọc ===== */
+const GL={};'thirty=ba mươi;today=hôm nay;true=đúng;false=sai;or=hoặc;weekdays=các ngày trong tuần;before=trước khi;after=sau;has=có;listens=nghe;radio=đài;us=chúng tôi;hair=tóc;green=xanh lá;eyes=mắt;long=dài;mia’s=của Mia;round=tròn;pictures=tranh;across=(across from: đối diện);wants=muốn;bikes=xe đạp;birds=chim;flying=đang bay;girls=các cô gái;sitting=đang ngồi;talking=đang nói chuyện;laughing=đang cười;nobody=không ai;working=đang làm việc;standing=đang đứng;swimming=đang bơi;week=tuần;hardly=(hardly ever: hiếm khi);ever=(hardly ever: hiếm khi);watches=xem;shops=mua sắm;with=cùng với;all=tất cả (at all: chút nào);famous=nổi tiếng;bridge=cây cầu;hat=cái mũ;guests=khách mời;gifts=quà;be=thì, là (dạng gốc);candles=nến;until=cho đến;nine=chín;if=nếu;rains=mưa;kate’s=của Kate;office=văn phòng;writes=viết;words=các từ;forgets=quên;them=chúng;reads=đọc;again=lại;afraid=sợ;of=của (afraid of: sợ);mistakes=lỗi sai;p=P.S. là tái bút;s=P.S. là tái bút;bed=giường (go to bed: đi ngủ);new=mới;hi=chào;my=của tôi;your=của bạn;his=của anh ấy;her=của cô ấy, cô ấy;its=của nó;our=của chúng tôi;i=tôi;he=anh ấy;she=cô ấy;it=nó;we=chúng tôi;you=bạn;they=họ;him=anh ấy (tân ngữ);himself=bản thân anh ấy;am=thì, là (đi với I);is=thì, là;are=thì, là (số nhiều);was=đã là, đã ở (số ít);were=đã là, đã ở (số nhiều);i’m=tôi là;isn’t=không phải;aren’t=không phải (số nhiều);wasn’t=đã không;doesn’t=không (he/she/it);don’t=không;didn’t=đã không;can’t=không thể;let’s=chúng ta hãy;do=làm, từ để hỏi;does=làm, từ để hỏi (he/she/it);did=từ hỏi quá khứ;doing=đang làm;should=nên;can=có thể;not=không;no=không;yes=có, vâng;a=một;an=một;the=cái, con (đã xác định);this=cái này;that=cái kia;these=những cái này;those=những cái kia;some=một vài;any=nào (phủ định, hỏi);many=nhiều;lot=nhiều;little=một chút, nhỏ;only=chỉ;very=rất;so=nên;but=nhưng;and=và;then=sau đó;there=ở đó, có;in=trong, ở;on=trên, vào (ngày);at=ở, lúc;to=đến, để;by=bằng, cạnh, trước (hạn);for=cho;from=từ;under=ở dưới;up=lên;now=bây giờ;still=vẫn;late=muộn;often=thường xuyên;last=trước, vừa qua;next=tiếp theo, sau;every=mỗi;what=cái gì;where=ở đâu;when=khi nào;who=ai;why=tại sao;how=thế nào;which=cái nào;name=tên;old=cũ, tuổi;years=năm, tuổi;year=năm;english=tiếng Anh;french=tiếng Pháp;spanish=tiếng Tây Ban Nha;england=nước Anh;united=Hợp chúng (United States: nước Mỹ);states=bang (United States: nước Mỹ);job=công việc;doctor=bác sĩ;driver=tài xế;nurse=y tá;writer=người viết;people=mọi người;friends=bạn bè;boys=các cậu bé;woman=người phụ nữ;grandma=bà;mom=mẹ;mother’s=của mẹ;tom’s=của Tom;emma’s=của Emma;family=gia đình;dog=con chó;cat=con mèo;fish=cá;apartment=căn hộ;living=sống (living room: phòng khách);room=phòng;bedrooms=các phòng ngủ;plants=cây cảnh;store=cửa hàng;street=con đường;museum=bảo tàng;gate=cổng;central=trung tâm;tree=cái cây;sun=mặt trời;weather=thời tiết;water=nước;coffee=cà phê;lemonade=nước chanh;drinks=đồ uống;eggs=trứng;pizza=bánh pizza;noodles=mì;sandwiches=bánh mì kẹp;cake=bánh ngọt;laptop=máy tính xách tay;books=các quyển sách;pens=các cây bút;color=màu;black=đen;white=trắng;blue=xanh dương;small=nhỏ;big=to;nice=đẹp, dễ chịu;good=tốt, giỏi;best=tốt nhất, thân ái;sunny=có nắng;cold=lạnh;dirty=bẩn;sad=buồn;angry=giận;short=ngắn;difficult=khó;things=những thứ, việc;one=một;two=hai;three=ba;six=sáu;seven=bảy;eight=tám;ten=mười;eleven=mười một;time=giờ, thời gian;day=ngày;days=các ngày;weeks=các tuần;month=tháng;morning=buổi sáng;evening=buổi tối;night=ban đêm;sunday=Chủ nhật;saturday=thứ Bảy;friday=thứ Sáu;m=trong a.m. (buổi sáng);tv=tivi;music=âm nhạc;movie=bộ phim;movies=phim;games=trò chơi;picnic=buổi dã ngoại;souvenirs=quà lưu niệm;photos=ảnh;money=tiền;course=khóa học;emails=thư điện tử;languages=ngôn ngữ;foot=bàn chân (on foot: đi bộ);bike=xe đạp;bus=xe buýt;car=ô tô;train=tàu hỏa;plane=máy bay;trip=chuyến đi;home=nhà;lives=sống;live=sống;gets=(gets up: thức dậy);get=lấy (get up: thức dậy);go=đi;goes=đi;going=đang đi, sắp;went=đã đi;eat=ăn;eats=ăn;takes=đón, đi (xe);take=lấy, đi;works=làm việc;studies=học;have=có;cleans=dọn dẹp;visits=thăm;visited=đã thăm;traveled=đã du lịch;walked=đã đi bộ;started=đã bắt đầu;start=bắt đầu;running=đang chạy;reading=đang đọc;sleeping=đang ngủ;drinking=đang uống;shining=đang chiếu sáng;listening=nghe;writing=đang viết, bài viết;write=viết;rides=đạp, cưỡi;play=chơi;make=làm;buy=mua;feel=cảm thấy;say=nói;sorry=xin lỗi;ask=hỏi, xin;introduce=giới thiệu;teach=dạy;please=làm ơn'.split(';').forEach(p=>{const [w,v]=p.split('=');GL[w]=v});
+const VI=['Chào! Mình tên Lily, 20 tuổi, đến từ Việt Nam. Mình là sinh viên. Bạn mình là Tom, đến từ Mỹ. Anh ấy không phải sinh viên mà là giáo viên tiếng Anh. Chúng mình rất vui ở Đà Nẵng.',
+'Đây là bàn của tôi. Nó nhỏ và màu trắng. Trên bàn có một máy tính xách tay, một cục tẩy và hai quyển sách tiếng Anh. Kia là cặp của tôi trên ghế, màu đen. Bút của tôi ở trong cặp.',
+'Ben sống ở Boston. Ngày nào anh ấy cũng dậy lúc 7 giờ, ăn trứng cho bữa sáng rồi đi xe buýt đi làm ở một cửa hàng. Buổi tối anh ấy học tiếng Tây Ban Nha. Anh ấy không xem tivi và đi ngủ lúc 11 giờ.',
+'Mình là Mia, gia đình mình nhỏ. Bố là tài xế, mẹ là y tá. Mình có một em trai tên Leo, 8 tuổi. Nhà mình có một con chó tên Coco.',
+'Căn hộ mới của chúng tôi rất đẹp. Có hai phòng ngủ và một phòng tắm. Phòng khách có một ghế sofa to. Không có sân nhưng có nhiều cây cạnh cửa sổ.',
+'Tôi sống ở đường Green. Có công viên cạnh nhà tôi. Siêu thị ở giữa ngân hàng và trường học. Thứ Bảy, tôi đi công viên lúc 7 giờ sáng.',
+'Nina giỏi nhiều việc. Cô ấy biết nấu ăn, biết hát, nói được tiếng Anh và tiếng Pháp. Cô ấy không biết lái xe nên đạp xe đi làm. Cô ấy biết bơi một chút.',
+'Hôm nay Chủ nhật, tôi ở công viên. Trời đang nắng. Hai cậu bé đang chạy. Một phụ nữ đang đọc sách. Chó của tôi đang ngủ dưới gốc cây. Tôi đang uống nước chanh.',
+'Cuối tuần Sara thường dậy muộn. Thứ Bảy cô ấy luôn dọn phòng. Cô ấy hay thăm bà, thỉnh thoảng đi xem phim và không bao giờ làm việc ngày Chủ nhật.',
+'Hôm qua là Chủ nhật. Tôi và bạn bè đã ở bãi biển. Trời nắng, nước không lạnh. Có nhiều người. Buổi tối chúng tôi mệt nhưng vui.',
+'Tháng trước, Jack đến New York bằng tàu hỏa. Anh ấy thăm bảo tàng, đi bộ ở Central Park, chụp nhiều ảnh, ăn pizza nhưng không mua quà lưu niệm.',
+'Thứ Sáu tới là sinh nhật Emma. Cô ấy sẽ tổ chức tiệc nhỏ ở nhà và mời sáu người bạn. Mẹ cô ấy sẽ làm bánh. Họ sẽ không nhảy mà sẽ chơi trò chơi.',
+'Chào Sam, Chủ nhật bạn rảnh không? Bọn mình sẽ đi dã ngoại ở công viên River. Hẹn ở cổng lúc 10 giờ sáng. Mình sẽ mang bánh mì kẹp, bạn mang đồ uống nhé? Trả lời trước thứ Sáu nhé. Thân, Kate',
+'Hai tuần trước, Huy bắt đầu một khóa tiếng Anh. Giờ tối nào anh ấy cũng học. Anh ấy biết giới thiệu bản thân và viết email ngắn. Nghe vẫn còn khó. Tháng sau anh ấy sẽ đọc một quyển sách A2.'];
+COURSE_DATA.forEach((d,i)=>VI[i]+=' '+THEM[i][2]);
+const meaning=w=>{const k=w.toLowerCase(),v=Object.entries(VOC).find(e=>e[0].toLowerCase()===k);return v?v[1].vi:GL[k]||''};
+const tokens=t=>t.match(/[A-Za-z]+(’[A-Za-z]+)?/g)||[];
+const table=rows=>'<table>'+rows.map(([a,b])=>`<tr><td><b>${a}</b></td><td>${b}</td></tr>`).join('')+'</table>';
+const front=node=>$('app').insertBefore(node,$('app').children[2]||null);
+const [th0,vo0,re0]=[views.theory,views.vocab,views.reading];
+views.theory=d=>{th0(d);front(el('div','box','<b>Ký hiệu trong công thức</b>'+table([['S','chủ ngữ (ai, cái gì)'],['V','động từ (hành động)'],['V-ing','động từ thêm -ing'],['V-ed, V2','dạng quá khứ'],['V3','quá khứ phân từ'],['O','tân ngữ (người, vật nhận hành động)']])))};
+views.vocab=d=>{vo0(d);front(el('div','box','<b>Bước 1: đọc nghĩa trước, rồi mới lật thẻ</b>'+table(d.vocab.map(v=>[v[0],v[2]+'<br><span class="mute">'+v[3]+'</span>']))))};
+views.reading=d=>{re0(d);const r=d.reading,box=[...$('app').querySelectorAll('.box')].find(b=>b.textContent===r.text);if(!box)return;
+ box.innerHTML=r.text.replace(/[A-Za-z]+(’[A-Za-z]+)?/g,'<span class="w">$&</span>');
+ box.querySelectorAll('.w').forEach(x=>x.onclick=()=>toast(x.textContent+': '+(meaning(x.textContent)||'tên riêng')));
+ const all=[r.text,...r.questions.flatMap(q=>[q.q,...q.options])].join(' ');
+ const words=[...new Set(tokens(all).map(w=>w.toLowerCase()))].filter(meaning);
+ box.before(el('p','mute','Học trước: chạm vào một từ để xem nghĩa.'),el('details','box','<summary>Tất cả từ trong bài và câu hỏi</summary>'+table(words.map(w=>[w,meaning(w)]))));
+ box.after(el('details','box','<summary>Bản dịch tiếng Việt</summary>'+VI[d.day-1]));
+};
+
+/* ===== BÀI DỊCH TỪ ANH → VIỆT ===== */
+const plain=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+const clean=t=>t.normalize('NFC').toLowerCase().replace(/[.!?]/g,'').replace(/\s+/g,' ').trim();
+const same=(given,vi)=>{const g=clean(given),noMark=g===plain(g);return [vi,...vi.split(/[,;]/)].some(a=>{a=clean(a);return g===a||(noMark&&g===plain(a))})};
+const SKEY=KEY+'_seen';let SEEN={};try{SEEN=JSON.parse(localStorage.getItem(SKEY))||{}}catch(e){}
+function translatePage(days,back){
+ add('button','opt','← Quay lại',()=>go(back));add('h1','','Luyện từ');
+ if(!days.length){add('div','box','Hãy học lý thuyết hoặc lật hết thẻ từ của ít nhất một ngày trước.');return}
+ const pool=days.flatMap(d=>d.vocab),list=shuffle(pool).sort((a,b)=>(SEEN[a[0]]||0)-(SEEN[b[0]]||0)).slice(0,10),stage=add('div'),first=Math.random()*6|0;let i=0,score=0;
+ const en=t=>clean(t).replace(/’/g,"'");
+ const show=()=>{
+  stage.innerHTML='';
+  if(i===list.length){stage.append(el('div','box ok',`Xong! Bạn đúng ${score}/${list.length} từ.`),el('button','pri','Làm lượt mới',()=>render()));return}
+  const [w,ipa,vi,ex]=list[i],rx=new RegExp('\\b'+w+'\\b','i');let mode=(first+i)%6;
+  if(mode===5&&!EXVI[w])mode=4;if(mode===4&&!rx.test(ex))mode=3;
+  SEEN[w]=(SEEN[w]||0)+1;try{localStorage.setItem(SKEY,JSON.stringify(SEEN))}catch(e){}
+  const ask=['Dịch sang tiếng Việt','Viết từ tiếng Anh','Nghe rồi viết từ tiếng Anh','Chọn nghĩa đúng','Điền từ vào câu','Xếp thành câu đúng'][mode];
+  const box=el('div','box',`<p class="mute">Câu ${i+1}/${list.length} · ${ask}</p>`+(mode===1?`<h2>${vi}</h2>`:mode===2?'':mode===4?`<h2>${ex.replace(rx,'___')}</h2><p class="mute">Nghĩa từ cần điền: ${vi}</p>`:mode===5?`<p><b>${EXVI[w]}</b></p>`:`<h2>${w}</h2><p>${ipa}</p>`));
+  if(mode<4&&mode!==1)box.append(el('button','opt','🔊 Nghe',()=>speak(w)));
+  if(mode===2)box.append(el('button','opt','Không nghe được? Xem nghĩa',()=>toast(vi)));
+  let done=false;
+  const next=(ok,given)=>{if(ok)score++;record('v:'+w,ok,given||'(bỏ trống)');save();i++;show()};
+  const result=(ok,given)=>{done=true;
+   box.append(el('div','box '+(ok?'ok':'no'),`${ok?'✓ Đúng':'✗ Đáp án'}: <b>${w}</b> = ${vi}<br>${ex}`));
+   if(ok)box.append(el('button','pri','Câu tiếp',()=>next(true,given)));
+   else{if(mode===0||mode===5)box.append(el('button','opt','Mình nói đúng ý (tính đúng)',()=>next(true,given)));box.append(el('button','pri','Câu tiếp',()=>next(false,given)))}
+  };
+  if(mode===4){
+   shuffle([w,...shuffle(Object.keys(VOC).filter(x=>x!==w)).slice(0,3)]).forEach(o=>box.append(el('button','opt',o,()=>{if(!done)result(o===w,o)})));
+  }else if(mode===5){
+   const out=el('div','box'),bank=el('div'),picked=[];
+   const check=el('button','pri','Kiểm tra',()=>{if(!picked.length)return toast('Chạm các từ để xếp câu.');check.remove();bank.remove();result(picked.join(' ')===ex,picked.join(' '))});
+   const chips=shuffle(ex.split(' ')).map(x=>{const b=el('button','',x,()=>{if(done)return;picked.push(x);b.disabled=true;out.textContent=picked.join(' ')});bank.append(b,' ');return b});
+   box.append(out,bank,el('button','opt','Xếp lại',()=>{if(done)return;picked.length=0;out.textContent='';chips.forEach(b=>b.disabled=false)}),check);
+  }else if(mode===3){
+   const others=shuffle([...new Set(Object.values(VOC).map(v=>v.vi))].filter(v=>v!==vi)).slice(0,3);
+   shuffle([vi,...others]).forEach(o=>box.append(el('button','opt',o,()=>{if(!done)result(o===vi,o)})));
+  }else{
+   const t=el('input','txt');t.type='text';t.autocomplete='off';t.autocapitalize='off';t.spellcheck=false;t.placeholder='Câu trả lời';t.setAttribute('aria-label',ask);
+   const check=el('button','pri','Kiểm tra',()=>{check.remove();t.disabled=true;
+    result(mode===0?same(t.value,vi):pool.some(v=>(v[0]===w||(mode===1&&v[2]===vi))&&en(v[0])===en(t.value)),t.value)});
+   t.onkeydown=e=>{if(e.key==='Enter'&&!done)check.click()};
+   box.append(t,check);
+  }
+  stage.append(box);
+ };
+ show();
+}
+const learned=()=>COURSE_DATA.filter(d=>S.done[d.day]?.theory||S.done[d.day]?.vocab);
+COURSE_DATA.forEach(d=>pages['dich'+d.day]=()=>translatePage([d],d.day+'-vocab'));
+pages.dichall=()=>translatePage(learned(),'practice');
+const vo1=views.vocab,pr0=pages.practice;
+views.vocab=d=>{vo1(d);add('button','pri','✏️ Luyện từ và câu (6 dạng)',()=>go('dich'+d.day))};
+pages.practice=()=>{pr0();add('button','pri','✏️ Luyện các từ đã học',()=>go('dichall'))};
+
+/* ===== GIỌNG ĐỌC ===== */
+const VKEY=KEY+'_voice';let VO={name:'',rate:.9};
+try{Object.assign(VO,JSON.parse(localStorage.getItem(VKEY))||{})}catch(e){}
+const saveVO=()=>{try{localStorage.setItem(VKEY,JSON.stringify(VO))}catch(e){}};
+const synth=window.speechSynthesis;
+const score=v=>(v.localService?100:0)+(/premium|enhanced|natural|neural/i.test(v.name)?50:0)+(/samantha|ava|allison|zoe|evan|google us/i.test(v.name)?20:0)-(/albert|bad news|good news|bahh|bells|boing|bubbles|cellos|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|compact/i.test(v.name)?80:0);
+const voices=()=>synth?synth.getVoices().filter(v=>/^en[-_]US/i.test(v.lang)).sort((a,b)=>score(b)-score(a)):[];
+voices();if(synth)synth.onvoiceschanged=()=>{if(location.hash==='#settings')render(true)};
+let keep=[];
+speak=text=>{
+ if(!S.sound)return toast('Âm thanh đang tắt (xem Cài đặt).');
+ const fail=()=>toast('Máy chưa đọc được. Hãy cài giọng English (US) offline.');
+ if(!synth||!window.SpeechSynthesisUtterance)return fail();
+ const list=voices(),v=list.find(x=>x.name===VO.name)||list[0];
+ /* đọc từng câu để ngắt nghỉ rõ và không bị cắt giữa chừng */
+ const parts=text.replace(/a\.m\./g,'AM').replace(/p\.m\./g,'PM').replace(/P\.S\./g,'PS').replace(/’/g,"'").match(/[^.!?]+[.!?]*/g)||[text];
+ const run=()=>{keep=parts.map(t=>{const u=new SpeechSynthesisUtterance(t.trim());u.lang='en-US';u.rate=VO.rate;if(v)u.voice=v;u.onerror=e=>{if(!/cancel|interrupt/.test(e.error))fail()};return u});keep.forEach(u=>synth.speak(u))};
+ try{if(synth.speaking||synth.pending){synth.cancel();setTimeout(run,120)}else run()}catch(e){fail()}
+};
+const st0=pages.settings;
+pages.settings=()=>{
+ st0();add('h2','','Giọng đọc');
+ const list=voices(),rates=[[.6,'Rất chậm'],[.75,'Chậm'],[.9,'Vừa'],[1,'Bình thường']];
+ const test=()=>speak('Hello! My name is Lily. I am a student. How are you today?');
+ add('p','mute','Tốc độ');
+ rates.forEach(([r,n])=>add('button','opt'+(VO.rate===r?' sel':''),n,()=>{VO.rate=r;saveVO();test();render(true)}));
+ add('p','mute',list.length?'Chạm để nghe thử và chọn giọng':'Chưa tìm thấy giọng English (US) trên máy.');
+ list.forEach((v,i)=>add('button','opt'+((VO.name?VO.name===v.name:!i)?' sel':''),esc(v.name)+(v.localService?'':' (cần mạng)'),()=>{VO.name=v.name;saveVO();test();render(true)}));
+};
+
+/* ===== GIỌNG ELEVENLABS (cần mạng). Khóa chỉ lưu trên máy, không nằm trong file ===== */
+const EKEY=KEY+'_el';/* Khóa ElevenLabs của bạn. Đổi khóa thì sửa dòng này. Không chia sẻ file. */
+const MY_KEY='sk_f2d13727cc7e6e390c3b2771ed3266be3a3abfbae93e0fc7';
+let EL={key:'',voice:'',voices:[]};
+try{Object.assign(EL,JSON.parse(localStorage.getItem(EKEY))||{})}catch(e){}
+if(!EL.key)EL.key=MY_KEY;
+const saveEL=()=>{try{localStorage.setItem(EKEY,JSON.stringify(EL))}catch(e){toast('Không lưu được khóa trên trình duyệt này.')}};
+const API='https://api.elevenlabs.io/v1/',player=new Audio(),mem=new Map();let ticket=0;
+/* lưu âm thanh đã tải để không tốn lượt lần sau */
+const db=new Promise(res=>{try{const r=indexedDB.open('anh14audio',1);r.onupgradeneeded=()=>r.result.createObjectStore('a');r.onsuccess=()=>res(r.result);r.onerror=()=>res(null)}catch(e){res(null)}});
+const idb=async(k,val)=>{const d=await db;if(!d)return;return new Promise(res=>{try{const st=d.transaction('a',val?'readwrite':'readonly').objectStore('a'),r=val?st.put(val,k):st.get(k);r.onsuccess=()=>res(r.result);r.onerror=()=>res()}catch(e){res()}})};
+const stopEL=()=>{ticket++;player.pause()};
+const deviceSpeak=speak;
+speak=async text=>{
+ stopEL();synth?.cancel();
+ if(!S.sound||!EL.key||!EL.voice)return deviceSpeak(text);
+ const my=ticket,k=EL.voice+'|'+text;
+ try{
+  let blob=mem.get(k)||await idb(k);
+  if(!blob){
+   toast('Đang tải giọng…');
+   const r=await fetch(API+'text-to-speech/'+EL.voice+'?output_format=mp3_44100_128',{method:'POST',headers:{'xi-api-key':EL.key,'Content-Type':'application/json'},body:JSON.stringify({text,model_id:'eleven_flash_v2_5'})});
+   if(!r.ok)throw r.status;
+   blob=await r.blob();idb(k,blob);
+  }
+  mem.set(k,blob);if(my!==ticket)return;
+  URL.revokeObjectURL(player.src);player.src=URL.createObjectURL(blob);player.playbackRate=VO.rate;
+  await player.play().catch(()=>toast('Chạm nút nghe thêm lần nữa.'));
+ }catch(e){
+  if(my!==ticket)return;
+  deviceSpeak(text);toast(e===401?'Khóa API sai hoặc thiếu quyền. Đang dùng giọng máy.':e===429?'Hết lượt hoặc gọi quá nhanh. Đang dùng giọng máy.':'Không gọi được ElevenLabs. Đang dùng giọng máy.');
+ }
+};
+addEventListener('hashchange',stopEL);
+document.addEventListener('click',e=>{if(e.target.textContent.startsWith('⏹'))stopEL()});
+async function loadVoices(quiet){
+ try{
+  const r=await fetch(API+'voices',{headers:{'xi-api-key':EL.key}});if(!r.ok)throw r.status;
+  const us=v=>/american/i.test(v.labels?.accent||'')?1:0;
+  EL.voices=(await r.json()).voices.sort((a,b)=>us(b)-us(a)).slice(0,8).map(v=>({id:v.voice_id,name:v.name+(us(v)?' (Mỹ)':'')}));
+  EL.voice=EL.voices[0]?.id||'';saveEL();if(!quiet){render(true);speak('Hello! Nice to meet you.')}else if(location.hash==='#settings')render(true);
+ }catch(e){if(!quiet)toast('Khóa trong file chưa dùng được. Không lấy được danh sách giọng. Kiểm tra mạng, khóa và quyền đọc Voices.')}
+}
+const st1=pages.settings;
+pages.settings=()=>{
+ st1();add('h2','','Giọng ElevenLabs (cần mạng)');
+ const t=add('input','txt');t.type='password';t.placeholder=EL.key?'Đã lưu khóa':'Dán khóa API mới';t.setAttribute('aria-label','Khóa API ElevenLabs');t.autocomplete='off';
+ add('button','pri','Lưu khóa và tải giọng',()=>{const v=t.value.trim();if(v)EL.key=v;if(!EL.key)return toast('Hãy dán khóa trước.');saveEL();loadVoices()});
+ EL.voices.forEach(v=>add('button','opt'+(EL.voice===v.id?' sel':''),esc(v.name),()=>{EL.voice=v.id;saveEL();render(true);speak('Hello! Nice to meet you.')}));
+ if(EL.key)add('button','opt','Dùng lại khóa trong file',()=>{EL={key:MY_KEY,voice:'',voices:[]};saveEL();render(true)});
+};
+if(EL.key&&!EL.voice&&navigator.onLine)loadVoices(true);
+
+/* ===== BÀI TẬP VỀ NHÀ. Mỗi dòng: câu có [đáp án]|từ sai,từ sai|nghĩa. Mỗi ngày cách nhau bằng # ===== */
+const HW=`I [am] a new student.|is,are|Tôi là học sinh mới.
+My teacher [is] very friendly.|am,are|Giáo viên của tôi rất thân thiện.
+We [are] from Hue.|am,is|Chúng tôi đến từ Huế.
+[Are] you hungry?|Is,Am|Bạn đói không?
+He [isn’t] married.|aren’t,am not|Anh ấy chưa kết hôn.
+They [aren’t] busy today.|isn’t,am not|Hôm nay họ không bận.
+[Is] she your friend?|Are,Am|Cô ấy là bạn của bạn à?
+#
+This is [an] umbrella.|a,two|Đây là một cái ô.
+That is [a] dictionary.|an,some|Kia là một quyển từ điển.
+[These] are my pencils.|This,That|Đây là những cây bút chì của tôi.
+I have two [watches].|watch,watchs|Tôi có hai cái đồng hồ.
+[Those] are her shoes.|That,This|Kia là giày của cô ấy.
+There are three [boxes].|box,boxs|Có ba cái hộp.
+[This] is my camera here.|These,Those|Đây là máy ảnh của tôi.
+#
+She [drinks] tea every morning.|drink,drinking|Sáng nào cô ấy cũng uống trà.
+We [leave] home at seven.|leaves,leaving|Chúng tôi ra khỏi nhà lúc 7 giờ.
+He [doesn’t] eat breakfast.|don’t,isn’t|Anh ấy không ăn sáng.
+[Do] you work on Saturday?|Does,Are|Bạn có làm việc thứ Bảy không?
+My dad [watches] the news.|watch,watchs|Bố tôi xem thời sự.
+Where [does] she live?|do,is|Cô ấy sống ở đâu?
+I [don’t] like coffee.|doesn’t,am not|Tôi không thích cà phê.
+#
+My sister [has] curly hair.|have,is|Chị tôi có tóc xoăn.
+I [have] two cousins.|has,am|Tôi có hai anh em họ.
+This is [my] grandfather.|I,me|Đây là ông của tôi.
+He loves [his] wife.|he,him|Anh ấy yêu vợ mình.
+The twins love [their] mother.|they,them|Cặp sinh đôi yêu mẹ.
+It is [Anna’s] bag.|Anna,Annas|Đó là túi của Anna.
+[Does] he have a son?|Do,Is|Anh ấy có con trai không?
+#
+There [is] a shelf on the wall.|are,have|Có một cái kệ trên tường.
+There [are] two pillows on the bed.|is,has|Có hai cái gối trên giường.
+[Is] there a garage?|Are,Has|Có nhà để xe không?
+There [aren’t] any curtains.|isn’t,don’t|Không có rèm nào.
+There [was] a garden here.|were,are|Trước đây ở đây có một khu vườn.
+There [were] many chairs.|was,is|Đã có nhiều ghế.
+Are there [any] stairs?|a,an|Có cầu thang nào không?
+#
+The bakery is [on] the corner.|in,at|Tiệm bánh ở góc đường.
+I get up [at] six.|on,in|Tôi dậy lúc 6 giờ.
+We meet [on] Monday.|in,at|Chúng ta gặp vào thứ Hai.
+My birthday is [in] May.|on,at|Sinh nhật tôi vào tháng Năm.
+The cat is [under] the bed.|at,between|Con mèo ở dưới giường.
+The pharmacy is next [to] the market.|of,at|Hiệu thuốc ở cạnh chợ.
+She studies [at] night.|in,on|Cô ấy học vào ban đêm.
+#
+I can [type] very fast.|typing,to type|Tôi gõ phím rất nhanh.
+She [can’t] skate.|doesn’t,isn’t|Cô ấy không biết trượt băng.
+[Can] you help me?|Do,Are|Bạn giúp tôi được không?
+My father can [sew].|sews,sewing|Bố tôi biết may.
+We [can] carry these bags.|are,do|Chúng tôi xách được mấy cái túi này.
+What [can] you cook?|are,does|Bạn biết nấu món gì?
+He can [jump] very high.|jumps,jumping|Anh ấy nhảy được rất cao.
+#
+I am [waiting] for the bus.|wait,waits|Tôi đang chờ xe buýt.
+The baby [is] crying.|are,does|Em bé đang khóc.
+They [are] smiling at us.|is,do|Họ đang cười với chúng tôi.
+It [isn’t] snowing now.|doesn’t,aren’t|Bây giờ trời không có tuyết.
+What [are] you wearing?|do,is|Bạn đang mặc gì?
+She usually [walks], but today she is driving.|is walking,walking|Cô ấy thường đi bộ, nhưng hôm nay lái xe.
+I love [dancing].|dance,dances|Tôi thích nhảy.
+#
+I [often] read at night.|read often,oftenly|Tôi hay đọc sách buổi tối.
+He is [never] late.|ever,not never|Anh ấy không bao giờ đến muộn.
+How [often] do you exercise?|many,much|Bạn tập thể dục bao lâu một lần?
+We go to a concert [once] a month.|one,first|Mỗi tháng chúng tôi đi nghe nhạc một lần.
+She [always] gets up early.|get,ever|Cô ấy luôn dậy sớm.
+I swim [twice] a week.|two,second|Tôi bơi hai lần một tuần.
+They are [usually] at home.|usual,use|Họ thường ở nhà.
+#
+I [was] absent yesterday.|were,am|Hôm qua tôi vắng mặt.
+The kids [were] excited.|was,are|Bọn trẻ đã rất hào hứng.
+[Were] you at the village?|Was,Did|Bạn đã ở làng à?
+He [wasn’t] afraid.|weren’t,didn’t|Anh ấy đã không sợ.
+Where [were] they last night?|was,did|Tối qua họ ở đâu?
+She [was] born in 2001.|were,is|Cô ấy sinh năm 2001.
+We [weren’t] tired.|wasn’t,don’t|Chúng tôi không mệt.
+#
+She [gave] me a gift.|give,gives|Cô ấy đã tặng tôi một món quà.
+I [found] my passport.|find,finded|Tôi đã tìm thấy hộ chiếu.
+He [lost] his ticket.|lose,losed|Anh ấy đã làm mất vé.
+We [didn’t] swim.|don’t,weren’t|Chúng tôi đã không bơi.
+[Did] you write to her?|Do,Were|Bạn đã viết cho cô ấy chưa?
+They [drove] to Da Lat.|drive,drived|Họ đã lái xe đến Đà Lạt.
+I didn’t [see] him.|saw,seen|Tôi đã không thấy anh ấy.
+#
+I am going [to] camp.|for,at|Tôi sẽ đi cắm trại.
+She [is] going to pack her suitcase.|are,will|Cô ấy sẽ xếp va li.
+We are going to [book] a hotel.|booking,booked|Chúng tôi sẽ đặt khách sạn.
+[Are] you going to travel?|Do,Is|Bạn sẽ đi du lịch chứ?
+They [aren’t] going to drive.|don’t,isn’t|Họ sẽ không lái xe.
+It’s going [to] snow.|for,and|Trời sắp có tuyết.
+What [are] you going to do?|do,is|Bạn sẽ làm gì?
+#
+How [much] water do you drink?|many,any|Bạn uống bao nhiêu nước?
+How [many] meetings do you have?|much,any|Bạn có bao nhiêu cuộc họp?
+This hotel is [cheaper] than that one.|cheap,cheapest|Khách sạn này rẻ hơn khách sạn kia.
+She is the [tallest] in my class.|taller,tall|Cô ấy cao nhất lớp tôi.
+Please speak [slowly].|slow,slower than|Làm ơn nói chậm thôi.
+I want [to] send an email.|for,at|Tôi muốn gửi email.
+There is [some] juice in the fridge.|a,many|Có ít nước ép trong tủ lạnh.
+#
+I have [finished] my homework.|finish,finishing|Tôi đã làm xong bài tập.
+She [has] been to Japan.|have,is|Cô ấy đã từng đến Nhật.
+[Have] you ever eaten sushi?|Did,Are|Bạn đã từng ăn sushi chưa?
+I [went] there last year.|have gone,go|Năm ngoái tôi đã đến đó.
+We haven’t [seen] that film.|see,saw|Chúng tôi chưa xem phim đó.
+He is [going] to study tonight.|go,goes|Tối nay anh ấy sẽ học.
+Can you [spell] your name?|spelling,spells|Bạn đánh vần tên mình được không?`.split('#').map(d=>d.trim().split('\n').map(l=>l.split('|')));
+const HWKEY=KEY+'_hw';let HWS={seen:{},best:{}};
+try{Object.assign(HWS,JSON.parse(localStorage.getItem(HWKEY))||{})}catch(e){}
+const hwSave=()=>{try{localStorage.setItem(HWKEY,JSON.stringify(HWS))}catch(e){}};
+const low=t=>t.toLowerCase().replace(/[’']/g,'').replace(/[.?!,]/g,'').trim();
+function homework(d){
+ add('button','opt','← Quay lại bài học',()=>go(d.day+'-theory'));
+ add('h1','',`Bài về nhà ngày ${d.day}`);
+ if(HWS.best[d.day]!=null)add('p','mute',`Điểm cao nhất: ${HWS.best[d.day]}/6`);
+ const list=shuffle(HW[d.day-1]).sort((a,b)=>(HWS.seen[a[0]]||0)-(HWS.seen[b[0]]||0)).slice(0,6),stage=add('div'),first=Math.random()*3|0;let i=0,score=0;
+ const show=()=>{
+  stage.innerHTML='';
+  if(i===list.length){HWS.best[d.day]=Math.max(score,HWS.best[d.day]||0);hwSave();stage.append(el('div','box ok',`Xong! Đúng ${score}/6 câu.`),el('button','pri','Làm đề mới',()=>render()));return}
+  const [raw,wrong,vi]=list[i],ans=raw.match(/\[(.+)\]/)[1],full=raw.replace(/[\[\]]/g,''),blank=raw.replace(/\[.+\]/,'___'),mode=(first+i)%3;
+  HWS.seen[raw]=(HWS.seen[raw]||0)+1;hwSave();
+  const box=el('div','box',`<p class="mute">Câu ${i+1}/6 · ${['Chọn từ đúng','Tự điền từ','Xếp câu'][mode]}</p>${mode<2?`<h2>${blank}</h2>`:''}<p>${vi}</p>`);let done=false;
+  const next=ok=>{if(ok)score++;i++;show()};
+  const result=ok=>{done=true;box.append(el('div','box '+(ok?'ok':'no'),`${ok?'✓ Đúng':'✗ Đáp án'}: <b>${full}</b>`));
+   if(!ok&&mode>0)box.append(el('button','opt','Câu của mình cũng đúng',()=>next(true)));
+   box.append(el('button','pri','Câu tiếp',()=>next(ok)))};
+  if(mode===0)shuffle([ans,...wrong.split(',')]).forEach(o=>box.append(el('button','opt',o,()=>{if(!done)result(o===ans)})));
+  else if(mode===1){
+   const t=el('input','txt');t.type='text';t.autocomplete='off';t.autocapitalize='off';t.setAttribute('aria-label','Từ cần điền');
+   const c=el('button','pri','Kiểm tra',()=>{c.remove();t.disabled=true;result(low(t.value)===low(ans))});box.append(t,c);
+  }else{
+   const out=el('div','box'),bank=el('div'),picked=[];
+   const chips=shuffle(full.split(' ')).map(w=>{const b=el('button','',w,()=>{if(done)return;picked.push(w);b.disabled=true;out.textContent=picked.join(' ')});bank.append(b,' ');return b});
+   const c=el('button','pri','Kiểm tra',()=>{if(picked.length<chips.length)return toast('Hãy dùng hết các từ.');c.remove();bank.remove();result(picked.join(' ')===full)});
+   box.append(out,bank,el('button','opt','Xếp lại',()=>{if(done)return;picked.length=0;out.textContent='';chips.forEach(b=>b.disabled=false)}),c);
+  }
+  stage.append(box);
+ };
+ show();
+}
+COURSE_DATA.forEach(d=>pages['bt'+d.day]=()=>homework(d));
+['theory','vocab','reading','writing'].forEach(k=>{const base=views[k];views[k]=d=>{base(d);add('button','pri',`📝 Bài tập về nhà ngày ${d.day}`+(HWS.best[d.day]!=null?` (${HWS.best[d.day]}/6)`:''),()=>go('bt'+d.day))}});
+
+/* ===== ÔN TỪ THEO LỊCH, HỌC HÔM NAY, SAO LƯU, THÊM CÂU ===== */
+const SRKEY=KEY+'_srs',WGAP=[0,1,2,4,7,15];let SRS={};
+try{SRS=JSON.parse(localStorage.getItem(SRKEY))||{}}catch(e){}
+const putLS=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const wAdd=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.toLocaleDateString('sv')};
+const baseRecord=record;
+record=(id,ok,given,extra)=>{
+ if(id.startsWith('v:')){const w=id.slice(2),box=ok?Math.min((SRS[w]?.box||0)+1,5):0;SRS[w]={box,due:wAdd(WGAP[box])};putLS(SRKEY,SRS)}
+ return baseRecord(id,ok,given,extra);
+};
+const dueWords=()=>COURSE_DATA.flatMap(d=>d.vocab).filter(v=>SRS[v[0]]&&SRS[v[0]].due<=wAdd(0));
+function getExtra(){return {seen:SEEN,hw:HWS,srs:SRS,voice:VO}}
+function setExtra(x){
+ if(!x||typeof x!=='object')return;
+ const obj=v=>v&&typeof v==='object'&&!Array.isArray(v);
+ if(obj(x.seen)){SEEN=x.seen;putLS(SKEY,SEEN)}
+ if(obj(x.hw)&&obj(x.hw.seen)&&obj(x.hw.best)){HWS=x.hw;hwSave()}
+ if(obj(x.srs)){SRS=x.srs;putLS(SRKEY,SRS)}
+ if(obj(x.voice)){Object.assign(VO,x.voice);saveVO()}
+}
+pages.ontu=()=>{
+ const w=dueWords();
+ if(w.length)return translatePage([{vocab:w}],guided?'homnay':'practice');
+ add('button','opt','← Quay lại',()=>go(guided?'homnay':'practice'));
+ add('div','box ok','Hôm nay không còn từ nào đến hạn ôn. Từ sẽ vào lịch sau khi bạn luyện nó.');
+};
+let guided=false;
+const stepsOf=n=>[['📘 Lý thuyết',n+'-theory',!!S.done[n]?.theory],['🃏 Từ vựng (lật hết thẻ)',n+'-vocab',!!S.done[n]?.vocab],['📝 Bài tập về nhà','bt'+n,HWS.best[n]!=null]];
+pages.homnay=()=>{
+ guided=true;
+ const d=COURSE_DATA.find(d=>stepsOf(d.day).some(x=>!x[2]));
+ add('h1','','Học hôm nay');
+ const due=dueWords().length;
+ const steps=d?stepsOf(d.day):[];
+ if(due)steps.unshift([`🔁 Ôn ${due} từ đến hạn`,'ontu',false]);
+ if(d)add('p','mute',`Ngày ${d.day}: ${d.title}`);
+ steps.forEach(([n,h,ok])=>add('button','opt',(ok?'✅ ':'⬜ ')+n,()=>go(h)));
+ const next=steps.find(x=>!x[2]);
+ if(next)add('button','pri','Tiếp tục ▶️',()=>go(next[1]));else add('div','box ok','Bạn đã học xong tất cả 14 ngày.');
+};
+const guideBtn=()=>{if(guided)add('button','pri','➡️ Bước tiếp theo',()=>go('homnay'))};
+['theory','vocab'].forEach(k=>{const base=views[k];views[k]=d=>{base(d);guideBtn()}});
+COURSE_DATA.forEach(d=>{const base=pages['bt'+d.day];pages['bt'+d.day]=()=>{base();guideBtn()}});
+const dash0=pages.dash,pr1=pages.practice;
+pages.dash=()=>{guided=false;dash0();const b=el('button','pri','▶️ Học hôm nay',()=>go('homnay'));$('app').querySelector('h1').after(b)};
+pages.practice=()=>{guided=false;pr1();add('button','pri',`🔁 Ôn từ đến hạn (${dueWords().length})`,()=>go('ontu'))};
+
+const MORE_HW=`You [are] in my class.|is,am|Bạn ở trong lớp tôi.
+I [am not] a doctor.|isn’t,aren’t|Tôi không phải bác sĩ.
+It [is] a big city.|are,am|Đó là một thành phố lớn.
+Tom and Lily [are] friends.|is,am|Tom và Lily là bạn.
+[Am] I late?|Is,Are|Tôi có muộn không?
+Her name [is] Mai.|are,am|Tên cô ấy là Mai.
+We [aren’t] thirsty.|isn’t,am not|Chúng tôi không khát.
+#
+He has [an] old camera.|a,two|Anh ấy có một cái máy ảnh cũ.
+It is [a] magazine.|an,two|Đó là một quyển tạp chí.
+I need two [chairs].|chair,chaires|Tôi cần hai cái ghế.
+[That] is your bag over there.|These,Those|Cặp của bạn ở đằng kia.
+Are [these] your coins?|this,that|Đây là tiền xu của bạn à?
+She has three [dictionaries].|dictionary,dictionarys|Cô ấy có ba quyển từ điển.
+Please [open] your books.|opens,opening|Làm ơn mở sách ra.
+#
+I [brush] my teeth at night.|brushes,brushing|Tôi đánh răng buổi tối.
+She [finishes] work at five.|finish,finishs|Cô ấy tan làm lúc 5 giờ.
+They [don’t] watch TV.|doesn’t,aren’t|Họ không xem tivi.
+[Does] your brother study English?|Do,Is|Em trai bạn có học tiếng Anh không?
+He [studies] at the library.|study,studys|Anh ấy học ở thư viện.
+What time [do] you get up?|does,are|Bạn dậy lúc mấy giờ?
+The bus [arrives] at eight.|arrive,arriving|Xe buýt đến lúc 8 giờ.
+#
+Our neighbor [has] a baby.|have,are|Hàng xóm chúng tôi có em bé.
+They [have] a big family.|has,are|Họ có gia đình đông người.
+She is [our] aunt.|we,us|Cô ấy là cô của chúng tôi.
+The dog has [its] toy.|it,it’s|Con chó có đồ chơi của nó.
+What is [your] name?|you,yours|Bạn tên gì?
+That is my [parents’] room.|parents,parent|Đó là phòng của bố mẹ tôi.
+[Do] you have a pet?|Does,Are|Bạn có nuôi thú cưng không?
+#
+There [is] a lamp on the table.|are,have|Có một cái đèn trên bàn.
+There [are] flowers in the garden.|is,has|Có hoa trong vườn.
+There [isn’t] a fridge.|aren’t,don’t|Không có tủ lạnh.
+[Are] there any mirrors?|Is,Do|Có cái gương nào không?
+There [was] a party last night.|were,is|Tối qua có một bữa tiệc.
+There are [some] books on the shelf.|any,a|Có vài quyển sách trên kệ.
+[Were] there many people?|Was,Are|Đã có nhiều người không?
+#
+The market is [near] my house.|between,on|Chợ ở gần nhà tôi.
+The bank is [between] two shops.|under,at|Ngân hàng ở giữa hai cửa hàng.
+The car is [in] the garage.|on,at|Ô tô ở trong nhà để xe.
+The meeting is [at] two.|on,in|Cuộc họp lúc 2 giờ.
+We travel [in] summer.|on,at|Chúng tôi đi du lịch vào mùa hè.
+The library is across [from] the park.|of,to|Thư viện đối diện công viên.
+He sits [behind] me.|between,on|Anh ấy ngồi sau tôi.
+#
+She can [drive] a car.|drives,driving|Cô ấy biết lái ô tô.
+I [can’t] understand this word.|don’t can,not|Tôi không hiểu được từ này.
+[Can] he play the guitar?|Does,Is|Anh ấy biết chơi ghi ta không?
+They can [speak] French.|speaks,to speak|Họ nói được tiếng Pháp.
+Birds [can] fly.|are,do|Chim biết bay.
+[Can] I sit here?|Do,Am|Tôi ngồi đây được không?
+We can’t [hear] you.|hears,hearing|Chúng tôi không nghe được bạn.
+#
+She is [reading] a magazine.|read,reads|Cô ấy đang đọc tạp chí.
+We [are] having dinner.|is,do|Chúng tôi đang ăn tối.
+He is [running] in the park.|run,runing|Anh ấy đang chạy ở công viên.
+[Is] it raining?|Does,Are|Trời đang mưa à?
+I [am not] sleeping.|don’t,isn’t|Tôi không đang ngủ.
+Please help [me].|I,my|Làm ơn giúp tôi.
+Do you know [them]?|they,their|Bạn có biết họ không?
+#
+I [usually] walk to school.|usual,use|Tôi thường đi bộ đến trường.
+She is [always] friendly.|ever,all|Cô ấy lúc nào cũng thân thiện.
+He [sometimes] cooks dinner.|sometime,some|Thỉnh thoảng anh ấy nấu bữa tối.
+We [hardly ever] eat out.|hardly never,never ever|Chúng tôi hiếm khi ăn ngoài.
+I go to the gym [every] week.|all,each of|Tuần nào tôi cũng đi tập.
+Do you [often] travel?|many,much|Bạn có hay đi du lịch không?
+They [never] drink coffee.|ever,no|Họ không bao giờ uống cà phê.
+#
+My village [was] very quiet.|were,is|Làng tôi từng rất yên tĩnh.
+The shoes [were] expensive.|was,are|Đôi giày đó đắt.
+[Was] the concert good?|Were,Did|Buổi hòa nhạc hay không?
+I [wasn’t] at work.|weren’t,didn’t|Tôi không ở chỗ làm.
+When [were] you born?|was,did|Bạn sinh khi nào?
+It [was] cold last week.|were,is|Tuần trước trời lạnh.
+My friends [weren’t] there.|wasn’t,didn’t|Bạn tôi không ở đó.
+#
+I [ate] noodles for lunch.|eat,eated|Tôi đã ăn mì buổi trưa.
+She [bought] a new jacket.|buy,buyed|Cô ấy đã mua áo khoác mới.
+We [saw] a famous singer.|see,seed|Chúng tôi đã thấy một ca sĩ nổi tiếng.
+He [came] home late.|come,comed|Anh ấy đã về nhà muộn.
+I [didn’t] sleep well.|don’t,wasn’t|Tôi ngủ không ngon.
+Where did you [go]?|went,gone|Bạn đã đi đâu?
+They [visited] a museum.|visit,visitted|Họ đã thăm một bảo tàng.
+#
+I am going to [send] an email.|sending,sent|Tôi sẽ gửi email.
+We are [going] to celebrate.|go,goes|Chúng tôi sẽ ăn mừng.
+He [isn’t] going to come.|don’t,aren’t|Anh ấy sẽ không đến.
+[Is] she going to study?|Does,Are|Cô ấy sẽ học chứ?
+Where [are] you going to stay?|do,is|Bạn sẽ ở đâu?
+They are going to [move] next month.|moving,moved|Tháng sau họ sẽ chuyển nhà.
+I’m going to [be] a teacher.|am,being|Tôi sẽ làm giáo viên.
+#
+My bag is [bigger] than yours.|big,biggest|Cặp của tôi to hơn của bạn.
+This is the [best] day.|better,good|Đây là ngày tuyệt nhất.
+English is [more] interesting than I thought.|most,much|Tiếng Anh thú vị hơn tôi nghĩ.
+Is there [any] milk?|a,many|Còn sữa không?
+I need [to] rest.|for,at|Tôi cần nghỉ ngơi.
+She sings [well].|good,goodly|Cô ấy hát hay.
+How [much] money do you need?|many,any|Bạn cần bao nhiêu tiền?
+#
+I have never [been] to London.|be,was|Tôi chưa bao giờ đến London.
+He [has] lost his key.|have,is|Anh ấy đã làm mất chìa khóa.
+[Has] she arrived?|Have,Did|Cô ấy đến chưa?
+They [have] bought a house.|has,are|Họ đã mua nhà.
+We [saw] him yesterday.|have seen,see|Hôm qua chúng tôi đã gặp anh ấy.
+Have you [ever] tried it?|never,always|Bạn đã từng thử chưa?
+I [haven’t] met her.|hasn’t,didn’t|Tôi chưa gặp cô ấy.`.split('#');
+MORE_HW.forEach((d,i)=>HW[i].push(...d.trim().split('\n').map(l=>l.split('|'))));
+
+/* ===== POTATO ===== */
+const POTATO=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" aria-hidden="true"><ellipse cx="60" cy="110" rx="34" ry="6" fill="#000" opacity=".12"/><path d="M61 10C91 9 108 38 104 66c-4 29-22 43-47 42C31 107 13 90 16 62 19 33 36 11 61 10Z" fill="#e9b566" stroke="#8a5a2b" stroke-width="4"/><path d="M62 11c-1-7 4-10 11-9-1 7-5 10-11 9Z" fill="#5cbf6a" stroke="#2f7d46" stroke-width="2"/><ellipse cx="43" cy="55" rx="7" ry="9" fill="#2b2d4a"/><ellipse cx="77" cy="55" rx="7" ry="9" fill="#2b2d4a"/><circle cx="45.5" cy="51.5" r="2.6" fill="#fff"/><circle cx="79.5" cy="51.5" r="2.6" fill="#fff"/><ellipse cx="33" cy="70" rx="7" ry="4.5" fill="#f08a86" opacity=".75"/><ellipse cx="87" cy="70" rx="7" ry="4.5" fill="#f08a86" opacity=".75"/><path d="M48 70q12 17 24 0Z" fill="#7a2e3a" stroke="#2b2d4a" stroke-width="3" stroke-linejoin="round"/><g fill="#c98f45"><circle cx="38" cy="31" r="3"/><circle cx="86" cy="38" r="2.5"/><circle cx="72" cy="93" r="3"/><circle cx="34" cy="90" r="2"/></g></svg>`;
+const dashP=pages.dash;
+pages.dash=()=>{
+ dashP();
+ const h=new Date().getHours(),hi=h<11?'Chào buổi sáng!':h<18?'Chào buổi chiều!':'Chào buổi tối!';
+ $('app').querySelector('h1').replaceWith(el('header','hero',POTATO+`<div><h1>Potato</h1><p>${hi} Mình học một chút tiếng Anh nhé.</p></div>`));
+};
+Object.keys(views).forEach(k=>{const base=views[k];views[k]=d=>{base(d);$('app').prepend(el('div','spud',POTATO+'Potato'))}});
+
+/* ===== TRA TỪ (Wiktionary, cần mạng) VÀ SỔ TỪ ===== */
+const WKEY=KEY+'_words';let WORDS=[],term='';
+try{const a=JSON.parse(localStorage.getItem(WKEY));if(Array.isArray(a))WORDS=a}catch(e){}
+const US={colour:'color',favourite:'favorite',neighbour:'neighbor',centre:'center',theatre:'theater',metre:'meter',mum:'mom',flat:'apartment',lift:'elevator',holiday:'vacation',travelled:'traveled',programme:'program',grey:'gray',lorry:'truck',petrol:'gas'};
+const say=(tag,text,cls)=>{const e=el(tag,cls||'');e.textContent=text;return e};
+const json=async u=>{const r=await fetch(u);if(!r.ok)throw r.status;return r.json()};
+const wiki=(lang,q)=>json(`https://${lang}.wiktionary.org/w/api.php?format=json&formatversion=2&origin=*&${q}`);
+const viMeaning=async w=>{
+ const t=(await wiki('vi','action=query&prop=extracts&explaintext=1&titles='+encodeURIComponent(w))).query.pages[0].extract||'';
+ const part=t.split(/^== *Tiếng Anh *== *$/m)[1];
+ return part?part.split(/^== [^=]/m)[0].replace(/=+/g,'').split('\n').map(x=>x.trim()).filter(Boolean).slice(0,14):[];
+};
+const enMeaning=async w=>{
+ const j=await json('https://en.wiktionary.org/api/rest_v1/page/definition/'+encodeURIComponent(w));
+ const strip=h=>new DOMParser().parseFromString(h,'text/html').body.textContent.trim();
+ return (j.en||[]).slice(0,3).flatMap(g=>g.definitions.map(d=>strip(d.definition)).filter(d=>d&&!/^\((chiefly )?(British|UK)/i.test(d)).slice(0,2).map(d=>g.partOfSpeech+': '+d));
+};
+const usIpa=async w=>{
+ const t=(await wiki('en','action=parse&prop=wikitext&page='+encodeURIComponent(w))).parse.wikitext;
+ const line=t.split('\n').find(l=>/\{\{IPA\|en\|/.test(l)&&/\b(US|GA|GenAm)\b/.test(l));
+ return line?.match(/\{\{IPA\|en\|([^|}]+)/)?.[1]||'';
+};
+const saveWords=()=>putLS(WKEY,WORDS);
+async function lookup(w,out){
+ w=w.trim().toLowerCase();if(!w)return;term=w;
+ out.innerHTML='';
+ if(US[w])out.append(say('div',`“${w}” thường là cách dùng Anh-Anh. Kiểu Mỹ: “${US[w]}”.`,'box'));
+ const box=say('div','','box'),status=say('p','Đang tra…','mute');
+ box.append(say('h2',w),el('button','opt','🔊 Nghe (giọng Mỹ)',()=>speak(w)),status);out.append(box);
+ const local=meaning(w);if(local)box.append(say('p','Trong bài học: '+local));
+ const [ipa,vi,en]=await Promise.allSettled([usIpa(w),viMeaning(w),enMeaning(w)]);
+ if(!box.isConnected||term!==w)return;
+ status.remove();
+ if(ipa.value)box.append(say('p','Phiên âm Mỹ: '+ipa.value));
+ const vl=vi.value||[],el_=en.value||[];
+ if(vl.length){box.append(say('b','Wiktionary tiếng Việt'));vl.forEach(x=>box.append(say('div',x)))}
+ if(el_.length){const d=el('details','',vl.length?'<summary>Định nghĩa tiếng Anh</summary>':'<summary>Định nghĩa tiếng Anh (chưa có bản Việt)</summary>');d.open=!vl.length&&!local;el_.forEach(x=>d.append(say('p',x)));box.append(d)}
+ if(!vl.length&&!el_.length&&!local)box.append(say('p',navigator.onLine?'Không tìm thấy. Hãy kiểm tra chính tả.':'Đang mất mạng.'));
+ else{
+  const note=el('input','txt');note.type='text';note.value=local||'';note.placeholder='Ghi nghĩa ngắn theo ý bạn';note.setAttribute('aria-label','Nghĩa ghi vào sổ');
+  box.append(note,el('button','pri','⭐ Lưu vào sổ từ',()=>{const m=note.value.trim()||vl.find(x=>!x.startsWith('/'))||el_[0]||'';WORDS=[{w,vi:m},...WORDS.filter(x=>x.w!==w)];saveWords();toast('Đã lưu “'+w+'”.')}));
+ }
+}
+pages.tra=()=>{
+ add('button','opt','← Quay lại',()=>history.back());add('h1','','Tra từ');
+ const t=add('input','txt');t.type='search';t.value=term;t.placeholder='Gõ một từ tiếng Anh';t.autocapitalize='off';t.setAttribute('aria-label','Từ cần tra');
+ const b=add('button','pri','Tra',()=>lookup(t.value,out)),out=add('div');
+ t.onkeydown=e=>{if(e.key==='Enter')b.click()};
+ add('button','opt',`⭐ Sổ từ của tôi (${WORDS.length})`,()=>go('sotu'));
+ add('p','mute','Nguồn: Wiktionary (CC BY-SA). Cần mạng.');
+ if(term)lookup(term,out);
+};
+pages.sotu=()=>{
+ add('button','opt','← Quay lại',()=>history.back());add('h1','','Sổ từ của tôi');
+ if(!WORDS.length)return add('div','box','Chưa có từ nào. Hãy tra một từ rồi bấm Lưu.');
+ add('p','mute','Tự đoán nghĩa trước, rồi chạm “Xem nghĩa”.');
+ WORDS.forEach(x=>{const box=add('div','box'),m=say('p',x.vi);m.hidden=true;
+  box.append(say('h2',x.w),el('button','opt','Xem nghĩa',()=>m.hidden=!m.hidden),m,el('button','opt','🔊 Nghe',()=>speak(x.w)),el('button','opt','Xóa',()=>{WORDS=WORDS.filter(y=>y!==x);saveWords();render(true)}));
+ });
+};
+const gx=getExtra,sx=setExtra;
+getExtra=()=>({...gx(),words:WORDS});
+setExtra=x=>{sx(x);if(Array.isArray(x?.words)){WORDS=x.words.filter(y=>typeof y?.w==='string'&&typeof y.vi==='string');saveWords()}};
+const reW=views.reading;
+views.reading=d=>{reW(d);$('app').querySelectorAll('.w').forEach(x=>x.onclick=()=>{
+ const word=x.textContent,m=meaning(word);
+ if(!m){term=word.toLowerCase();return go('tra')}
+ toast(word+': '+m);
+})};
+const dashW=pages.dash;
+pages.dash=()=>{dashW();$('app').querySelector('.hero').after(el('button','opt','🔎 Tra từ và sổ từ',()=>{term='';go('tra')}))};
+
+/* ===== LỘ TRÌNH KIỂU TRÒ CHƠI ===== */
+const dashG=pages.dash;
+pages.dash=()=>{
+ dashG();
+ const app=$('app'),hero=app.querySelector('.hero'),text=app.textContent;
+ const streak=text.match(/🔥\s*(\d+)/)?.[1]||0;
+ const rest=[...app.children].filter(x=>x!==hero);
+ const done=COURSE_DATA.reduce((n,d)=>n+stepsOf(d.day).filter(x=>x[2]).length,0);
+ const current=COURSE_DATA.find(d=>stepsOf(d.day).some(x=>!x[2]))?.day;
+ app.innerHTML='';
+ app.append(el('div','chips',`<span>🔥 ${streak} ngày</span><span>⭐ ${done*10} điểm</span><span>🥔 ${COURSE_DATA.filter(d=>stepsOf(d.day).every(x=>x[2])).length}/14</span>`),hero);
+ add('button','pri','▶️ Học hôm nay',()=>go('homnay'));
+ add('button','opt','🔎 Tra từ và sổ từ',()=>{term='';go('tra')}).style.width='100%';
+ [['Phần 1 · Cấp cứu gốc rễ',1,4,'--s1'],['Phần 2 · Xây nền tăng tốc',5,9,'--s2'],['Phần 3 · Thực chiến',10,14,'--s3']].forEach(([name,from,to,c])=>{
+  const list=COURSE_DATA.filter(d=>d.day>=from&&d.day<=to),world=add('section','world');
+  world.style.setProperty('--c',`var(${c})`);
+  world.append(el('div','wname',`<span>${name}</span><span>★ ${list.reduce((n,d)=>n+stepsOf(d.day).filter(x=>x[2]).length,0)}/${list.length*3}</span>`));
+  const row=el('div','levels');world.append(row);
+  list.forEach(d=>{
+   const n=stepsOf(d.day).filter(x=>x[2]).length,now=d.day===current;
+   const b=el('button','lv'+(now?' now':n===3?' done':n?'':' todo'),`<b>${d.day}</b><i>${'★'.repeat(n)}${'☆'.repeat(3-n)}</i>`,()=>go(d.day+'-theory'));
+   b.setAttribute('aria-label',`Ván ${d.day}: ${d.title}, ${n}/3 sao`);row.append(b);
+  });
+ });
+ const more=add('details','box','<summary>📊 Thống kê và mục khác</summary>');
+ rest.filter(x=>!/Học hôm nay|Tra từ và sổ từ/.test(x.textContent)).forEach(x=>more.append(x));
+};
+/* thanh tiến độ và khoai cổ vũ khi làm bài */
+new MutationObserver(()=>{
+ $('app').querySelectorAll('.box>p.mute:first-child').forEach(p=>{
+  const m=p.textContent.match(/^Câu (\d+)\/(\d+)/),box=p.parentElement;
+  if(m&&!box.dataset.bar){box.dataset.bar=1;box.before(el('div','prog',`<i style="width:${(m[1]-1)/m[2]*100}%"></i>`))}
+ });
+ $('app').querySelectorAll('.box .box.ok,.box .box.no').forEach(b=>{
+  if(b.dataset.cheer)return;b.dataset.cheer=1;
+  b.prepend(el('div','cheer',(b.classList.contains('ok')?POTATO:SAD)+(b.classList.contains('ok')?'Giỏi lắm!':'Không sao, thử lại lần sau nhé!')));
+ });
+}).observe($('app'),{childList:true,subtree:true});
+
+/* ===== BIỂU CẢM, MÀN HOÀN THÀNH, CHẾ ĐỘ TẬP TRUNG ===== */
+const mouth=/<path d="M48 70q12 17 24 0Z"[^>]*\/>/,eyes=/<ellipse cx="43"[\s\S]*?cx="79\.5"[^>]*\/>/;
+const SAD=POTATO.replace(mouth,'<path d="M49 80q11-12 22 0" fill="none" stroke="#2b2d4a" stroke-width="4" stroke-linecap="round"/>');
+const SLEEPY=POTATO.replace(eyes,'<path d="M35 56q8 6 16 0M69 56q8 6 16 0" fill="none" stroke="#2b2d4a" stroke-width="4" stroke-linecap="round"/>').replace(mouth,'<circle cx="60" cy="76" r="5" fill="#7a2e3a"/>');
+const VISIT=KEY+'_visit';let away=0;
+try{const last=+localStorage.getItem(VISIT);if(last)away=(Date.now()-last)/864e5;localStorage.setItem(VISIT,Date.now())}catch(e){}
+const dashM=pages.dash;
+pages.dash=()=>{dashM();if(away>=3){const h=$('app').querySelector('.hero');h.querySelector('svg').outerHTML=SLEEPY;h.querySelector('p').textContent='Khò… lâu rồi không gặp. Mình học lại một chút nhé!'}};
+const TABUI=[['theory','📘','Lý thuyết'],['vocab','🃏','Từ vựng'],['reading','📖','Reading'],['writing','✍️','Writing']];
+function decorate(){
+ const app=$('app'),h=location.hash.slice(1),les=h.match(/^(\d+)-(\w+)/);
+ document.body.classList.toggle('focus',/^(bt\d|dich|ontu)/.test(h));
+ document.body.classList.toggle('lesson',!!les);
+ if(les&&!app.querySelector('.tabs')&&app.children.length){
+  const bar=el('div','tabs');bar.append(el('button','','<span>🏠</span>Nhà',()=>go('dash')));
+  TABUI.forEach(([k,i,l])=>bar.append(el('button',les[2]===k?'on':'',`<span>${i}</span>${l}`,()=>go(les[1]+'-'+k))));
+  app.prepend(bar);
+  app.querySelectorAll(':scope>.box').forEach(box=>{const t=box.querySelector(':scope>b:first-child')?.textContent||'';if(!/^(Ký hiệu|Bước 1)/.test(t))return;const d=el('details','box');const sum=el('summary');sum.textContent=t;box.firstChild.remove();d.append(sum,...box.childNodes);box.replaceWith(d)});
+ }
+ app.querySelectorAll('.box>.box.ok,.box>.box.no').forEach(f=>{
+  const box=f.parentElement;if(box.querySelector('.sheet')||!/[✓✗]/.test(f.textContent)||!/^Câu \d/.test(box.querySelector('p.mute')?.textContent||''))return;
+  const sheet=el('div','sheet'),after=[];for(let n=f;n;n=n.nextElementSibling)after.push(n);sheet.append(...after);box.append(sheet);
+  const bad=f.classList.contains('no');if(bad){const face=f.querySelector('.cheer svg');if(face)face.outerHTML=SAD}
+ });
+ app.querySelectorAll('.box.ok:not(.win)').forEach(b=>{
+  if(!b.textContent.startsWith('Xong!'))return;
+  const msg=b.textContent;b.classList.add('win');b.innerHTML=POTATO+'<h2>Hoàn thành!</h2>';const t=el('p');t.textContent=msg;b.append(t);
+  for(let i=0;i<30;i++){const c=el('i','confetti');c.style.cssText=`left:${Math.random()*100}%;background:hsl(${Math.random()*360} 80% 60%);animation-delay:${Math.random()*.8}s`;b.append(c)}
+  b.after(el('button','pri','Học tiếp ▶️',()=>go('homnay')));
+ });
+ document.body.classList.toggle('sheeted',!!app.querySelector('.sheet'));
+}
+new MutationObserver(decorate).observe($('app'),{childList:true,subtree:true});
+addEventListener('hashchange',()=>setTimeout(decorate));
+
+
+/* ===== CÀI ĐẶT GỌN THEO NHÓM ===== */
+const openSet=new Set(),stSet=pages.settings;
+pages.settings=()=>{
+ stSet();
+ const app=$('app'),nodes=[...app.children].filter(x=>x.tagName!=='H1'&&!x.matches('.tabs,.spud'));
+ const card=(title,fold)=>{
+  const c=el(fold?'details':'section','set'),body=el('div','body');
+  c.append(el(fold?'summary':'h2','',title),body);
+  if(fold){c.open=openSet.has(title);c.ontoggle=()=>c.open?openSet.add(title):openSet.delete(title)}
+  app.append(c);return body;
+ };
+ const ui=card('🎨 Hiển thị'),voice=card('🔊 Giọng đọc'),eleven=card('✨ Giọng ElevenLabs (cần mạng)',true),data=card('💾 Sao lưu và dữ liệu',true);
+ let box=ui,seg;
+ nodes.forEach(n=>{
+  if(n.tagName==='H2'){box=/ElevenLabs/.test(n.textContent)?eleven:/Giọng/.test(n.textContent)?voice:data;n.remove();return}
+  const t=n.textContent;
+  if(/^🔊 Âm thanh/.test(t))return voice.prepend(n);
+  if(/^(Rất chậm|Chậm|Vừa|Bình thường)$/.test(t)){if(!seg){seg=el('div','seg');voice.append(seg)}return seg.append(n)}
+  if(/Xóa toàn bộ/.test(t)){n.classList.remove('no');n.classList.add('danger')}
+  box.append(n);
+ });
+};
+
+/* ===== LUYỆN TẬP KIỂU CHỌN TRÒ ===== */
+const prUI=pages.practice;
+pages.practice=()=>{
+ prUI();
+ const app=$('app'),all=[...app.querySelectorAll(':scope>button')],find=re=>all.find(b=>re.test(b.textContent));
+ const due=dueWords().length,used=new Set();
+ const tile=(re,icon,name,c,sub)=>{const b=find(re);if(!b)return;used.add(b);b.className='';b.innerHTML=`<span>${icon}</span><b>${name}</b>`+(sub?`<small>${sub}</small>`:'');if(c)b.style.setProperty('--c',`var(${c})`);return b};
+ const group=(cls,items)=>{const g=el('div',cls);g.append(...items.filter(Boolean));return g};
+ const quick=group('quick',[tile(/Luyện các từ/,'✏️','Đố từ vựng',null,'10 câu, 6 dạng'),tile(/Ôn từ đến hạn/,'🔁','Ôn đến hạn',null,due?due+' từ đang chờ':'Chưa có từ nào')]);
+ const skills=group('tiles',[tile(/Grammar/,'🧩','Ngữ pháp','--s1'),tile(/Vocabulary/,'🃏','Từ vựng','--s2'),tile(/Reading/,'📖','Đọc hiểu','--s3'),tile(/Writing/,'✍️','Viết','--s1'),tile(/Thi thử/,'⏱','Thi thử','--s2'),tile(/Giáo trình/,'📕','Giáo trình','--s3')]);
+ const me=group('tiles',[tile(/Gia sư/,'🧑‍🏫','Gia sư','--s1'),tile(/Thống kê/,'📊','Thống kê','--s2'),tile(/Cài đặt/,'⚙️','Cài đặt','--s3')]);
+ const rest=all.filter(b=>!used.has(b));
+ app.querySelectorAll(':scope>h2').forEach(h=>h.remove());
+ app.append(quick,el('h2','ph','🎮 Chọn kỹ năng'),skills,el('h2','ph','📈 Theo dõi'),me,...rest);
+};
+
+/* ===== BẢN ĐỒ HỌC ===== */
+pages.path=()=>{
+ guided=false;
+ const stars=d=>stepsOf(d.day).filter(x=>x[2]).length,total=COURSE_DATA.reduce((n,d)=>n+stars(d),0),max=COURSE_DATA.length*3;
+ const current=COURSE_DATA.find(d=>stars(d)<3)?.day;
+ add('h1','','🗺️ Bản đồ Khoai Tây');
+ add('div','box',`<b>★ ${total}/${max} sao</b><div class="bar"><i style="width:${total/max*100}%"></i></div>`);
+ [['🌱 Vườn mầm · Cấp cứu gốc rễ',1,4,'--s1'],['🏡 Nông trại · Xây nền',5,9,'--s2'],['🏆 Đấu trường · Thực chiến',10,14,'--s3']].forEach(([name,from,to,c])=>{
+  add('div','land',name).style.setProperty('--c',`var(${c})`);
+  const zone=add('div');zone.style.setProperty('--c',`var(${c})`);
+  COURSE_DATA.filter(d=>d.day>=from&&d.day<=to).forEach(d=>{
+   const n=stars(d),now=d.day===current,row=el('div','quest'+(now?' now':''),`<div class="num">${n===3?'✓':d.day}</div>`);
+   const b=el('button','','',()=>go(d.day+'-theory')),t=el('b'),m=el('small');
+   t.textContent=d.title.replace(/ \(File.*\)$/,'');m.innerHTML=`<i>${'★'.repeat(n)}${'☆'.repeat(3-n)}</i>Màn ${d.day}${now?' · Đang học ▶':''}`;
+   b.append(t,m);row.append(b);zone.append(row);
+  });
+ });
+};
+
+/* ===== THỐNG KÊ VÀ ÔN LỖI ===== */
+const tiles=list=>{const g=el('div','nums',list.map(([v,l,c])=>`<div class="num3" style="--c:var(${c})"><b>${v}</b><small>${l}</small></div>`).join(''));g.style.setProperty('--n',list.length);return g};
+const dashS=pages.dash;
+pages.dash=()=>{
+ dashS();
+ const d=[...$('app').querySelectorAll(':scope>details')].find(x=>x.querySelector('summary')?.textContent.startsWith('📊'));if(!d)return;
+ d.classList.add('stats');d.querySelector('summary').textContent='📊 Thành tích của bạn';
+ [...d.children].forEach(n=>{
+  const t=n.textContent;
+  if(/^Tiến độ bản đồ|^▶️ Học tiếp/.test(t))n.remove();
+  else if(/^Reading trung bình/.test(t)){const v=[...n.querySelectorAll('b')].map(b=>b.textContent);n.replaceWith(tiles([[v[0]==='chưa có'?'–':v[0],'Điểm đọc','--s1'],[v[1],'Bài viết','--s2'],[v[2],'Từ đã thuộc','--s3']]))}
+ });
+};
+const rvS=pages.review;
+pages.review=()=>{
+ rvS();
+ const app=$('app'),head=[...app.querySelectorAll(':scope>.box')].find(b=>/^Cần ôn hôm nay/.test(b.textContent));
+ if(head){
+  const [due,all]=[...head.querySelectorAll('b')].map(b=>b.textContent);
+  const wrap=el('div');wrap.append(tiles([[due,'Cần ôn hôm nay','--s2'],[all,'Câu trong sổ','--s1']]));
+  if(all==='0')wrap.append(el('div','box clean',POTATO+'<p><b>Sổ lỗi đang trống. Tuyệt vời!</b></p>'));
+  wrap.append(el('p','mute','Đúng thì giãn lịch ôn: 1, 2, 4, 7, 14 ngày. Sai thì quay lại hôm nay.'));
+  head.replaceWith(wrap);
+ }
+ app.querySelectorAll(':scope>details').forEach(d=>{
+  d.classList.add('fix');
+  const sum=d.querySelector('summary'),m=sum.textContent.match(/^(.*) \((\d+)\)$/);
+  if(m){sum.textContent='';sum.append(el('span','',''),el('em','',m[2]));sum.firstChild.textContent='🔧 '+m[1]}
+  d.querySelectorAll(':scope>.box').forEach(b=>{
+   const x=b.innerHTML.match(/^([\s\S]*?)<br><span class="mute">Bạn trả lời: ([\s\S]*?)<br>Đúng: ([\s\S]*?)<br>([\s\S]*?)<\/span>$/);
+   if(x)b.innerHTML=`<div class="q">${x[1]}</div><div class="ans"><span class="bad">✗ ${x[2]}</span><span class="good">✓ ${x[3]}</span></div><small class="mute">${x[4]}</small>`;
+  });
+ });
+};
+render();
+</script>
+
+</body>
+</html>
